@@ -1,4 +1,4 @@
-# AGM moves — 2026-11-29T05:41-05:00 ET (data 2026-11-29T10:41:19+00:00 UTC)
+# AGM moves — 2026-11-29T12:00-05:00 ET (data 2026-11-29T16:59:52+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -17,25 +17,26 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 _Gain = percentage points of category wins (+10 = +0.1 categories). This week counts nights from tomorrow; later weeks = average per future week._
 
-- **Add Brock Nelson** (COL C) · **drop Logan Mailloux** (STL) — week +0.0 (0 vs 0 games left), later weeks +24.1/wk
-  - add proj/g: {'G': 0.43, 'A': 0.45, 'PPP': 0.22, 'PIM': 0.37, 'PM': 0.22, 'GWG': 0.07}
-  - drop proj/g: {'G': 0.12, 'A': 0.28, 'PPP': 0.05, 'PIM': 0.56, 'PM': -0.09, 'GWG': 0.02}
-- **Add Dylan Cozens** (OTT C,RW) · **drop Sean Walker** (CAR) — week +0.0 (0 vs 0 games left), later weeks +16.2/wk
+- **Add Dylan Cozens** (OTT C,RW) · **drop Logan Mailloux** (STL) — week +0.0 (0 vs 0 games left), later weeks +20.6/wk
   - add proj/g: {'G': 0.27, 'A': 0.39, 'PPP': 0.19, 'PIM': 0.81, 'PM': -0.09, 'GWG': 0.04}
+  - drop proj/g: {'G': 0.12, 'A': 0.28, 'PPP': 0.05, 'PIM': 0.56, 'PM': -0.09, 'GWG': 0.02}
+- **Add Bo Horvat** (NYI C) · **drop Sean Walker** (CAR) — week +0.0 (0 vs 0 games left), later weeks +15.8/wk
+  - add proj/g: {'G': 0.4, 'A': 0.45, 'PPP': 0.22, 'PIM': 0.33, 'PM': 0.03, 'GWG': 0.06}
   - drop proj/g: {'G': 0.14, 'A': 0.26, 'PPP': 0.02, 'PIM': 0.79, 'PM': 0.17, 'GWG': 0.02}
+  - REPEAT: top pick on 1 earlier day(s), listed on 8 since 2026-11-15
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
 
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Brock Nelson | COL | Logan Mailloux | +0.0 | +24.1 | yes | 0 / 3 | 18.2 → 22.2 (4.5) | 1 | 243 | 1 |
 | Dylan Cozens | OTT | Logan Mailloux | +0.0 | +20.6 | yes | 0 / 4 | 17.4 → 18.0 (0.6) | 0 | 243 | 1 |
 | Bo Horvat | NYI | Logan Mailloux | +0.0 | +20.2 | yes | 0 / 3 | 21.0 → 22.7 (2.0) | 1 | 230 | 8 |
-| Vincent Trocheck | UTA | Logan Mailloux | +0.0 | +19.8 | yes | 0 / 4 | 18.9 → 19.9 (1.1) | 2 | 231 | 3 |
 | Shane Pinto | OTT | Logan Mailloux | +0.0 | +19.2 | yes | 0 / 4 | 20.3 → 21.7 (1.5) | 0 | 183 | 0 |
 | Tommy Novak | PIT | Logan Mailloux | +0.0 | +18.9 | yes | 0 / 4 | 16.1 → 17.7 (1.8) | 0 | 207 | 0 |
 | Pierre-Luc Dubois | WSH | Logan Mailloux | +0.0 | +18.9 | yes | 0 / 3 | 16.5 → 15.3 (-1.4) | 2 | 164 | 0 |
 | Ryan Leonard | WSH | Logan Mailloux | +0.0 | +18.8 | yes | 0 / 3 | 14.4 → 14.9 (0.6) | 2 | 84 | 0 |
+| Gabriel Landeskog | COL | Logan Mailloux | +0.0 | +18.4 | yes | 0 / 3 | 15.4 → 18.1 (3.0) | 2 | 60 | 0 |
+| Jordan Eberle | SEA | Logan Mailloux | +0.0 | +17.6 | yes | 0 / 4 | 16.5 → 16.3 (-0.3) | 2 | 200 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 
