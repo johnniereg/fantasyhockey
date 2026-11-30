@@ -4,10 +4,10 @@
   "league": [
    {
     "allow_add_to_dl_extra_pos": 0,
-    "current_date": "2026-11-29",
-    "current_week": 9,
+    "current_date": "2026-11-30",
+    "current_week": 10,
     "draft_status": "postdraft",
-    "edit_key": "2026-11-30",
+    "edit_key": "2026-12-01",
     "end_date": "2027-04-10",
     "end_week": "27",
     "felo_tier": "silver",
@@ -22,7 +22,7 @@
     "league_id": "12088",
     "league_key": "477.l.12088",
     "league_type": "private",
-    "league_update_timestamp": "1795942979",
+    "league_update_timestamp": "1796029686",
     "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-hockey-player-emoji-png_1721256348578.png",
     "matchup_week": 9,
     "max_teams": "10",
@@ -143,13 +143,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 9
+          "value": 10
          },
          {
-          "delta": "1"
+          "delta": "3"
          }
         ]
        }
@@ -159,37 +159,44 @@
       "player": [
        [
         {
-         "player_key": "477.p.4519"
+         "player_key": "477.p.30742"
         },
         {
-         "player_id": "4519"
+         "player_id": "30742"
         },
         {
          "name": {
-          "ascii_first": "Jamie",
-          "ascii_last": "Benn",
-          "first": "Jamie",
-          "full": "Jamie Benn",
-          "last": "Benn"
+          "ascii_first": "Danila",
+          "ascii_last": "Yurov",
+          "first": "Danila",
+          "full": "Danila Yurov",
+          "last": "Yurov"
          }
         },
         {
-         "url": "https://sports.yahoo.com/nhl/players/4519"
+         "url": "https://sports.yahoo.com/nhl/players/30742"
         },
         {
-         "editorial_player_key": "nhl.p.4519"
+         "status": "O",
+         "status_full": "Out"
         },
         {
-         "editorial_team_key": "nhl.t.9"
+         "injury_note": "Upper Body"
         },
         {
-         "editorial_team_full_name": "Dallas Stars"
+         "editorial_player_key": "nhl.p.30742"
         },
         {
-         "editorial_team_abbr": "DAL"
+         "editorial_team_key": "nhl.t.30"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/dallas/"
+         "editorial_team_full_name": "Minnesota Wild"
+        },
+        {
+         "editorial_team_abbr": "MIN"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/minnesota/"
         },
         {
          "is_keeper": {
@@ -199,17 +206,17 @@
          }
         },
         {
-         "uniform_number": "14"
+         "uniform_number": "22"
         },
         {
-         "display_position": "C,LW,RW"
+         "display_position": "C,RW"
         },
         {
          "headshot": {
           "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/JCdZSx4AnNtXVboW8gPIVg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4519.1.png"
+          "url": "https://s.yimg.com/iu/api/res/1.2/39sJJ9RPgRfFLKR8G1G4BA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/30742.1.png"
          },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/JCdZSx4AnNtXVboW8gPIVg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4519.1.png"
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/39sJJ9RPgRfFLKR8G1G4BA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/30742.1.png"
         },
         {
          "is_undroppable": "0"
@@ -226,15 +233,18 @@
            "position": "C"
           },
           {
-           "position": "LW"
+           "position": "RW"
           },
           {
-           "position": "RW"
+           "position": "IR+"
           }
          ]
         },
         {
          "eligible_positions_to_add": [
+          {
+           "position": "LW"
+          },
           {
            "position": "D"
           }
@@ -249,26 +259,133 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1795935567
+         "player_notes_last_timestamp": 1795978161
         }
        ],
        {
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 4
+          "value": 7
          },
          {
-          "delta": "-1"
+          "delta": "1"
          }
         ]
        }
       ]
      },
      "10": {
+      "player": [
+       [
+        {
+         "player_key": "477.p.4252"
+        },
+        {
+         "player_id": "4252"
+        },
+        {
+         "name": {
+          "ascii_first": "Lars",
+          "ascii_last": "Eller",
+          "first": "Lars",
+          "full": "Lars Eller",
+          "last": "Eller"
+         }
+        },
+        {
+         "url": "https://sports.yahoo.com/nhl/players/4252"
+        },
+        {
+         "editorial_player_key": "nhl.p.4252"
+        },
+        {
+         "editorial_team_key": "nhl.t.26"
+        },
+        {
+         "editorial_team_full_name": "Florida Panthers"
+        },
+        {
+         "editorial_team_abbr": "FLA"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/florida/"
+        },
+        {
+         "is_keeper": {
+          "cost": false,
+          "kept": false,
+          "status": false
+         }
+        },
+        {
+         "uniform_number": "20"
+        },
+        {
+         "display_position": "C"
+        },
+        {
+         "headshot": {
+          "size": "small",
+          "url": "https://s.yimg.com/iu/api/res/1.2/N9zgYTFDqe2m9Cs2DQQ3zg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4252.2.png"
+         },
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/N9zgYTFDqe2m9Cs2DQQ3zg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4252.2.png"
+        },
+        {
+         "is_undroppable": "0"
+        },
+        {
+         "position_type": "P"
+        },
+        {
+         "primary_position": "C"
+        },
+        {
+         "eligible_positions": [
+          {
+           "position": "C"
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
+          {
+           "position": "LW"
+          },
+          {
+           "position": "RW"
+          },
+          {
+           "position": "D"
+          }
+         ]
+        },
+        [],
+        [],
+        [],
+        [],
+        []
+       ],
+       {
+        "percent_owned": [
+         {
+          "coverage_type": "week",
+          "week": 10
+         },
+         {
+          "value": 1
+         },
+         {
+          "delta": "0"
+         }
+        ]
+       }
+      ]
+     },
+     "11": {
       "player": [
        [
         {
@@ -363,19 +480,19 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 5
          },
          {
-          "delta": "-2"
+          "delta": "0"
          }
         ]
        }
       ]
      },
-     "11": {
+     "12": {
       "player": [
        [
         {
@@ -474,7 +591,7 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "delta": "0"
@@ -483,7 +600,7 @@
        }
       ]
      },
-     "12": {
+     "13": {
       "player": [
        [
         {
@@ -578,19 +695,16 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 1
-         },
-         {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
       ]
      },
-     "13": {
+     "14": {
       "player": [
        [
         {
@@ -689,19 +803,19 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 38
          },
          {
-          "delta": "-3"
+          "delta": "-1"
          }
         ]
        }
       ]
      },
-     "14": {
+     "15": {
       "player": [
        [
         {
@@ -800,19 +914,19 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 78
          },
          {
-          "delta": "2"
+          "delta": "0"
          }
         ]
        }
       ]
      },
-     "15": {
+     "16": {
       "player": [
        [
         {
@@ -912,9 +1026,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795918421
         }
@@ -923,117 +1035,10 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 2
-         },
-         {
-          "delta": "1"
-         }
-        ]
-       }
-      ]
-     },
-     "16": {
-      "player": [
-       [
-        {
-         "player_key": "477.p.7832"
-        },
-        {
-         "player_id": "7832"
-        },
-        {
-         "name": {
-          "ascii_first": "Mark",
-          "ascii_last": "Kastelic",
-          "first": "Mark",
-          "full": "Mark Kastelic",
-          "last": "Kastelic"
-         }
-        },
-        {
-         "url": "https://sports.yahoo.com/nhl/players/7832"
-        },
-        {
-         "editorial_player_key": "nhl.p.7832"
-        },
-        {
-         "editorial_team_key": "nhl.t.1"
-        },
-        {
-         "editorial_team_full_name": "Boston Bruins"
-        },
-        {
-         "editorial_team_abbr": "BOS"
-        },
-        {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/boston/"
-        },
-        {
-         "is_keeper": {
-          "cost": false,
-          "kept": false,
-          "status": false
-         }
-        },
-        {
-         "uniform_number": "47"
-        },
-        {
-         "display_position": "C,RW"
-        },
-        {
-         "headshot": {
-          "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/NCoFyBnmE_uWokS1hRAzxA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/7832.1.png"
-         },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/NCoFyBnmE_uWokS1hRAzxA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/7832.1.png"
-        },
-        {
-         "is_undroppable": "0"
-        },
-        {
-         "position_type": "P"
-        },
-        {
-         "primary_position": "C"
-        },
-        {
-         "eligible_positions": [
-          {
-           "position": "C"
-          },
-          {
-           "position": "RW"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
-          {
-           "position": "LW"
-          },
-          {
-           "position": "D"
-          }
-         ]
-        },
-        [],
-        [],
-        [],
-        [],
-        []
-       ],
-       {
-        "percent_owned": [
-         {
-          "coverage_type": "week",
-          "week": 9
-         },
-         {
-          "value": 3
          },
          {
           "delta": "0"
@@ -1132,9 +1137,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795938611
         }
@@ -1143,13 +1146,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 3
          },
          {
-          "delta": "1"
+          "delta": "0"
          }
         ]
        }
@@ -1270,13 +1273,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 2
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -1381,13 +1384,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 3
          },
          {
-          "delta": "2"
+          "delta": "0"
          }
         ]
        }
@@ -1397,37 +1400,37 @@
       "player": [
        [
         {
-         "player_key": "477.p.6004"
+         "player_key": "477.p.4519"
         },
         {
-         "player_id": "6004"
+         "player_id": "4519"
         },
         {
          "name": {
-          "ascii_first": "Michael",
-          "ascii_last": "McCarron",
-          "first": "Michael",
-          "full": "Michael McCarron",
-          "last": "McCarron"
+          "ascii_first": "Jamie",
+          "ascii_last": "Benn",
+          "first": "Jamie",
+          "full": "Jamie Benn",
+          "last": "Benn"
          }
         },
         {
-         "url": "https://sports.yahoo.com/nhl/players/6004"
+         "url": "https://sports.yahoo.com/nhl/players/4519"
         },
         {
-         "editorial_player_key": "nhl.p.6004"
+         "editorial_player_key": "nhl.p.4519"
         },
         {
-         "editorial_team_key": "nhl.t.30"
+         "editorial_team_key": "nhl.t.9"
         },
         {
-         "editorial_team_full_name": "Minnesota Wild"
+         "editorial_team_full_name": "Dallas Stars"
         },
         {
-         "editorial_team_abbr": "MIN"
+         "editorial_team_abbr": "DAL"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/minnesota/"
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/dallas/"
         },
         {
          "is_keeper": {
@@ -1437,17 +1440,17 @@
          }
         },
         {
-         "uniform_number": "47"
+         "uniform_number": "14"
         },
         {
-         "display_position": "C"
+         "display_position": "C,LW,RW"
         },
         {
          "headshot": {
           "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/xlhHQryoEFkn6t5yqdie7A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/6004.1.png"
+          "url": "https://s.yimg.com/iu/api/res/1.2/JCdZSx4AnNtXVboW8gPIVg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4519.1.png"
          },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/xlhHQryoEFkn6t5yqdie7A--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/6004.1.png"
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/JCdZSx4AnNtXVboW8gPIVg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4519.1.png"
         },
         {
          "is_undroppable": "0"
@@ -1462,17 +1465,17 @@
          "eligible_positions": [
           {
            "position": "C"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
+          },
           {
            "position": "LW"
           },
           {
            "position": "RW"
-          },
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
           {
            "position": "D"
           }
@@ -1480,21 +1483,25 @@
         },
         [],
         [],
+        {
+         "has_player_notes": 1
+        },
         [],
-        [],
-        []
+        {
+         "player_notes_last_timestamp": 1795935567
+        }
        ],
        {
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 13
+          "value": 4
          },
          {
-          "delta": "4"
+          "delta": "0"
          }
         ]
        }
@@ -1595,13 +1602,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 12
          },
          {
-          "delta": "-5"
+          "delta": "0"
          }
         ]
        }
@@ -1708,7 +1715,7 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 2
@@ -1819,7 +1826,7 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "delta": "0"
@@ -1918,9 +1925,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795936169
         }
@@ -1929,13 +1934,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 12
          },
          {
-          "delta": "-3"
+          "delta": "0"
          }
         ]
        }
@@ -2040,13 +2045,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 33
+          "value": 32
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -2151,13 +2156,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 6
+          "value": 8
          },
          {
-          "delta": "4"
+          "delta": "2"
          }
         ]
        }
@@ -2253,9 +2258,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795886442
         }
@@ -2264,13 +2267,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 16
          },
          {
-          "delta": "-6"
+          "delta": "0"
          }
         ]
        }
@@ -2377,13 +2380,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 9
          },
          {
-          "delta": "3"
+          "delta": "0"
          }
         ]
        }
@@ -2479,9 +2482,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795936948
         }
@@ -2490,7 +2491,7 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 1
@@ -2603,13 +2604,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 9
          },
          {
-          "delta": "3"
+          "delta": "0"
          }
         ]
        }
@@ -2710,13 +2711,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
           "value": 3
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -2726,37 +2727,37 @@
       "player": [
        [
         {
-         "player_key": "477.p.4252"
+         "player_key": "477.p.7832"
         },
         {
-         "player_id": "4252"
+         "player_id": "7832"
         },
         {
          "name": {
-          "ascii_first": "Lars",
-          "ascii_last": "Eller",
-          "first": "Lars",
-          "full": "Lars Eller",
-          "last": "Eller"
+          "ascii_first": "Mark",
+          "ascii_last": "Kastelic",
+          "first": "Mark",
+          "full": "Mark Kastelic",
+          "last": "Kastelic"
          }
         },
         {
-         "url": "https://sports.yahoo.com/nhl/players/4252"
+         "url": "https://sports.yahoo.com/nhl/players/7832"
         },
         {
-         "editorial_player_key": "nhl.p.4252"
+         "editorial_player_key": "nhl.p.7832"
         },
         {
-         "editorial_team_key": "nhl.t.26"
+         "editorial_team_key": "nhl.t.1"
         },
         {
-         "editorial_team_full_name": "Florida Panthers"
+         "editorial_team_full_name": "Boston Bruins"
         },
         {
-         "editorial_team_abbr": "FLA"
+         "editorial_team_abbr": "BOS"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/florida/"
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/boston/"
         },
         {
          "is_keeper": {
@@ -2766,17 +2767,17 @@
          }
         },
         {
-         "uniform_number": "20"
+         "uniform_number": "47"
         },
         {
-         "display_position": "C"
+         "display_position": "C,RW"
         },
         {
          "headshot": {
           "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/N9zgYTFDqe2m9Cs2DQQ3zg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4252.2.png"
+          "url": "https://s.yimg.com/iu/api/res/1.2/NCoFyBnmE_uWokS1hRAzxA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/7832.1.png"
          },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/N9zgYTFDqe2m9Cs2DQQ3zg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4252.2.png"
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/NCoFyBnmE_uWokS1hRAzxA--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/7832.1.png"
         },
         {
          "is_undroppable": "0"
@@ -2791,6 +2792,9 @@
          "eligible_positions": [
           {
            "position": "C"
+          },
+          {
+           "position": "RW"
           }
          ]
         },
@@ -2798,9 +2802,6 @@
          "eligible_positions_to_add": [
           {
            "position": "LW"
-          },
-          {
-           "position": "RW"
           },
           {
            "position": "D"
@@ -2817,13 +2818,13 @@
         "percent_owned": [
          {
           "coverage_type": "week",
-          "week": 9
+          "week": 10
          },
          {
-          "value": 1
+          "value": 4
          },
          {
-          "delta": "0"
+          "delta": "1"
          }
         ]
        }
@@ -2834,7 +2835,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "149.45816993713ms",
+  "time": "122.6589679718ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=C;sort=AR;count=25;start=25/percent_owned"
  }
