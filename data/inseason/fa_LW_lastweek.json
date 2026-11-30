@@ -278,9 +278,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795964737
         }
@@ -638,11 +636,14 @@
          "url": "https://sports.yahoo.com/nhl/players/32775"
         },
         {
-         "status": "DTD",
-         "status_full": "Day-to-Day"
+         "status": "IR",
+         "status_full": "Injured Reserve"
         },
         {
          "injury_note": "Lower Body"
+        },
+        {
+         "on_disabled_list": "1"
         },
         {
          "editorial_player_key": "nhl.p.32775"
@@ -697,6 +698,9 @@
            "position": "LW"
           },
           {
+           "position": "IR"
+          },
+          {
            "position": "IR+"
           }
          ]
@@ -716,9 +720,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1795928864
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796065944
         }
        ],
        {
@@ -858,9 +864,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795965548
         }
@@ -2274,9 +2278,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795978267
         }
@@ -3404,9 +3406,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795963756
         }
@@ -3605,7 +3605,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "107.342004776ms",
+  "time": "111.81783676147ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=LW;sort=AR;count=25;start=0/stats;type=lastweek"
  }

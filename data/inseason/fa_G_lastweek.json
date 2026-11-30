@@ -124,11 +124,24 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1795704656
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796059857
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-01"
+         },
+         {
+          "is_starting": 1
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -296,19 +309,19 @@
           {
            "stat": {
             "stat_id": "25",
-            "value": "20"
+            "value": "21"
            }
           },
           {
            "stat": {
             "stat_id": "24",
-            "value": "23"
+            "value": "24"
            }
           },
           {
            "stat": {
             "stat_id": "26",
-            "value": ".870"
+            "value": ".875"
            }
           },
           {
@@ -407,6 +420,17 @@
         [],
         []
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-01"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -620,6 +644,13 @@
          "url": "https://sports.yahoo.com/nhl/players/5529"
         },
         {
+         "status": "DTD",
+         "status_full": "Day-to-Day"
+        },
+        {
+         "injury_note": "Illness"
+        },
+        {
          "editorial_player_key": "nhl.p.5529"
         },
         {
@@ -667,6 +698,9 @@
          "eligible_positions": [
           {
            "position": "G"
+          },
+          {
+           "position": "IR+"
           }
          ]
         },
@@ -678,9 +712,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1795879233
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796064467
         }
        ],
        {
@@ -1802,9 +1838,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1795678849
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796055099
         }
        ],
        {
@@ -2354,9 +2392,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1795845952
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796052804
         }
        ],
        {
@@ -2492,9 +2532,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795963860
         }
@@ -2632,9 +2670,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1795966301
         }
@@ -3057,6 +3093,17 @@
         [],
         []
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-01"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -3529,7 +3576,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "120.12100219727ms",
+  "time": "161.93103790283ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=0/stats;type=lastweek"
  }
