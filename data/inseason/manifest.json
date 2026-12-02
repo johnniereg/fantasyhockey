@@ -11,29 +11,29 @@
   },
   "fa_snapshot": {
    "date": "2026-12-02",
-   "players": 204,
-   "rows_read": 392
+   "players": 209,
+   "rows_read": 383
   },
   "goalie_starts": {
-   "games_added": 8,
+   "games_added": 1,
    "games_pending": 0,
-   "rows": 1772
+   "rows": 1776
   },
   "scoreboard_archive": {
    "archived": "scoreboard_week_09.json"
   },
   "skater_games": {
-   "games_added": 8,
+   "games_added": 1,
    "games_pending": 0
   },
   "waivers_0": "saved",
   "waivers_1": "saved"
  },
  "extras_errors": {},
- "fetched_at_utc": "2026-12-02T05:54:55+00:00",
- "finished_at_utc": "2026-12-02T05:55:23+00:00",
+ "fetched_at_utc": "2026-12-02T10:41:01+00:00",
+ "finished_at_utc": "2026-12-02T10:41:31+00:00",
  "games": {
-  "live_now": 1,
+  "live_now": 0,
   "today": {
    "all_final": false,
    "date": "2026-12-02",
@@ -41,9 +41,9 @@
    "games": 3
   },
   "yesterday": {
-   "all_final": false,
+   "all_final": true,
    "date": "2026-12-01",
-   "final": 8,
+   "final": 9,
    "games": 9
   }
  },
@@ -116,7 +116,7 @@
   "2026-12-06"
  ],
  "team_key": "477.l.12088.t.1",
- "trigger": "schedule:schedule",
+ "trigger": "workflow_dispatch:morning",
  "warnings": [],
  "week_dates": {
   "10": [
