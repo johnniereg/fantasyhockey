@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-03T05:22-05:00 ET (data 2026-12-03T10:21:35+00:00 UTC)
+# AGM moves — 2026-12-03T05:41-05:00 ET (data 2026-12-03T10:40:49+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -6,41 +6,45 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
-| G | 11.8 | 11.3 | 54% | 9.6 | 9.1 |
-| A | 15.5 | 22.7 | 9% | 3.07 | 6.86 |
-| PPP | 8.6 | 12.6 | 16% | 6.14 | 11.17 |
-| PIM | 17.1 | 16.7 | 52% | 3.65 | 2.9 |
-| +/- | 5.4 | 1.5 | 71% | 4.77 | 3.99 |
-| GWG | 2.3 | 2.3 | 52% | 24.75 | 23.35 |
+| G | 11.5 | 11.3 | 52% | 9.72 | 9.1 |
+| A | 14.7 | 22.7 | 7% | 2.44 | 6.86 |
+| PPP | 8.1 | 12.6 | 12% | 5.18 | 11.16 |
+| PIM | 16.7 | 16.7 | 50% | 3.68 | 2.9 |
+| +/- | 6.1 | 1.5 | 74% | 4.51 | 3.99 |
+| GWG | 2.3 | 2.3 | 51% | 24.96 | 23.35 |
 
 ## Recommended moves (3 adds left this week)
 
 _Gain = percentage points of category wins (+10 = +0.1 categories). This week counts nights from tomorrow; later weeks = average per future week._
 
-- **Add Brayden Point** (TBL C) · **drop Moritz Seider** (DET) — week +2.7 (1 vs 1 games left), later weeks +15.0/wk
+- **Add Brayden Point** (TBL C) · **drop Sean Walker** (CAR) — week +2.5 (1 vs 1 games left), later weeks +24.1/wk
   - add proj/g: {'G': 0.35, 'A': 0.56, 'PPP': 0.26, 'PIM': 0.25, 'PM': 0.16, 'GWG': 0.05}
-  - drop proj/g: {'G': 0.08, 'A': 0.56, 'PPP': 0.26, 'PIM': 0.66, 'PM': 0.01, 'GWG': 0.01}
+  - drop proj/g: {'G': 0.15, 'A': 0.26, 'PPP': 0.02, 'PIM': 0.78, 'PM': 0.19, 'GWG': 0.02}
   - REPEAT: top pick on 1 earlier day(s), listed on 2 since 2026-11-30
-- **Add Jake Neighbours** (STL LW,RW) · **drop Will Smith** (SJS, keeper) — week +5.2 (2 vs 2 games left), later weeks +13.2/wk
+- **Add Jake Neighbours** (STL LW,RW) · **drop Will Smith** (SJS, keeper) — week +5.0 (2 vs 2 games left), later weeks +13.2/wk
   - add proj/g: {'G': 0.27, 'A': 0.45, 'PPP': 0.22, 'PIM': 0.65, 'PM': 0.04, 'GWG': 0.04}
   - drop proj/g: {'G': 0.28, 'A': 0.39, 'PPP': 0.22, 'PIM': 0.33, 'PM': -0.21, 'GWG': 0.04}
   - REPEAT: top pick on 2 earlier day(s), listed on 3 since 2026-11-30
+- **Add Pavel Zacha** (BOS C,LW) · **drop Moritz Seider** (DET) — week +1.7 (1 vs 1 games left), later weeks +11.2/wk
+  - add proj/g: {'G': 0.31, 'A': 0.5, 'PPP': 0.29, 'PIM': 0.31, 'PM': 0.0, 'GWG': 0.05}
+  - drop proj/g: {'G': 0.08, 'A': 0.56, 'PPP': 0.26, 'PIM': 0.66, 'PM': 0.01, 'GWG': 0.01}
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
 
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Brayden Point | TBL | Moritz Seider | +2.7 | +15.0 | yes | 1 / 4 | 18.8 → 18.2 (-0.7) | 0 | 221 | 2 |
-| Jake Neighbours | STL | Will Smith | +5.2 | +13.2 | yes | 2 / 4 | 16.1 → 18.6 (2.8) | 1 | 228 | 3 |
-| Pavel Zacha | BOS | Moritz Seider | +1.7 | +11.2 | yes | 1 / 4 | 19.3 → 19.7 (0.4) | 2 | 238 | 2 |
-| Gabriel Landeskog | COL | Moritz Seider | +3.9 | +6.2 | yes | 1 / 3 | 15.5 → 17.9 (2.7) | 2 | 60 | 1 |
-| JJ Peterka | BOS | Moritz Seider | +1.5 | +6.4 | yes | 1 / 4 | 18.0 → 20.6 (2.9) | 0 | 241 | 0 |
-| Sam Bennett | FLA | Moritz Seider | +3.5 | +4.4 | yes | 1 / 3 | 17.1 → 15.9 (-1.3) | 2 | 221 | 0 |
-| Matthew Knies | CBJ | Moritz Seider | +0.7 | +5.6 | yes | 1 / 4 | 18.7 → 19.4 (0.9) | 3 | 237 | 0 |
-| Bo Horvat | NYI | Moritz Seider | +2.1 | +4.6 | yes | 1 / 3 | 20.8 → 19.9 (-1.0) | 1 | 230 | 7 |
+| Brayden Point | TBL | Sean Walker | +2.5 | +24.1 | yes | 1 / 4 | 18.8 → 18.2 (-0.7) | 0 | 221 | 2 |
+| Jake Neighbours | STL | Sean Walker | +10.6 | +19.0 | yes | 2 / 4 | 16.1 → 18.6 (2.8) | 1 | 228 | 3 |
+| Pavel Zacha | BOS | Sean Walker | +1.5 | +20.4 | yes | 1 / 4 | 19.3 → 19.7 (0.4) | 2 | 238 | 2 |
+| Gabriel Landeskog | COL | Sean Walker | +3.9 | +15.4 | yes | 1 / 3 | 15.5 → 17.9 (2.7) | 2 | 60 | 1 |
+| JJ Peterka | BOS | Sean Walker | +1.5 | +15.6 | yes | 1 / 4 | 18.0 → 20.6 (2.9) | 0 | 241 | 0 |
+| Sam Bennett | FLA | Sean Walker | +3.7 | +13.5 | yes | 1 / 3 | 17.1 → 15.9 (-1.3) | 2 | 221 | 0 |
+| Matthew Knies | CBJ | Sean Walker | +0.7 | +14.8 | yes | 1 / 4 | 18.7 → 19.4 (0.9) | 3 | 237 | 0 |
+| Bo Horvat | NYI | Sean Walker | +2.1 | +13.7 | yes | 1 / 3 | 20.8 → 19.9 (-1.0) | 1 | 230 | 7 |
 
 ## Drop order (lowest projected value first, all skaters)
 
+- Sean Walker (CAR) 6.9
 - Will Smith (SJS) 8.7 · keeper
 - Moritz Seider (DET) 9.76
 - Ivan Demidov (MTL) 11.12 · keeper
@@ -48,7 +52,6 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 - Miro Heiskanen (DAL) 11.59 · keeper (top-8, protected)
 - Jack Quinn (BUF) 11.79
 - Mikael Granlund (ANA) 13.37
-- J.T. Miller (NYR) 13.75
 
 ## Goalies — starters first, ranked by team goals against and win % (blend of last season and this)
 
