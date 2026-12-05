@@ -666,11 +666,14 @@
            "url": "https://sports.yahoo.com/nhl/players/7264"
           },
           {
-           "status": "DTD",
-           "status_full": "Day-to-Day"
+           "status": "IR",
+           "status_full": "Injured Reserve"
           },
           {
            "injury_note": "Lower Body"
+          },
+          {
+           "on_disabled_list": "1"
           },
           {
            "editorial_player_key": "nhl.p.7264"
@@ -725,6 +728,9 @@
              "position": "RW"
             },
             {
+             "position": "IR"
+            },
+            {
              "position": "IR+"
             }
            ]
@@ -744,9 +750,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1796140677
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1796487141
           }
          ],
          {
@@ -892,109 +900,6 @@
         "player": [
          [
           {
-           "player_key": "477.p.30111"
-          },
-          {
-           "player_id": "30111"
-          },
-          {
-           "name": {
-            "ascii_first": "Devon",
-            "ascii_last": "Levi",
-            "first": "Devon",
-            "full": "Devon Levi",
-            "last": "Levi"
-           }
-          },
-          {
-           "url": "https://sports.yahoo.com/nhl/players/30111"
-          },
-          {
-           "editorial_player_key": "nhl.p.30111"
-          },
-          {
-           "editorial_team_key": "nhl.t.6"
-          },
-          {
-           "editorial_team_full_name": "Edmonton Oilers"
-          },
-          {
-           "editorial_team_abbr": "EDM"
-          },
-          {
-           "editorial_team_url": "https://sports.yahoo.com/nhl/teams/edmonton/"
-          },
-          {
-           "is_keeper": {
-            "cost": false,
-            "kept": false,
-            "status": false
-           }
-          },
-          {
-           "uniform_number": "27"
-          },
-          {
-           "display_position": "G"
-          },
-          {
-           "headshot": {
-            "size": "small",
-            "url": "https://s.yimg.com/iu/api/res/1.2/whji1xLavuIA7Ruu37cgww--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/30111.1.png"
-           },
-           "image_url": "https://s.yimg.com/iu/api/res/1.2/whji1xLavuIA7Ruu37cgww--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/30111.1.png"
-          },
-          {
-           "is_undroppable": "0"
-          },
-          {
-           "position_type": "G"
-          },
-          {
-           "primary_position": "G"
-          },
-          {
-           "eligible_positions": [
-            {
-             "position": "G"
-            }
-           ]
-          },
-          {
-           "eligible_positions_to_add": []
-          },
-          [],
-          [],
-          {
-           "has_player_notes": 1
-          },
-          {
-           "has_recent_player_notes": 1
-          },
-          {
-           "player_notes_last_timestamp": 1796405193
-          }
-         ],
-         {
-          "selected_position": [
-           {
-            "coverage_type": "date",
-            "date": "2026-12-05"
-           },
-           {
-            "position": "G"
-           },
-           {
-            "is_flex": 0
-           }
-          ]
-         }
-        ]
-       },
-       "16": {
-        "player": [
-         [
-          {
            "player_key": "477.p.6078"
           },
           {
@@ -1076,6 +981,109 @@
           },
           {
            "player_notes_last_timestamp": 1796406833
+          }
+         ],
+         {
+          "selected_position": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-05"
+           },
+           {
+            "position": "G"
+           },
+           {
+            "is_flex": 0
+           }
+          ]
+         }
+        ]
+       },
+       "16": {
+        "player": [
+         [
+          {
+           "player_key": "477.p.30111"
+          },
+          {
+           "player_id": "30111"
+          },
+          {
+           "name": {
+            "ascii_first": "Devon",
+            "ascii_last": "Levi",
+            "first": "Devon",
+            "full": "Devon Levi",
+            "last": "Levi"
+           }
+          },
+          {
+           "url": "https://sports.yahoo.com/nhl/players/30111"
+          },
+          {
+           "editorial_player_key": "nhl.p.30111"
+          },
+          {
+           "editorial_team_key": "nhl.t.6"
+          },
+          {
+           "editorial_team_full_name": "Edmonton Oilers"
+          },
+          {
+           "editorial_team_abbr": "EDM"
+          },
+          {
+           "editorial_team_url": "https://sports.yahoo.com/nhl/teams/edmonton/"
+          },
+          {
+           "is_keeper": {
+            "cost": false,
+            "kept": false,
+            "status": false
+           }
+          },
+          {
+           "uniform_number": "27"
+          },
+          {
+           "display_position": "G"
+          },
+          {
+           "headshot": {
+            "size": "small",
+            "url": "https://s.yimg.com/iu/api/res/1.2/whji1xLavuIA7Ruu37cgww--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/30111.1.png"
+           },
+           "image_url": "https://s.yimg.com/iu/api/res/1.2/whji1xLavuIA7Ruu37cgww--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/30111.1.png"
+          },
+          {
+           "is_undroppable": "0"
+          },
+          {
+           "position_type": "G"
+          },
+          {
+           "primary_position": "G"
+          },
+          {
+           "eligible_positions": [
+            {
+             "position": "G"
+            }
+           ]
+          },
+          {
+           "eligible_positions_to_add": []
+          },
+          [],
+          [],
+          {
+           "has_player_notes": 1
+          },
+          {
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1796405193
           }
          ],
          {
@@ -1184,9 +1192,7 @@
           {
            "has_player_notes": 1
           },
-          {
-           "has_recent_player_notes": 1
-          },
+          [],
           {
            "player_notes_last_timestamp": 1796393101
           }
@@ -1993,7 +1999,7 @@
     }
    }
   ],
-  "time": "72.911024093628ms",
+  "time": "139.34683799744ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.9/roster;date=2026-12-05/players"
  }

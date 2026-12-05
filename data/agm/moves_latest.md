@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-05T05:41-05:00 ET (data 2026-12-05T10:41:13+00:00 UTC)
+# AGM moves — 2026-12-05T12:18-05:00 ET (data 2026-12-05T17:17:59+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -6,12 +6,12 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
-| G | 14.5 | 12.6 | 74% | 10.9 | 9.11 |
-| A | 17.1 | 24.4 | 3% | 1.8 | 6.88 |
-| PPP | 10.7 | 14.0 | 12% | 7.28 | 11.21 |
-| PIM | 13.2 | 16.2 | 37% | 4.27 | 2.91 |
-| +/- | 9.8 | 2.9 | 89% | 3.34 | 3.99 |
-| GWG | 1.7 | 2.7 | 19% | 23.38 | 23.38 |
+| G | 14.5 | 12.4 | 75% | 10.65 | 9.11 |
+| A | 17.1 | 24.3 | 3% | 1.88 | 6.88 |
+| PPP | 10.7 | 14.1 | 12% | 7.03 | 11.2 |
+| PIM | 13.2 | 16.5 | 36% | 4.2 | 2.91 |
+| +/- | 9.8 | 2.8 | 90% | 3.22 | 3.99 |
+| GWG | 1.7 | 2.7 | 20% | 23.74 | 23.38 |
 
 ## Recommended moves (2 adds left this week)
 
@@ -31,12 +31,12 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brayden Point | TBL | Sean Walker | +0.0 | +23.7 | yes | 0 / 4 | 18.8 → 18.2 (-0.7) | 0 | 221 | 4 |
 | Gabriel Landeskog | COL | Sean Walker | +0.0 | +14.7 | yes | 0 / 3 | 15.6 → 17.6 (2.2) | 2 | 60 | 1 |
-| Mason Marchment | SJS | Sean Walker | +9.7 | +9.6 | yes | 1 / 3 | 16.2 → 14.8 (-1.6) | 2 | 211 | 0 |
+| Mason Marchment | SJS | Sean Walker | +9.6 | +9.6 | yes | 1 / 3 | 16.2 → 14.8 (-1.6) | 2 | 211 | 0 |
 | Ryan Leonard | WSH | Sean Walker | +0.0 | +14.3 | yes | 0 / 3 | 14.6 → 16.2 (1.9) | 2 | 84 | 0 |
 | Matthew Knies | CBJ | Sean Walker | +0.0 | +14.2 | yes | 0 / 4 | 18.7 → 18.7 (-0.0) | 3 | 237 | 0 |
-| Anthony Cirelli | TBL | Sean Walker | +0.0 | +14.2 | yes | 0 / 4 | 17.3 → 18.6 (1.4) | 1 | 230 | 0 |
-| Jack Quinn | BUF | Sean Walker | +9.6 | +9.3 | yes | 1 / 2 | 18.7 → 17.9 (-0.9) | 0 | 183 | 0 |
+| Jack Quinn | BUF | Sean Walker | +9.5 | +9.3 | yes | 1 / 2 | 18.7 → 17.9 (-0.9) | 0 | 183 | 0 |
 | Nico Hischier | NJD | Sean Walker | +0.0 | +13.5 | yes | 0 / 3 | 18.2 → 17.4 (-0.9) | 1 | 228 | 1 |
+| Dylan Cozens | OTT | Sean Walker | +8.7 | +8.9 | yes | 1 / 3 | 17.3 → 16.2 (-1.3) | 0 | 243 | 2 |
 
 ## Drop order (lowest projected value first, all skaters)
 
@@ -46,7 +46,7 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 - JJ Peterka (BOS) 10.2
 - Ivan Demidov (MTL) 11.15 · keeper
 - Carter Verhaeghe (FLA) 11.28
-- Miro Heiskanen (DAL) 11.6 · keeper (top-8, protected)
+- Miro Heiskanen (DAL) 11.59 · keeper (top-8, protected)
 - Mikael Granlund (ANA) 13.59
 
 ## Goalies — starters first, ranked by team goals against and win % (blend of last season and this)
@@ -58,7 +58,7 @@ _Individual save % doesn't predict next season (tested r = -0.12); team defence 
 | Karel Vejmelka | UTA | ✔ | 0.67 | 19 | 0 | 0.0 | 0.519 | 3.29 | 25.9 | 0.874 |
 | Dustin Wolf | CGY | ✔ | 0.5 | 16 | 0 | 0.0 | 0.406 | 3.25 | 29.6 | 0.881 |
 | Joey Daccord | SEA | ✔ | 0.8 | 14 | 1 | 0.8 | 0.453 | 3.35 | 29.3 | 0.876 |
-| Daniil Tarasov | DET |  | 0.5 | 11 | 0 | 0.0 | 0.417 | 2.96 | 26.4 | 0.920 |
+| Daniil Tarasov | DET |  | 0.5 | 11 | 0 | 0.0 | 0.417 | 2.96 | 26.4 | 0.921 |
 | John Gibson | DET |  | 0.5 | 16 | 0 | 0.0 | 0.417 | 2.96 | 26.4 | 0.869 |
 | Cam Talbot | CBJ |  | 0.67 | 14 | 0 | 0.0 | 0.451 | 3.07 | 28.5 | 0.906 |
 | Stuart Skinner | WPG |  | 0.67 | 21 | 1 | 0.7 | 0.451 | 3.17 | 28.0 | 0.888 |
