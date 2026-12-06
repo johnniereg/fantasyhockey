@@ -3675,32 +3675,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
       "id": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.36"
-       },
-       {
-        "providerId": 9,
-        "value": "+140"
-       },
-       {
-        "providerId": 7,
-        "value": "+132"
-       },
-       {
-        "providerId": 8,
-        "value": "+139"
-       },
-       {
-        "providerId": 6,
-        "value": "1.64"
-       },
-       {
-        "providerId": 10,
-        "value": "3.20"
-       }
-      ],
       "placeName": {
        "default": "Detroit"
       },
@@ -3708,12 +3682,16 @@
        "default": "Detroit",
        "fr": "de Detroit"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/det-at-bos-condensed-game-6409324540112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/det-vs-bos/2026/12/05/2026020464",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "BOS",
@@ -3724,32 +3702,6 @@
       "homeSplitSquad": false,
       "id": 6,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.61"
-       },
-       {
-        "providerId": 9,
-        "value": "-166"
-       },
-       {
-        "providerId": 7,
-        "value": "-160"
-       },
-       {
-        "providerId": 8,
-        "value": "-169"
-       },
-       {
-        "providerId": 6,
-        "value": "2.27"
-       },
-       {
-        "providerId": 10,
-        "value": "2.03"
-       }
-      ],
       "placeName": {
        "default": "Boston"
       },
@@ -3757,19 +3709,19 @@
        "default": "Boston",
        "fr": "de Boston"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BOS/20262027/BOS-radio.m3u8"
+      "score": 6
      },
      "id": 2026020464,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-05T18:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/010064EDC53B7B22?brand=nhl&wt.mc_id=NHL_LEAGUE_BOS_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_BOS&utm_content=SCHED_PG_GM18",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/010064EDC53B7B22?brand=nhl&wt.mc_id=NHL_LEAGUE_BOS_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_BOS&utm_content=SCHED_PG_GM18",
+     "threeMinRecap": "/video/det-at-bos-recap-6409324353112",
+     "threeMinRecapFr": "/fr/video/det-vs-bos-05-12-2026-resume-6409325297112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3797,7 +3749,25 @@
       "default": "TD Garden"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "M."
+      },
+      "lastName": {
+       "default": "Lohrei"
+      },
+      "playerId": 8482511
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Swayman"
+      },
+      "playerId": 8480280
+     }
     },
     {
      "awayTeam": {
@@ -3809,32 +3779,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/FLA_dark.svg",
       "id": 13,
       "logo": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.97"
-       },
-       {
-        "providerId": 9,
-        "value": "-102"
-       },
-       {
-        "providerId": 7,
-        "value": "-105"
-       },
-       {
-        "providerId": 8,
-        "value": "-104"
-       },
-       {
-        "providerId": 6,
-        "value": "1.92"
-       },
-       {
-        "providerId": 10,
-        "value": "2.60"
-       }
-      ],
       "placeName": {
        "default": "Florida",
        "fr": "Floride"
@@ -3843,12 +3787,17 @@
        "default": "Florida",
        "fr": "de la Floride"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/FLA/20262027/FLA-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/fla-at-mtl-condensed-game-6409324332112",
+     "condensedGameFr": "/fr/video/match-condense-panthers-canadiens-05-12-2026-6409324335112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/fla-vs-mtl/2026/12/05/2026020465",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "MTL",
@@ -3859,32 +3808,6 @@
       "homeSplitSquad": false,
       "id": 8,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.87"
-       },
-       {
-        "providerId": 9,
-        "value": "-118"
-       },
-       {
-        "providerId": 7,
-        "value": "-114"
-       },
-       {
-        "providerId": 8,
-        "value": "-118"
-       },
-       {
-        "providerId": 6,
-        "value": "1.87"
-       },
-       {
-        "providerId": 10,
-        "value": "2.45"
-       }
-      ],
       "placeName": {
        "default": "Montr\u00e9al"
       },
@@ -3892,19 +3815,19 @@
        "default": "Montr\u00e9al",
        "fr": "de Montr\u00e9al"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/MTL/20262027/MTL-radio.m3u8"
+      "score": 4
      },
      "id": 2026020465,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-05T18:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.ca/event/310064FACAE38799?lang=en-ca&brand=nhl&wt.mc_id=NHL_LEAGUE_MTL_SCHED_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_MTL&utm_content=SCHED_PG_GM15",
-     "ticketsLinkFr": "https://www.ticketmaster.ca/event/310064FACAE38799?lang=fr-ca&brand=nhl&wt.mc_id=NHL_LEAGUE_MTL_SCHED_PG_GM15&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_MTL&utm_content=SCHED_PG_GM15",
+     "threeMinRecap": "/video/fla-at-mtl-recap-6409324330112",
+     "threeMinRecapFr": "/fr/video/fla-vs-mtl-05-12-2026-resume-6409324035112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3932,7 +3855,25 @@
       "default": "Centre Bell"
      },
      "venueTimezone": "America/Montreal",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "N."
+      },
+      "lastName": {
+       "default": "Suzuki"
+      },
+      "playerId": 8480018
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Fowler"
+      },
+      "playerId": 8484170
+     }
     },
     {
      "awayTeam": {
@@ -3944,32 +3885,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "id": 29,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.15"
-       },
-       {
-        "providerId": 9,
-        "value": "+120"
-       },
-       {
-        "providerId": 7,
-        "value": "+116"
-       },
-       {
-        "providerId": 8,
-        "value": "+114"
-       },
-       {
-        "providerId": 6,
-        "value": "2.10"
-       },
-       {
-        "providerId": 10,
-        "value": "2.85"
-       }
-      ],
       "placeName": {
        "default": "Columbus"
       },
@@ -3977,12 +3892,16 @@
        "default": "Columbus",
        "fr": "de Columbus"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CBJ/20262027/CBJ-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/cbj-at-nsh-condensed-game-6409326629112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/cbj-vs-nsh/2026/12/05/2026020466",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NSH",
@@ -3993,32 +3912,6 @@
       "homeSplitSquad": false,
       "id": 18,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.73"
-       },
-       {
-        "providerId": 9,
-        "value": "-142"
-       },
-       {
-        "providerId": 7,
-        "value": "-140"
-       },
-       {
-        "providerId": 8,
-        "value": "-139"
-       },
-       {
-        "providerId": 6,
-        "value": "1.74"
-       },
-       {
-        "providerId": 10,
-        "value": "2.20"
-       }
-      ],
       "placeName": {
        "default": "Nashville"
       },
@@ -4026,19 +3919,19 @@
        "default": "Nashville",
        "fr": "de Nashville"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8"
+      "score": 1
      },
      "id": 2026020466,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-05T19:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1B006507F033E4FB?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM16",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1B006507F033E4FB?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM16",
+     "threeMinRecap": "/video/cbj-at-nsh-recap-6409327117112",
+     "threeMinRecapFr": "/fr/video/cbj-vs-nsh-05-12-2026-resume-6409327417112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4066,7 +3959,28 @@
       "default": "Bridgestone Arena"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "V."
+      },
+      "lastName": {
+       "cs": "Ni\u010du\u0161kin",
+       "default": "Nichushkin",
+       "fi": "Nitshushkin",
+       "sk": "Ni\u010du\u0161kin"
+      },
+      "playerId": 8477501
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Talbot"
+      },
+      "playerId": 8475660
+     }
     },
     {
      "awayTeam": {
@@ -4078,32 +3992,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
       "id": 1,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.71"
-       },
-       {
-        "providerId": 9,
-        "value": "-148"
-       },
-       {
-        "providerId": 7,
-        "value": "-144"
-       },
-       {
-        "providerId": 8,
-        "value": "-150"
-       },
-       {
-        "providerId": 6,
-        "value": "1.70"
-       },
-       {
-        "providerId": 10,
-        "value": "2.17"
-       }
-      ],
       "placeName": {
        "default": "New Jersey"
       },
@@ -4111,12 +3999,16 @@
        "default": "New Jersey",
        "fr": "du New Jersey"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NJD/20262027/NJD-radio.m3u8"
+      "score": 7
      },
+     "condensedGame": "/video/njd-at-pit-condensed-game-6409327775112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/njd-vs-pit/2026/12/05/2026020467",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "PIT",
@@ -4127,32 +4019,6 @@
       "homeSplitSquad": false,
       "id": 5,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.17"
-       },
-       {
-        "providerId": 9,
-        "value": "+124"
-       },
-       {
-        "providerId": 7,
-        "value": "+120"
-       },
-       {
-        "providerId": 8,
-        "value": "+122"
-       },
-       {
-        "providerId": 6,
-        "value": "2.15"
-       },
-       {
-        "providerId": 10,
-        "value": "2.90"
-       }
-      ],
       "placeName": {
        "default": "Pittsburgh"
       },
@@ -4160,19 +4026,19 @@
        "default": "Pittsburgh",
        "fr": "de Pittsburgh"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PIT/20262027/PIT-radio.m3u8"
+      "score": 4
      },
      "id": 2026020467,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-05T20:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/160064EAF5ADB8F8?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM14&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM14&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/160064EAF5ADB8F8?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM14&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM14&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
+     "threeMinRecap": "/video/njd-at-pit-recap-6409328960112",
+     "threeMinRecapFr": "/fr/video/njd-vs-pit-05-12-2026-resume-6409328755112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4193,7 +4059,25 @@
       "default": "PPG Paints Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Hughes"
+      },
+      "playerId": 8481559
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Allen"
+      },
+      "playerId": 8474596
+     }
     },
     {
      "awayTeam": {
@@ -4205,32 +4089,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "id": 15,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.62"
-       },
-       {
-        "providerId": 9,
-        "value": "-162"
-       },
-       {
-        "providerId": 7,
-        "value": "-162"
-       },
-       {
-        "providerId": 8,
-        "value": "-166"
-       },
-       {
-        "providerId": 6,
-        "value": "2.30"
-       },
-       {
-        "providerId": 10,
-        "value": "2.05"
-       }
-      ],
       "placeName": {
        "default": "Washington"
       },
@@ -4238,12 +4096,17 @@
        "default": "Washington",
        "fr": "de Washington"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/WSH/20262027/WSH-radio.m3u8"
+      "score": 10
      },
+     "condensedGame": "/video/wsh-at-cgy-condensed-game-6409329095112",
+     "condensedGameFr": "/fr/video/match-condense-capitals-flames-05-12-2026-6409327588112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/wsh-vs-cgy/2026/12/05/2026020468",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CGY",
@@ -4254,32 +4117,6 @@
       "homeSplitSquad": false,
       "id": 20,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.34"
-       },
-       {
-        "providerId": 9,
-        "value": "+136"
-       },
-       {
-        "providerId": 7,
-        "value": "+134"
-       },
-       {
-        "providerId": 8,
-        "value": "+136"
-       },
-       {
-        "providerId": 6,
-        "value": "1.62"
-       },
-       {
-        "providerId": 10,
-        "value": "3.15"
-       }
-      ],
       "placeName": {
        "default": "Calgary"
       },
@@ -4287,19 +4124,19 @@
        "default": "Calgary",
        "fr": "de Calgary"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CGY/20262027/CGY-radio.m3u8"
+      "score": 3
      },
      "id": 2026020468,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-05T20:30:00Z",
-     "ticketsLink": "https://www.ticketmaster.ca/event/110064FC82A0321B?brand=nhl&wt.mc_id=NHL_LEAGUE_CGY_SCHED_PG_GM15&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_CGY&utm_content=SCHED_PG_GM15",
-     "ticketsLinkFr": "https://www.ticketmaster.ca/event/110064FC82A0321B?brand=nhl&wt.mc_id=NHL_LEAGUE_CGY_SCHED_PG_GM15&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_CGY&utm_content=SCHED_PG_GM15",
+     "threeMinRecap": "/video/wsh-at-cgy-recap-6409328683112",
+     "threeMinRecapFr": "/fr/video/wsh-vs-cgy-05-12-2026-resume-6409330238112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -4327,7 +4164,25 @@
       "default": "Scotiabank Saddledome"
      },
      "venueTimezone": "America/Edmonton",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "D."
+      },
+      "lastName": {
+       "default": "Strome"
+      },
+      "playerId": 8478440
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "L."
+      },
+      "lastName": {
+       "default": "Thompson"
+      },
+      "playerId": 8480313
+     }
     },
     {
      "awayTeam": {
@@ -4339,32 +4194,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
       "id": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.25"
-       },
-       {
-        "providerId": 9,
-        "value": "+130"
-       },
-       {
-        "providerId": 7,
-        "value": "+126"
-       },
-       {
-        "providerId": 8,
-        "value": "+125"
-       },
-       {
-        "providerId": 6,
-        "value": "1.76"
-       },
-       {
-        "providerId": 10,
-        "value": "3.00"
-       }
-      ],
       "placeName": {
        "default": "Tampa Bay"
       },
@@ -4372,12 +4201,17 @@
        "default": "Tampa Bay",
        "fr": "de Tampa Bay"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TBL/20262027/TBL-radio.m3u8"
+      "score": 0
      },
+     "condensedGame": "/video/tbl-at-ott-condensed-game-6409335986112",
+     "condensedGameFr": "/fr/video/match-condense-lightning-senators-05-12-2026-6409334147112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/tbl-vs-ott/2026/12/05/2026020469",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "OTT",
@@ -4389,32 +4223,6 @@
       "homeSplitSquad": false,
       "id": 9,
       "logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.67"
-       },
-       {
-        "providerId": 9,
-        "value": "-155"
-       },
-       {
-        "providerId": 7,
-        "value": "-152"
-       },
-       {
-        "providerId": 8,
-        "value": "-153"
-       },
-       {
-        "providerId": 6,
-        "value": "2.07"
-       },
-       {
-        "providerId": 10,
-        "value": "2.15"
-       }
-      ],
       "placeName": {
        "default": "Ottawa"
       },
@@ -4422,19 +4230,19 @@
        "default": "Ottawa",
        "fr": "d'Ottawa"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/OTT/20262027/OTT-radio.m3u8"
+      "score": 4
      },
      "id": 2026020469,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.ca/event/31006507E6A02898?brand=ottawasenators&artistid=805997&landing=s&wt.mc_id=NHL_TEAM_OTT_SGT_PG_GM15&",
-     "ticketsLinkFr": "https://www.nhl.com/fr/senators/tickets/",
+     "threeMinRecap": "/video/tbl-at-ott-recap-6409334052112",
+     "threeMinRecapFr": "/fr/video/tbl-vs-ott-05-12-2026-resume-6409335989112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -4463,7 +4271,25 @@
       "fr": "Centre Canadian Tire"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "T."
+      },
+      "lastName": {
+       "default": "Kleven"
+      },
+      "playerId": 8482095
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "L."
+      },
+      "lastName": {
+       "default": "Ullmark"
+      },
+      "playerId": 8476999
+     }
     },
     {
      "awayTeam": {
@@ -4475,32 +4301,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/COL_dark.svg",
       "id": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.67"
-       },
-       {
-        "providerId": 9,
-        "value": "-148"
-       },
-       {
-        "providerId": 7,
-        "value": "-152"
-       },
-       {
-        "providerId": 8,
-        "value": "-151"
-       },
-       {
-        "providerId": 6,
-        "value": "1.67"
-       },
-       {
-        "providerId": 10,
-        "value": "2.10"
-       }
-      ],
       "placeName": {
        "default": "Colorado"
       },
@@ -4508,12 +4308,16 @@
        "default": "Colorado",
        "fr": "du Colorado"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/COL/20262027/COL-radio.m3u8"
+      "score": 4
      },
+     "condensedGame": "/video/col-at-nyr-condensed-game-6409335037112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/col-vs-nyr/2026/12/05/2026020470",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NYR",
@@ -4524,32 +4328,6 @@
       "homeSplitSquad": false,
       "id": 3,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.24"
-       },
-       {
-        "providerId": 9,
-        "value": "+124"
-       },
-       {
-        "providerId": 7,
-        "value": "+126"
-       },
-       {
-        "providerId": 8,
-        "value": "+123"
-       },
-       {
-        "providerId": 6,
-        "value": "2.22"
-       },
-       {
-        "providerId": 10,
-        "value": "3.00"
-       }
-      ],
       "placeName": {
        "default": "New York"
       },
@@ -4557,19 +4335,19 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8"
+      "score": 3
      },
      "id": 2026020470,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1DF4466?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM16&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1DF4466?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM16&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
+     "threeMinRecap": "/video/col-at-nyr-recap-6409335195112",
+     "threeMinRecapFr": "/fr/video/col-vs-nyr-05-12-2026-resume-6409335788112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4590,7 +4368,25 @@
       "default": "Madison Square Garden"
      },
      "venueTimezone": "America/New_York",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "N."
+      },
+      "lastName": {
+       "default": "Kadri"
+      },
+      "playerId": 8475172
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "S."
+      },
+      "lastName": {
+       "default": "Wedgewood"
+      },
+      "playerId": 8475809
+     }
     },
     {
      "awayTeam": {
@@ -4602,32 +4398,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "id": 10,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "3.17"
-       },
-       {
-        "providerId": 9,
-        "value": "+230"
-       },
-       {
-        "providerId": 7,
-        "value": "+230"
-       },
-       {
-        "providerId": 8,
-        "value": "+232"
-       },
-       {
-        "providerId": 6,
-        "value": "3.26"
-       },
-       {
-        "providerId": 10,
-        "value": "4.80"
-       }
-      ],
       "placeName": {
        "default": "Toronto"
       },
@@ -4635,12 +4405,16 @@
        "default": "Toronto",
        "fr": "de Toronto"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TOR/20262027/TOR-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/tor-at-car-condensed-game-6409335319112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/tor-vs-car/2026/12/05/2026020471",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CAR",
@@ -4651,32 +4425,6 @@
       "homeSplitSquad": false,
       "id": 12,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.36"
-       },
-       {
-        "providerId": 9,
-        "value": "-285"
-       },
-       {
-        "providerId": 7,
-        "value": "-285"
-       },
-       {
-        "providerId": 8,
-        "value": "-295"
-       },
-       {
-        "providerId": 6,
-        "value": "1.34"
-       },
-       {
-        "providerId": 10,
-        "value": "1.60"
-       }
-      ],
       "placeName": {
        "default": "Carolina",
        "fr": "Caroline"
@@ -4685,19 +4433,19 @@
        "default": "Carolina",
        "fr": "de la Caroline"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8"
+      "score": 4
      },
      "id": 2026020471,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BD7DD208?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCHED_PG_GM13&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCHED_PG_GM13",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BD7DD208?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCHED_PG_GM13&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCHED_PG_GM13",
+     "threeMinRecap": "/video/tor-at-car-recap-6409336587112",
+     "threeMinRecapFr": "/fr/video/tor-vs-car-05-12-2026-resume-6409334747112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -4732,7 +4480,25 @@
       "default": "Lenovo Center"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "S."
+      },
+      "lastName": {
+       "default": "Gostisbehere"
+      },
+      "playerId": 8476906
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "B."
+      },
+      "lastName": {
+       "default": "Bussi"
+      },
+      "playerId": 8483548
+     }
     },
     {
      "awayTeam": {
@@ -4744,32 +4510,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WPG_dark.svg",
       "id": 52,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.31"
-       },
-       {
-        "providerId": 9,
-        "value": "+136"
-       },
-       {
-        "providerId": 7,
-        "value": "+132"
-       },
-       {
-        "providerId": 8,
-        "value": "+135"
-       },
-       {
-        "providerId": 6,
-        "value": "2.32"
-       },
-       {
-        "providerId": 10,
-        "value": "3.10"
-       }
-      ],
       "placeName": {
        "default": "Winnipeg"
       },
@@ -4777,12 +4517,16 @@
        "default": "Winnipeg",
        "fr": "de Winnipeg"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/WPG/20262027/WPG-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/wpg-at-vgk-condensed-game-6409335196112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/wpg-vs-vgk/2026/12/05/2026020472",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "VGK",
@@ -4793,32 +4537,6 @@
       "homeSplitSquad": false,
       "id": 54,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.64"
-       },
-       {
-        "providerId": 9,
-        "value": "-162"
-       },
-       {
-        "providerId": 7,
-        "value": "-160"
-       },
-       {
-        "providerId": 8,
-        "value": "-165"
-       },
-       {
-        "providerId": 6,
-        "value": "1.61"
-       },
-       {
-        "providerId": 10,
-        "value": "2.05"
-       }
-      ],
       "placeName": {
        "default": "Vegas"
       },
@@ -4826,19 +4544,19 @@
        "default": "Vegas",
        "fr": "de Vegas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VGK/20262027/VGK-radio.m3u8"
+      "score": 3
      },
      "id": 2026020472,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T00:00:00Z",
-     "ticketsLink": "https://www.nhl.com/goldenknights/tickets/",
-     "ticketsLinkFr": "https://www.nhl.com/goldenknights/tickets/",
+     "threeMinRecap": "/video/wpg-at-vgk-recap-6409334153112",
+     "threeMinRecapFr": "/fr/video/wpg-vs-vgk-05-12-2026-resume-6409334920112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -4866,7 +4584,25 @@
       "default": "T-Mobile Arena"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "T."
+      },
+      "lastName": {
+       "default": "Hertl"
+      },
+      "playerId": 8476881
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Hart"
+      },
+      "playerId": 8479394
+     }
     },
     {
      "awayTeam": {
@@ -4878,32 +4614,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
       "id": 4,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.64"
-       },
-       {
-        "providerId": 9,
-        "value": "+170"
-       },
-       {
-        "providerId": 7,
-        "value": "+168"
-       },
-       {
-        "providerId": 8,
-        "value": "+170"
-       },
-       {
-        "providerId": 6,
-        "value": "1.48"
-       },
-       {
-        "providerId": 10,
-        "value": "3.75"
-       }
-      ],
       "placeName": {
        "default": "Philadelphia",
        "fr": "Philadelphie"
@@ -4912,12 +4622,16 @@
        "default": "Philadelphia",
        "fr": "de Philadelphie"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PHI/20262027/PHI-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/phi-at-min-condensed-game-6409336238112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/phi-vs-min/2026/12/05/2026020473",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "MIN",
@@ -4928,32 +4642,6 @@
       "homeSplitSquad": false,
       "id": 30,
       "logo": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.49"
-       },
-       {
-        "providerId": 9,
-        "value": "-205"
-       },
-       {
-        "providerId": 7,
-        "value": "-205"
-       },
-       {
-        "providerId": 8,
-        "value": "-209"
-       },
-       {
-        "providerId": 6,
-        "value": "2.65"
-       },
-       {
-        "providerId": 10,
-        "value": "1.83"
-       }
-      ],
       "placeName": {
        "default": "Minnesota"
       },
@@ -4961,19 +4649,19 @@
        "default": "Minnesota",
        "fr": "du Minnesota"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/MIN/20262027/MIN-radio.m3u8"
+      "score": 2
      },
      "id": 2026020473,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T01:00:00Z",
-     "ticketsLink": "https://mnwild.co/jv75bqfq",
-     "ticketsLinkFr": "https://mnwild.co/jv75bqfq",
+     "threeMinRecap": "/video/phi-at-min-recap-6409335542112",
+     "threeMinRecapFr": "/fr/video/phi-vs-min-05-12-2026-resume-6409337021112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -5001,7 +4689,25 @@
       "default": "Grand Casino Arena"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "B."
+      },
+      "lastName": {
+       "default": "Brink"
+      },
+      "playerId": 8481553
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "F."
+      },
+      "lastName": {
+       "default": "Gustavsson"
+      },
+      "playerId": 8479406
+     }
     },
     {
      "awayTeam": {
@@ -5013,28 +4719,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/UTA_dark.svg",
       "id": 68,
       "logo": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.96"
-       },
-       {
-        "providerId": 9,
-        "value": "-105"
-       },
-       {
-        "providerId": 7,
-        "value": "-104"
-       },
-       {
-        "providerId": 8,
-        "value": "-106"
-       },
-       {
-        "providerId": 6,
-        "value": "2.02"
-       }
-      ],
       "placeName": {
        "default": "Utah"
       },
@@ -5042,12 +4726,16 @@
        "default": "Utah",
        "fr": "de l'Utah"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/UTA/20262027/UTA-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/uta-at-lak-condensed-game-6409338777112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/uta-vs-lak/2026/12/05/2026020474",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "LAK",
@@ -5058,28 +4746,6 @@
       "homeSplitSquad": false,
       "id": 26,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.88"
-       },
-       {
-        "providerId": 9,
-        "value": "-115"
-       },
-       {
-        "providerId": 7,
-        "value": "-115"
-       },
-       {
-        "providerId": 8,
-        "value": "-116"
-       },
-       {
-        "providerId": 6,
-        "value": "1.80"
-       }
-      ],
       "placeName": {
        "default": "Los Angeles"
       },
@@ -5087,19 +4753,19 @@
        "default": "Los Angeles",
        "fr": "de Los Angeles"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/LAK/20262027/LAK-radio.m3u8"
+      "score": 4
      },
      "id": 2026020474,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T03:00:00Z",
-     "ticketsLink": "https://www.axs.com/events/1457750/la-kings-vs-utah-mammoth-tickets?skin=lakings&cpch=LAKSCHEDNHL&cpdn=website&cpdate=LAK261205&cpsrc=single-game&utm_source=LAKSCHEDNHL&utm_medium=NHLwebsite&utm_campaign=single-game&utm_content=LAK261205&tags=LAKWEB",
-     "ticketsLinkFr": "https://www.axs.com/events/1457750/la-kings-vs-utah-mammoth-tickets?skin=lakings&cpch=LAKSCHEDNHL&cpdn=website&cpdate=LAK261205&cpsrc=single-game&utm_source=LAKSCHEDNHL&utm_medium=NHLwebsite&utm_campaign=single-game&utm_content=LAK261205&tags=LAKWEB",
+     "threeMinRecap": "/video/uta-at-lak-recap-6409340636112",
+     "threeMinRecapFr": "/fr/video/uta-vs-lak-05-12-2026-resume-6409340130112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -5127,7 +4793,25 @@
       "default": "Crypto.com Arena"
      },
      "venueTimezone": "America/Los_Angeles",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Turcotte"
+      },
+      "playerId": 8481532
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Forsberg"
+      },
+      "playerId": 8476341
+     }
     },
     {
      "awayTeam": {
@@ -5139,32 +4823,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "id": 25,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.26"
-       },
-       {
-        "providerId": 9,
-        "value": "-375"
-       },
-       {
-        "providerId": 7,
-        "value": "-375"
-       },
-       {
-        "providerId": 8,
-        "value": "-382"
-       },
-       {
-        "providerId": 6,
-        "value": "1.25"
-       },
-       {
-        "providerId": 10,
-        "value": "1.50"
-       }
-      ],
       "placeName": {
        "default": "Dallas"
       },
@@ -5172,12 +4830,17 @@
        "default": "Dallas",
        "fr": "de Dallas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DAL/20262027/DAL-radio.m3u8"
+      "score": 5
      },
+     "condensedGame": "/video/dal-at-van-condensed-game-6409338866112",
+     "condensedGameFr": "/fr/video/match-condense-stars-canucks-05-12-2026-6409340132112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/dal-vs-van/2026/12/05/2026020475",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "VAN",
@@ -5188,32 +4851,6 @@
       "homeSplitSquad": false,
       "id": 23,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "3.93"
-       },
-       {
-        "providerId": 9,
-        "value": "+295"
-       },
-       {
-        "providerId": 7,
-        "value": "+290"
-       },
-       {
-        "providerId": 8,
-        "value": "+291"
-       },
-       {
-        "providerId": 6,
-        "value": "3.85"
-       },
-       {
-        "providerId": 10,
-        "value": "5.75"
-       }
-      ],
       "placeName": {
        "default": "Vancouver"
       },
@@ -5221,19 +4858,19 @@
        "default": "Vancouver",
        "fr": "de Vancouver"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VAN/20262027/VAN-radio.m3u8"
+      "score": 2
      },
      "id": 2026020475,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-06T03:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.ca/event/11006503F0C4BBC4?brand=nhl&wt.mc_id=NHL_LEAGUE_VAN_SCHED_PG_GM14&utm_medium=Web&utm_source=Web&utm_campaign=26.27-VAN-LEAGUE-WEB",
-     "ticketsLinkFr": "https://www.ticketmaster.ca/event/11006503F0C4BBC4?brand=nhl&wt.mc_id=NHL_LEAGUE_VAN_SCHED_PG_GM14&utm_medium=Web&utm_source=Web&utm_campaign=26.27-VAN-LEAGUE-WEB",
+     "threeMinRecap": "/video/dal-at-van-recap-6409339361112",
+     "threeMinRecapFr": "/fr/video/dal-vs-van-05-12-2026-resume-6409340629112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -5261,7 +4898,25 @@
       "default": "Rogers Arena"
      },
      "venueTimezone": "America/Vancouver",
-     "venueUTCOffset": "-07:00"
+     "venueUTCOffset": "-07:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "M."
+      },
+      "lastName": {
+       "default": "Rantanen"
+      },
+      "playerId": 8478420
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Oettinger"
+      },
+      "playerId": 8479979
+     }
     }
    ],
    "numberOfGames": 12
