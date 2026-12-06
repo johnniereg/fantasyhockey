@@ -217,6 +217,47 @@
    "drop_games_this_week": 0,
    "drop_toi_season": 18.8,
    "drop_toi_recent": 15.2,
+   "add": "Anthony Cirelli",
+   "add_team": "TBL",
+   "add_pos": "C",
+   "waiver": false,
+   "own_pct": 22,
+   "best_drop": "Will Smith",
+   "week_gain": 0.0,
+   "ros_gain_per_week": 10.0,
+   "clears_bar": true,
+   "games_this_week": 0,
+   "games_next_week": 4,
+   "toi_season": 17.3,
+   "toi_last3": 18.6,
+   "toi_jump": 1.4,
+   "ppg_last10": 1,
+   "prior_gp": 230,
+   "age": 29.4,
+   "proj_pg": {
+    "G": 0.31,
+    "A": 0.39,
+    "PPP": 0.09,
+    "PIM": 0.35,
+    "PM": 0.32,
+    "GWG": 0.05
+   },
+   "days_top": 0,
+   "days_listed": 0,
+   "first_listed": null
+  },
+  {
+   "cat_delta_week": {
+    "G": 0.0,
+    "A": 0.0,
+    "PPP": 0.0,
+    "PIM": 0.0,
+    "+/-": 0.0,
+    "GWG": 0.0
+   },
+   "drop_games_this_week": 0,
+   "drop_toi_season": 18.8,
+   "drop_toi_recent": 15.2,
    "add": "Matthew Knies",
    "add_team": "CBJ",
    "add_pos": "LW,RW",
@@ -286,66 +327,25 @@
    "days_top": 0,
    "days_listed": 0,
    "first_listed": null
-  },
-  {
-   "cat_delta_week": {
-    "G": 0.0,
-    "A": 0.0,
-    "PPP": 0.0,
-    "PIM": 0.0,
-    "+/-": 0.0,
-    "GWG": 0.0
-   },
-   "drop_games_this_week": 0,
-   "drop_toi_season": 18.8,
-   "drop_toi_recent": 15.2,
-   "add": "Nazem Kadri",
-   "add_team": "COL",
-   "add_pos": "C,LW,RW",
-   "waiver": false,
-   "own_pct": 65,
-   "best_drop": "Will Smith",
-   "week_gain": 0.0,
-   "ros_gain_per_week": 8.9,
-   "clears_bar": true,
-   "games_this_week": 0,
-   "games_next_week": 3,
-   "toi_season": 18.3,
-   "toi_last3": 17.8,
-   "toi_jump": -0.6,
-   "ppg_last10": 0,
-   "prior_gp": 241,
-   "age": 36.2,
-   "proj_pg": {
-    "G": 0.28,
-    "A": 0.46,
-    "PPP": 0.26,
-    "PIM": 0.75,
-    "PM": -0.15,
-    "GWG": 0.04
-   },
-   "days_top": 0,
-   "days_listed": 0,
-   "first_listed": null
   }
  ],
- "generated_at_et": "2026-12-06T05:41-05:00",
- "data_fetched_utc": "2026-12-06T10:41:03+00:00",
+ "generated_at_et": "2026-12-06T12:15-05:00",
+ "data_fetched_utc": "2026-12-06T17:15:37+00:00",
  "dates": [
   "2026-12-06"
  ],
  "weights": {
-  "G": 20.88,
-  "A": 4.39,
-  "PPP": 1.03,
-  "PIM": 5.87,
+  "G": 21.73,
+  "A": 4.97,
+  "PPP": 1.11,
+  "PIM": 6.46,
   "PM": 0.0,
-  "GWG": 1.32
+  "GWG": 1.19
  },
  "season_weights": {
   "G": 9.1,
   "A": 6.87,
-  "PPP": 11.17,
+  "PPP": 11.16,
   "PIM": 2.91,
   "PM": 3.99,
   "GWG": 23.36
@@ -353,23 +353,23 @@
  "matchup": {
   "G": {
    "us": 13.7,
-   "them": 13.9,
-   "p_win": 0.47
+   "them": 13.6,
+   "p_win": 0.53
   },
   "A": {
    "us": 21.4,
-   "them": 25.3,
-   "p_win": 0.05
+   "them": 25.1,
+   "p_win": 0.06
   },
   "PPP": {
    "us": 12.3,
-   "them": 16.7,
+   "them": 16.6,
    "p_win": 0.01
   },
   "PIM": {
    "us": 7.6,
-   "them": 11.4,
-   "p_win": 0.24
+   "them": 10.8,
+   "p_win": 0.27
   },
   "PM": {
    "us": 19.8,
@@ -378,7 +378,7 @@
   },
   "GWG": {
    "us": 1.3,
-   "them": 3.3,
+   "them": 3.2,
    "p_win": 0.0
   }
  },
@@ -419,7 +419,7 @@
    "team": "MTL",
    "value_pg": 10.59,
    "keeper": true,
-   "keeper_top8": true
+   "keeper_top8": false
   },
   {
    "name": "Carter Verhaeghe",
@@ -445,7 +445,7 @@
   {
    "name": "Joel Eriksson Ek",
    "team": "MIN",
-   "value_pg": 13.84,
+   "value_pg": 13.83,
    "keeper": false,
    "keeper_top8": true
   },
@@ -454,6 +454,13 @@
    "team": "NYR",
    "value_pg": 14.24,
    "keeper": false,
+   "keeper_top8": true
+  },
+  {
+   "name": "Cole Hutson",
+   "team": "WSH",
+   "value_pg": 16.13,
+   "keeper": true,
    "keeper_top8": true
   },
   {

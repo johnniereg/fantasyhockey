@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-06T05:41-05:00 ET (data 2026-12-06T10:41:03+00:00 UTC)
+# AGM moves — 2026-12-06T12:15-05:00 ET (data 2026-12-06T17:15:37+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -6,12 +6,12 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
-| G | 13.7 | 13.9 | 47% | 20.88 | 9.1 |
-| A | 21.4 | 25.3 | 5% | 4.39 | 6.87 |
-| PPP | 12.3 | 16.7 | 1% | 1.03 | 11.17 |
-| PIM | 7.6 | 11.4 | 24% | 5.87 | 2.91 |
+| G | 13.7 | 13.6 | 53% | 21.73 | 9.1 |
+| A | 21.4 | 25.1 | 6% | 4.97 | 6.87 |
+| PPP | 12.3 | 16.6 | 1% | 1.11 | 11.16 |
+| PIM | 7.6 | 10.8 | 27% | 6.46 | 2.91 |
 | +/- | 19.8 | 5.9 | 100% | 0.0 | 3.99 |
-| GWG | 1.3 | 3.3 | 0% | 1.32 | 23.36 |
+| GWG | 1.3 | 3.2 | 0% | 1.19 | 23.36 |
 
 ## Recommended moves (0 adds left this week)
 
@@ -28,9 +28,9 @@ None clear the bar.
 | Gabriel Landeskog | COL | Will Smith | +0.0 | +10.7 | yes | 0 / 3 | 15.7 → 17.8 (2.3) | 2 | 60 | 2 |
 | Nico Hischier | NJD | Will Smith | +0.0 | +10.7 | yes | 0 / 3 | 18.3 → 18.4 (0.2) | 1 | 228 | 1 |
 | Ryan Leonard | WSH | Will Smith | +0.0 | +10.5 | yes | 0 / 3 | 14.4 → 15.0 (0.6) | 2 | 84 | 0 |
+| Anthony Cirelli | TBL | Will Smith | +0.0 | +10.0 | yes | 0 / 4 | 17.3 → 18.6 (1.4) | 1 | 230 | 0 |
 | Matthew Knies | CBJ | Will Smith | +0.0 | +9.4 | yes | 0 / 4 | 18.7 → 18.2 (-0.6) | 2 | 237 | 0 |
 | Brad Marchand (W) | FLA | Will Smith | +0.0 | +9.1 | yes | 0 / 3 | 13.8 → 14.5 (1.1) | 0 | 205 | 0 |
-| Nazem Kadri | COL | Will Smith | +0.0 | +8.9 | yes | 0 / 3 | 18.3 → 17.8 (-0.6) | 0 | 241 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 
@@ -38,7 +38,7 @@ None clear the bar.
 - Will Smith (SJS) 8.35 · keeper
 - Moritz Seider (DET) 9.44
 - JJ Peterka (BOS) 10.37
-- Ivan Demidov (MTL) 10.59 · keeper (top-8, protected)
+- Ivan Demidov (MTL) 10.59 · keeper
 - Carter Verhaeghe (FLA) 11.17
 - Miro Heiskanen (DAL) 11.51 · keeper (top-8, protected)
 - Mikael Granlund (ANA) 13.56

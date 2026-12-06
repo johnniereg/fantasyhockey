@@ -48,6 +48,102 @@
       "transaction": [
        {
         "status": "successful",
+        "timestamp": "1796575790",
+        "transaction_id": "346",
+        "transaction_key": "477.l.12088.tr.346",
+        "type": "add/drop"
+       },
+       {
+        "players": {
+         "0": {
+          "player": [
+           [
+            {
+             "player_key": "477.p.4687"
+            },
+            {
+             "player_id": "4687"
+            },
+            {
+             "name": {
+              "ascii_first": "Nazem",
+              "ascii_last": "Kadri",
+              "first": "Nazem",
+              "full": "Nazem Kadri",
+              "last": "Kadri"
+             }
+            },
+            {
+             "editorial_team_abbr": "COL"
+            },
+            {
+             "display_position": "C,LW,RW"
+            },
+            {
+             "position_type": "P"
+            }
+           ],
+           {
+            "transaction_data": [
+             {
+              "destination_team_key": "477.l.12088.t.7",
+              "destination_team_name": "monsieurjbaby \ud83c\udfc6",
+              "destination_type": "team",
+              "source_type": "freeagents",
+              "type": "add"
+             }
+            ]
+           }
+          ]
+         },
+         "1": {
+          "player": [
+           [
+            {
+             "player_key": "477.p.4498"
+            },
+            {
+             "player_id": "4498"
+            },
+            {
+             "name": {
+              "ascii_first": "Jordan",
+              "ascii_last": "Eberle",
+              "first": "Jordan",
+              "full": "Jordan Eberle",
+              "last": "Eberle"
+             }
+            },
+            {
+             "editorial_team_abbr": "SEA"
+            },
+            {
+             "display_position": "RW"
+            },
+            {
+             "position_type": "P"
+            }
+           ],
+           {
+            "transaction_data": {
+             "destination_type": "waivers",
+             "source_team_key": "477.l.12088.t.7",
+             "source_team_name": "monsieurjbaby \ud83c\udfc6",
+             "source_type": "team",
+             "type": "drop"
+            }
+           }
+          ]
+         },
+         "count": 2
+        }
+       }
+      ]
+     },
+     "1": {
+      "transaction": [
+       {
+        "status": "successful",
         "timestamp": "1796532151",
         "transaction_id": "345",
         "transaction_key": "477.l.12088.tr.345",
@@ -99,14 +195,14 @@
        }
       ]
      },
-     "1": {
+     "10": {
       "transaction": [
        {
         "status": "successful",
-        "timestamp": "1796527581",
-        "transaction_id": "344",
-        "transaction_key": "477.l.12088.tr.344",
-        "type": "add"
+        "timestamp": "1796440525",
+        "transaction_id": "336",
+        "transaction_key": "477.l.12088.tr.336",
+        "type": "drop"
        },
        {
         "players": {
@@ -114,40 +210,38 @@
           "player": [
            [
             {
-             "player_key": "477.p.7534"
+             "player_key": "477.p.33428"
             },
             {
-             "player_id": "7534"
+             "player_id": "33428"
             },
             {
              "name": {
-              "ascii_first": "Josh",
-              "ascii_last": "Norris",
-              "first": "Josh",
-              "full": "Josh Norris",
-              "last": "Norris"
+              "ascii_first": "Anton",
+              "ascii_last": "Frondell",
+              "first": "Anton",
+              "full": "Anton Frondell",
+              "last": "Frondell"
              }
             },
             {
-             "editorial_team_abbr": "BUF"
+             "editorial_team_abbr": "CHI"
             },
             {
-             "display_position": "C,LW"
+             "display_position": "C"
             },
             {
              "position_type": "P"
             }
            ],
            {
-            "transaction_data": [
-             {
-              "destination_team_key": "477.l.12088.t.9",
-              "destination_team_name": "The BIG TICKETS",
-              "destination_type": "team",
-              "source_type": "freeagents",
-              "type": "add"
-             }
-            ]
+            "transaction_data": {
+             "destination_type": "waivers",
+             "source_team_key": "477.l.12088.t.3",
+             "source_team_name": "Boots or Hearts",
+             "source_type": "team",
+             "type": "drop"
+            }
            }
           ]
          },
@@ -156,7 +250,7 @@
        }
       ]
      },
-     "10": {
+     "11": {
       "transaction": [
        {
         "status": "successful",
@@ -252,7 +346,7 @@
        }
       ]
      },
-     "11": {
+     "12": {
       "transaction": [
        {
         "status": "successful",
@@ -348,7 +442,7 @@
        }
       ]
      },
-     "12": {
+     "13": {
       "transaction": [
        {
         "status": "successful",
@@ -403,7 +497,7 @@
        }
       ]
      },
-     "13": {
+     "14": {
       "transaction": [
        {
         "status": "successful",
@@ -499,7 +593,7 @@
        }
       ]
      },
-     "14": {
+     "15": {
       "transaction": [
        {
         "status": "successful",
@@ -595,7 +689,7 @@
        }
       ]
      },
-     "15": {
+     "16": {
       "transaction": [
        {
         "status": "successful",
@@ -691,7 +785,7 @@
        }
       ]
      },
-     "16": {
+     "17": {
       "transaction": [
        {
         "status": "successful",
@@ -787,7 +881,7 @@
        }
       ]
      },
-     "17": {
+     "18": {
       "transaction": [
        {
         "status": "successful",
@@ -883,7 +977,7 @@
        }
       ]
      },
-     "18": {
+     "19": {
       "transaction": [
        {
         "status": "successful",
@@ -940,7 +1034,64 @@
        }
       ]
      },
-     "19": {
+     "2": {
+      "transaction": [
+       {
+        "status": "successful",
+        "timestamp": "1796527581",
+        "transaction_id": "344",
+        "transaction_key": "477.l.12088.tr.344",
+        "type": "add"
+       },
+       {
+        "players": {
+         "0": {
+          "player": [
+           [
+            {
+             "player_key": "477.p.7534"
+            },
+            {
+             "player_id": "7534"
+            },
+            {
+             "name": {
+              "ascii_first": "Josh",
+              "ascii_last": "Norris",
+              "first": "Josh",
+              "full": "Josh Norris",
+              "last": "Norris"
+             }
+            },
+            {
+             "editorial_team_abbr": "BUF"
+            },
+            {
+             "display_position": "C,LW"
+            },
+            {
+             "position_type": "P"
+            }
+           ],
+           {
+            "transaction_data": [
+             {
+              "destination_team_key": "477.l.12088.t.9",
+              "destination_team_name": "The BIG TICKETS",
+              "destination_type": "team",
+              "source_type": "freeagents",
+              "type": "add"
+             }
+            ]
+           }
+          ]
+         },
+         "count": 1
+        }
+       }
+      ]
+     },
+     "20": {
       "transaction": [
        {
         "status": "successful",
@@ -997,64 +1148,7 @@
        }
       ]
      },
-     "2": {
-      "transaction": [
-       {
-        "status": "successful",
-        "timestamp": "1796526288",
-        "transaction_id": "343",
-        "transaction_key": "477.l.12088.tr.343",
-        "type": "add"
-       },
-       {
-        "players": {
-         "0": {
-          "player": [
-           [
-            {
-             "player_key": "477.p.7558"
-            },
-            {
-             "player_id": "7558"
-            },
-            {
-             "name": {
-              "ascii_first": "Dylan",
-              "ascii_last": "Samberg",
-              "first": "Dylan",
-              "full": "Dylan Samberg",
-              "last": "Samberg"
-             }
-            },
-            {
-             "editorial_team_abbr": "WPG"
-            },
-            {
-             "display_position": "D"
-            },
-            {
-             "position_type": "P"
-            }
-           ],
-           {
-            "transaction_data": [
-             {
-              "destination_team_key": "477.l.12088.t.2",
-              "destination_team_name": "Big Papa Johns \ud83c\udfc6",
-              "destination_type": "team",
-              "source_type": "freeagents",
-              "type": "add"
-             }
-            ]
-           }
-          ]
-         },
-         "count": 1
-        }
-       }
-      ]
-     },
-     "20": {
+     "21": {
       "transaction": [
        {
         "status": "successful",
@@ -1109,7 +1203,7 @@
        }
       ]
      },
-     "21": {
+     "22": {
       "transaction": [
        {
         "status": "successful",
@@ -1164,7 +1258,7 @@
        }
       ]
      },
-     "22": {
+     "23": {
       "transaction": [
        {
         "status": "successful",
@@ -1219,7 +1313,7 @@
        }
       ]
      },
-     "23": {
+     "24": {
       "transaction": [
        {
         "status": "successful",
@@ -1274,7 +1368,7 @@
        }
       ]
      },
-     "24": {
+     "25": {
       "transaction": [
        {
         "status": "successful",
@@ -1370,7 +1464,7 @@
        }
       ]
      },
-     "25": {
+     "26": {
       "transaction": [
        {
         "status": "successful",
@@ -1466,7 +1560,7 @@
        }
       ]
      },
-     "26": {
+     "27": {
       "transaction": [
        {
         "status": "successful",
@@ -1521,7 +1615,7 @@
        }
       ]
      },
-     "27": {
+     "28": {
       "transaction": [
        {
         "status": "successful",
@@ -1617,7 +1711,7 @@
        }
       ]
      },
-     "28": {
+     "29": {
       "transaction": [
        {
         "status": "successful",
@@ -1713,7 +1807,64 @@
        }
       ]
      },
-     "29": {
+     "3": {
+      "transaction": [
+       {
+        "status": "successful",
+        "timestamp": "1796526288",
+        "transaction_id": "343",
+        "transaction_key": "477.l.12088.tr.343",
+        "type": "add"
+       },
+       {
+        "players": {
+         "0": {
+          "player": [
+           [
+            {
+             "player_key": "477.p.7558"
+            },
+            {
+             "player_id": "7558"
+            },
+            {
+             "name": {
+              "ascii_first": "Dylan",
+              "ascii_last": "Samberg",
+              "first": "Dylan",
+              "full": "Dylan Samberg",
+              "last": "Samberg"
+             }
+            },
+            {
+             "editorial_team_abbr": "WPG"
+            },
+            {
+             "display_position": "D"
+            },
+            {
+             "position_type": "P"
+            }
+           ],
+           {
+            "transaction_data": [
+             {
+              "destination_team_key": "477.l.12088.t.2",
+              "destination_team_name": "Big Papa Johns \ud83c\udfc6",
+              "destination_type": "team",
+              "source_type": "freeagents",
+              "type": "add"
+             }
+            ]
+           }
+          ]
+         },
+         "count": 1
+        }
+       }
+      ]
+     },
+     "30": {
       "transaction": [
        {
         "status": "successful",
@@ -1770,103 +1921,7 @@
        }
       ]
      },
-     "3": {
-      "transaction": [
-       {
-        "status": "successful",
-        "timestamp": "1796525994",
-        "transaction_id": "342",
-        "transaction_key": "477.l.12088.tr.342",
-        "type": "add/drop"
-       },
-       {
-        "players": {
-         "0": {
-          "player": [
-           [
-            {
-             "player_key": "477.p.7066"
-            },
-            {
-             "player_id": "7066"
-            },
-            {
-             "name": {
-              "ascii_first": "Mason",
-              "ascii_last": "Marchment",
-              "first": "Mason",
-              "full": "Mason Marchment",
-              "last": "Marchment"
-             }
-            },
-            {
-             "editorial_team_abbr": "SJ"
-            },
-            {
-             "display_position": "LW"
-            },
-            {
-             "position_type": "P"
-            }
-           ],
-           {
-            "transaction_data": [
-             {
-              "destination_team_key": "477.l.12088.t.2",
-              "destination_team_name": "Big Papa Johns \ud83c\udfc6",
-              "destination_type": "team",
-              "source_type": "freeagents",
-              "type": "add"
-             }
-            ]
-           }
-          ]
-         },
-         "1": {
-          "player": [
-           [
-            {
-             "player_key": "477.p.6055"
-            },
-            {
-             "player_id": "6055"
-            },
-            {
-             "name": {
-              "ascii_first": "Pavel",
-              "ascii_last": "Buchnevich",
-              "first": "Pavel",
-              "full": "Pavel Buchnevich",
-              "last": "Buchnevich"
-             }
-            },
-            {
-             "editorial_team_abbr": "STL"
-            },
-            {
-             "display_position": "C,LW,RW"
-            },
-            {
-             "position_type": "P"
-            }
-           ],
-           {
-            "transaction_data": {
-             "destination_type": "waivers",
-             "source_team_key": "477.l.12088.t.2",
-             "source_team_name": "Big Papa Johns \ud83c\udfc6",
-             "source_type": "team",
-             "type": "drop"
-            }
-           }
-          ]
-         },
-         "count": 2
-        }
-       }
-      ]
-     },
-     "30": {
+     "31": {
       "transaction": [
        {
         "status": "successful",
@@ -1921,7 +1976,7 @@
        }
       ]
      },
-     "31": {
+     "32": {
       "transaction": [
        {
         "status": "successful",
@@ -1976,7 +2031,7 @@
        }
       ]
      },
-     "32": {
+     "33": {
       "transaction": [
        {
         "status": "successful",
@@ -2072,7 +2127,7 @@
        }
       ]
      },
-     "33": {
+     "34": {
       "transaction": [
        {
         "status": "successful",
@@ -2168,7 +2223,7 @@
        }
       ]
      },
-     "34": {
+     "35": {
       "transaction": [
        {
         "status": "successful",
@@ -2223,7 +2278,7 @@
        }
       ]
      },
-     "35": {
+     "36": {
       "transaction": [
        {
         "status": "successful",
@@ -2319,7 +2374,7 @@
        }
       ]
      },
-     "36": {
+     "37": {
       "transaction": [
        {
         "status": "successful",
@@ -2415,7 +2470,7 @@
        }
       ]
      },
-     "37": {
+     "38": {
       "transaction": [
        {
         "status": "successful",
@@ -2472,7 +2527,7 @@
        }
       ]
      },
-     "38": {
+     "39": {
       "transaction": [
        {
         "status": "successful",
@@ -2568,13 +2623,13 @@
        }
       ]
      },
-     "39": {
+     "4": {
       "transaction": [
        {
         "status": "successful",
-        "timestamp": "1795981658",
-        "transaction_id": "306",
-        "transaction_key": "477.l.12088.tr.306",
+        "timestamp": "1796525994",
+        "transaction_id": "342",
+        "transaction_key": "477.l.12088.tr.342",
         "type": "add/drop"
        },
        {
@@ -2583,25 +2638,25 @@
           "player": [
            [
             {
-             "player_key": "477.p.4681"
+             "player_key": "477.p.7066"
             },
             {
-             "player_id": "4681"
+             "player_id": "7066"
             },
             {
              "name": {
-              "ascii_first": "John",
-              "ascii_last": "Tavares",
-              "first": "John",
-              "full": "John Tavares",
-              "last": "Tavares"
+              "ascii_first": "Mason",
+              "ascii_last": "Marchment",
+              "first": "Mason",
+              "full": "Mason Marchment",
+              "last": "Marchment"
              }
             },
             {
-             "editorial_team_abbr": "TOR"
+             "editorial_team_abbr": "SJ"
             },
             {
-             "display_position": "C"
+             "display_position": "LW"
             },
             {
              "position_type": "P"
@@ -2610,8 +2665,8 @@
            {
             "transaction_data": [
              {
-              "destination_team_key": "477.l.12088.t.4",
-              "destination_team_name": "Hugh Jasule \ud83c\udfc6",
+              "destination_team_key": "477.l.12088.t.2",
+              "destination_team_name": "Big Papa Johns \ud83c\udfc6",
               "destination_type": "team",
               "source_type": "freeagents",
               "type": "add"
@@ -2624,25 +2679,25 @@
           "player": [
            [
             {
-             "player_key": "477.p.7523"
+             "player_key": "477.p.6055"
             },
             {
-             "player_id": "7523"
+             "player_id": "6055"
             },
             {
              "name": {
-              "ascii_first": "Casey",
-              "ascii_last": "Mittelstadt",
-              "first": "Casey",
-              "full": "Casey Mittelstadt",
-              "last": "Mittelstadt"
+              "ascii_first": "Pavel",
+              "ascii_last": "Buchnevich",
+              "first": "Pavel",
+              "full": "Pavel Buchnevich",
+              "last": "Buchnevich"
              }
             },
             {
-             "editorial_team_abbr": "BOS"
+             "editorial_team_abbr": "STL"
             },
             {
-             "display_position": "C,LW"
+             "display_position": "C,LW,RW"
             },
             {
              "position_type": "P"
@@ -2651,8 +2706,8 @@
            {
             "transaction_data": {
              "destination_type": "waivers",
-             "source_team_key": "477.l.12088.t.4",
-             "source_team_name": "Hugh Jasule \ud83c\udfc6",
+             "source_team_key": "477.l.12088.t.2",
+             "source_team_name": "Big Papa Johns \ud83c\udfc6",
              "source_type": "team",
              "type": "drop"
             }
@@ -2664,7 +2719,7 @@
        }
       ]
      },
-     "4": {
+     "5": {
       "transaction": [
        {
         "status": "successful",
@@ -2760,7 +2815,7 @@
        }
       ]
      },
-     "5": {
+     "6": {
       "transaction": [
        {
         "status": "successful",
@@ -2856,7 +2911,7 @@
        }
       ]
      },
-     "6": {
+     "7": {
       "transaction": [
        {
         "status": "successful",
@@ -2913,7 +2968,7 @@
        }
       ]
      },
-     "7": {
+     "8": {
       "transaction": [
        {
         "status": "successful",
@@ -3009,7 +3064,7 @@
        }
       ]
      },
-     "8": {
+     "9": {
       "transaction": [
        {
         "status": "successful",
@@ -3066,67 +3121,12 @@
        }
       ]
      },
-     "9": {
-      "transaction": [
-       {
-        "status": "successful",
-        "timestamp": "1796440525",
-        "transaction_id": "336",
-        "transaction_key": "477.l.12088.tr.336",
-        "type": "drop"
-       },
-       {
-        "players": {
-         "0": {
-          "player": [
-           [
-            {
-             "player_key": "477.p.33428"
-            },
-            {
-             "player_id": "33428"
-            },
-            {
-             "name": {
-              "ascii_first": "Anton",
-              "ascii_last": "Frondell",
-              "first": "Anton",
-              "full": "Anton Frondell",
-              "last": "Frondell"
-             }
-            },
-            {
-             "editorial_team_abbr": "CHI"
-            },
-            {
-             "display_position": "C"
-            },
-            {
-             "position_type": "P"
-            }
-           ],
-           {
-            "transaction_data": {
-             "destination_type": "waivers",
-             "source_team_key": "477.l.12088.t.3",
-             "source_team_name": "Boots or Hearts",
-             "source_type": "team",
-             "type": "drop"
-            }
-           }
-          ]
-         },
-         "count": 1
-        }
-       }
-      ]
-     },
      "count": 40
     }
    }
   ],
   "refresh_rate": "30",
-  "time": "75.160026550293ms",
+  "time": "75.592041015625ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/transactions;types=add,drop,trade;count=40"
  }
