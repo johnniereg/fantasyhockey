@@ -395,8 +395,8 @@
          "url": "https://sports.yahoo.com/nhl/players/6055"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Upper Body"
@@ -473,9 +473,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796590618
         }
@@ -487,10 +485,10 @@
           "week": 11
          },
          {
-          "value": 16
+          "value": 15
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -740,8 +738,8 @@
          "url": "https://sports.yahoo.com/nhl/players/30507"
         },
         {
-         "status": "DTD",
-         "status_full": "Day-to-Day"
+         "status": "O",
+         "status_full": "Out"
         },
         {
          "injury_note": "Lower Body"
@@ -818,9 +816,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796514000
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796665180
         }
        ],
        {
@@ -1042,10 +1042,10 @@
           "week": 11
          },
          {
-          "value": 82
+          "value": 81
          },
          {
-          "delta": "1"
+          "delta": "0"
          }
         ]
        }
@@ -1141,9 +1141,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796568267
         }
@@ -1155,10 +1153,10 @@
           "week": 11
          },
          {
-          "value": 9
+          "value": 13
          },
          {
-          "delta": "1"
+          "delta": "5"
          }
         ]
        }
@@ -2132,9 +2130,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796669138
+        }
        ],
        {
         "percent_owned": [
@@ -2143,10 +2147,10 @@
           "week": 11
          },
          {
-          "value": 29
+          "value": 27
          },
          {
-          "delta": "-2"
+          "delta": "-4"
          }
         ]
        }
@@ -2827,7 +2831,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "104.27117347717ms",
+  "time": "91.994047164917ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=C;sort=AR;count=25;start=25/percent_owned"
  }

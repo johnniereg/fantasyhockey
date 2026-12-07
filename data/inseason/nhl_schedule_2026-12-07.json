@@ -22,12 +22,16 @@
        "default": "Colorado",
        "fr": "du Colorado"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/COL/20262027/COL-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/col-at-nyi-condensed-game-6409397484112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/col-vs-nyi/2026/12/07/2026020482",
+     "gameOutcome": {
+      "lastPeriodType": "SO"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NYI",
@@ -45,19 +49,19 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYI/20262027/NYI-radio.m3u8"
+      "score": 1
      },
      "id": 2026020482,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 5,
+      "periodType": "SO"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-07T18:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/300064E2D2976210?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCHED_PG_GM16&utm_source=nhl_website&utm_medium=leagueschedule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCHED_PG_GM16",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/300064E2D2976210?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCHED_PG_GM16&utm_source=nhl_website&utm_medium=leagueschedule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCHED_PG_GM16",
+     "threeMinRecap": "/video/col-at-nyi-recap-6409395935112",
+     "threeMinRecapFr": "/fr/video/col-vs-nyi-07-12-2026-resume-6409395320112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -92,7 +96,16 @@
       "default": "UBS Arena"
      },
      "venueTimezone": "America/New_York",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "I."
+      },
+      "lastName": {
+       "default": "Nabokov"
+      },
+      "playerId": 8484996
+     }
     },
     {
      "awayTeam": {
@@ -104,6 +117,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/CBJ_dark.svg",
       "id": 29,
       "logo": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
+      "odds": [
+       {
+        "providerId": 3,
+        "value": "2.12"
+       },
+       {
+        "providerId": 8,
+        "value": "+115"
+       },
+       {
+        "providerId": 7,
+        "value": "+116"
+       },
+       {
+        "providerId": 9,
+        "value": "+114"
+       },
+       {
+        "providerId": 6,
+        "value": "1.72"
+       },
+       {
+        "providerId": 10,
+        "value": "2.80"
+       }
+      ],
       "placeName": {
        "default": "Columbus"
       },
@@ -127,6 +166,32 @@
       "homeSplitSquad": false,
       "id": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+      "odds": [
+       {
+        "providerId": 3,
+        "value": "1.75"
+       },
+       {
+        "providerId": 8,
+        "value": "-139"
+       },
+       {
+        "providerId": 7,
+        "value": "-140"
+       },
+       {
+        "providerId": 9,
+        "value": "-135"
+       },
+       {
+        "providerId": 6,
+        "value": "2.11"
+       },
+       {
+        "providerId": 10,
+        "value": "2.25"
+       }
+      ],
       "placeName": {
        "default": "Tampa Bay"
       },
@@ -207,6 +272,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NJD_dark.svg",
       "id": 1,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-148"
+       },
+       {
+        "providerId": 6,
+        "value": "1.68"
+       },
+       {
+        "providerId": 3,
+        "value": "1.68"
+       },
+       {
+        "providerId": 7,
+        "value": "-142"
+       },
+       {
+        "providerId": 8,
+        "value": "-151"
+       },
+       {
+        "providerId": 10,
+        "value": "2.10"
+       }
+      ],
       "placeName": {
        "default": "New Jersey"
       },
@@ -230,6 +321,32 @@
       "homeSplitSquad": false,
       "id": 3,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+124"
+       },
+       {
+        "providerId": 6,
+        "value": "2.18"
+       },
+       {
+        "providerId": 3,
+        "value": "2.23"
+       },
+       {
+        "providerId": 7,
+        "value": "+118"
+       },
+       {
+        "providerId": 8,
+        "value": "+123"
+       },
+       {
+        "providerId": 10,
+        "value": "3.05"
+       }
+      ],
       "placeName": {
        "default": "New York"
       },
@@ -289,6 +406,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_dark.svg",
       "id": 15,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WSH_secondary_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "1.32"
+       },
+       {
+        "providerId": 8,
+        "value": "-295"
+       },
+       {
+        "providerId": 7,
+        "value": "-285"
+       },
+       {
+        "providerId": 9,
+        "value": "-285"
+       },
+       {
+        "providerId": 3,
+        "value": "1.34"
+       },
+       {
+        "providerId": 10,
+        "value": "1.60"
+       }
+      ],
       "placeName": {
        "default": "Washington"
       },
@@ -312,6 +455,32 @@
       "homeSplitSquad": false,
       "id": 23,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "3.33"
+       },
+       {
+        "providerId": 8,
+        "value": "+233"
+       },
+       {
+        "providerId": 7,
+        "value": "+230"
+       },
+       {
+        "providerId": 9,
+        "value": "+230"
+       },
+       {
+        "providerId": 3,
+        "value": "3.28"
+       },
+       {
+        "providerId": 10,
+        "value": "4.70"
+       }
+      ],
       "placeName": {
        "default": "Vancouver"
       },
@@ -4165,6 +4334,78 @@
  ],
  "nextStartDate": "2026-12-14",
  "numberOfGames": 49,
+ "oddsPartners": [
+  {
+   "accentColor": "#3AAA35",
+   "bgColor": "#14805E",
+   "country": "SE",
+   "imageUrl": "https://assets.nhle.com/betting_partner/unibet.svg",
+   "name": "Unibet",
+   "partnerId": 2,
+   "siteUrl": "https://www.unibet.se/betting/sports/filter/ice_hockey/nhl/all/matches",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#FFFFFF",
+   "bgColor": "#2497F2",
+   "country": "CZ",
+   "imageUrl": "https://assets.nhle.com/betting_partner/tipsport.svg",
+   "name": "Tipsport",
+   "partnerId": 3,
+   "siteUrl": "https://www.tipsport.cz/PartnerRedirectAction.do?pid=16961&sid=20360&bid=34954&tid=11268",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#FFFFFF",
+   "bgColor": "#0025F5",
+   "country": "FI",
+   "imageUrl": "https://assets.nhle.com/betting_partner/veikkaus.svg",
+   "name": "Veikkaus",
+   "partnerId": 6,
+   "siteUrl": "https://www.veikkaus.fi/fi/vedonlyonti/pitkaveto?t=3-2-1_NHL",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#FFFFFF",
+   "bgColor": "#0078ff",
+   "country": "CA",
+   "imageUrl": "https://assets.nhle.com/betting_partner/fanduel.svg",
+   "name": "FanDuel",
+   "partnerId": 7,
+   "siteUrl": "https://fanduel.com",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#E6E6E6",
+   "bgColor": "#000000",
+   "country": "DE",
+   "imageUrl": "https://assets.nhle.com/betting_partner/sportsradar.svg",
+   "name": "Sportradar",
+   "partnerId": 8,
+   "siteUrl": "https://sportradar.com",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#FFFFFF",
+   "bgColor": "#000000",
+   "country": "US",
+   "imageUrl": "https://assets.nhle.com/betting_partner/draftkings.svg",
+   "name": "DraftKings",
+   "partnerId": 9,
+   "siteUrl": "https://dksb.sng.link/As9kz/3i4d?_dl=https%3A%2F%2Fsportsbook.draftkings.com%2Fgateway%3Fs%3D333653091&pcid=427326&psn=1320&pcn=NHL&pscn=OddsWidget&pcrn=NoOffer&pscid=SP&wpcid=427326&wpsrc=1320&wpcn=NHL&wpscn=OddsWidget&wpcrn=NoOffer&wpscid=SP&_forward_params=1",
+   "textColor": "#FFFFFF"
+  },
+  {
+   "accentColor": "#ffffff",
+   "bgColor": "#f30d31",
+   "country": "SK",
+   "imageUrl": "https://assets.nhle.com/betting_partner/doxxbet.svg",
+   "name": "Doxxbet",
+   "partnerId": 10,
+   "siteUrl": "https://www.doxxbet.sk/sk/sportove-tipovanie-online/kurzy/ladovy-hokej/usa/nhl/?msID=21&mbID=27",
+   "textColor": "#202020"
+  }
+ ],
  "playoffEndDate": "2027-06-10",
  "preSeasonStartDate": "2026-09-19",
  "previousStartDate": "2026-11-30",
