@@ -475,10 +475,10 @@
           "week": 11
          },
          {
-          "value": 19
+          "value": 18
          },
          {
-          "delta": "-4"
+          "delta": "-5"
          }
         ]
        }
@@ -1399,6 +1399,13 @@
          "url": "https://sports.yahoo.com/nhl/players/8614"
         },
         {
+         "status": "O",
+         "status_full": "Out"
+        },
+        {
+         "injury_note": "Personal"
+        },
+        {
          "editorial_player_key": "nhl.p.8614"
         },
         {
@@ -1446,6 +1453,9 @@
          "eligible_positions": [
           {
            "position": "D"
+          },
+          {
+           "position": "IR+"
           }
          ]
         },
@@ -1464,9 +1474,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796748550
+        }
        ],
        {
         "percent_owned": [
@@ -1475,10 +1491,10 @@
           "week": 11
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -2353,9 +2369,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796574066
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796752247
         }
        ],
        {
@@ -2472,10 +2490,10 @@
           "week": 11
          },
          {
-          "value": 24
+          "value": 23
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -2801,10 +2819,10 @@
           "week": 11
          },
          {
-          "value": 26
+          "value": 27
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -2815,7 +2833,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "93.62006187439ms",
+  "time": "117.9039478302ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=D;sort=AR;count=25;start=25/percent_owned"
  }
