@@ -459,10 +459,10 @@
           "week": 11
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -647,9 +647,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796830117
+        }
        ],
        {
         "percent_owned": [
@@ -658,10 +664,10 @@
           "week": 11
          },
          {
-          "value": 1
+          "value": 2
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -860,10 +866,10 @@
           "week": 11
          },
          {
-          "value": 19
+          "value": 18
          },
          {
-          "delta": "-2"
+          "delta": "-3"
          }
         ]
        }
@@ -1147,9 +1153,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796359115
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796837256
         }
        ],
        {
@@ -1159,10 +1167,10 @@
           "week": 11
          },
          {
-          "value": 58
+          "value": 60
          },
          {
-          "delta": "-2"
+          "delta": "0"
          }
         ]
        }
@@ -1262,10 +1270,10 @@
           "week": 11
          },
          {
-          "value": 5
+          "value": 7
          },
          {
-          "delta": "0"
+          "delta": "2"
          }
         ]
        }
@@ -1651,9 +1659,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796742951
         }
@@ -1766,10 +1772,10 @@
           "week": 11
          },
          {
-          "value": 7
+          "value": 6
          },
          {
-          "delta": "1"
+          "delta": "0"
          }
         ]
        }
@@ -1968,10 +1974,10 @@
           "week": 11
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "-2"
+          "delta": "-3"
          }
         ]
        }
@@ -2162,7 +2168,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796747203
+         "player_notes_last_timestamp": 1796831103
         }
        ],
        {
@@ -2172,10 +2178,10 @@
           "week": 11
          },
          {
-          "value": 20
+          "value": 19
          },
          {
-          "delta": "7"
+          "delta": "6"
          }
         ]
        }
@@ -2564,7 +2570,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796749377
+         "player_notes_last_timestamp": 1796835993
         }
        ],
        {
@@ -2588,7 +2594,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "108.81400108337ms",
+  "time": "77.16703414917ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=25/percent_owned"
  }

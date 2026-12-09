@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-09T05:41-05:00 ET (data 2026-12-09T10:40:50+00:00 UTC)
+# AGM moves — 2026-12-09T18:31-05:00 ET (data 2026-12-09T23:31:27+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -6,12 +6,12 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
-| G | 12.0 | 8.1 | 83% | 6.13 | 9.1 |
-| A | 17.1 | 24.0 | 10% | 3.3 | 6.86 |
-| PPP | 10.5 | 8.6 | 69% | 9.02 | 11.16 |
-| PIM | 13.9 | 15.6 | 43% | 4.05 | 2.91 |
-| +/- | -1.2 | 8.1 | 11% | 2.46 | 3.99 |
-| GWG | 2.4 | 1.2 | 76% | 19.27 | 23.35 |
+| G | 12.6 | 7.7 | 88% | 4.79 | 9.1 |
+| A | 18.3 | 23.0 | 20% | 5.05 | 6.86 |
+| PPP | 11.2 | 8.1 | 79% | 7.46 | 11.15 |
+| PIM | 15.7 | 14.9 | 53% | 4.01 | 2.91 |
+| +/- | -1.5 | 8.2 | 10% | 2.33 | 3.99 |
+| GWG | 2.5 | 1.2 | 79% | 17.94 | 23.35 |
 
 ## Recommended moves (2 adds left this week)
 
@@ -21,8 +21,8 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
   - add proj/g: {'G': 0.33, 'A': 0.52, 'PPP': 0.25, 'PIM': 0.24, 'PM': 0.12, 'GWG': 0.05}
   - drop proj/g: {'G': 0.31, 'A': 0.41, 'PPP': 0.22, 'PIM': 0.34, 'PM': -0.22, 'GWG': 0.05}
   - REPEAT: top pick on 6 earlier day(s), listed on 7 since 2026-11-30
-- **Add Jack Quinn** (BUF RW) · **drop Arseny Gritsyuk** (NJD) — week +1.8 (2 vs 1 games left), later weeks +11.8/wk
-  - add proj/g: {'G': 0.43, 'A': 0.48, 'PPP': 0.27, 'PIM': 0.34, 'PM': -0.05, 'GWG': 0.07}
+- **Add Pavel Zacha** (BOS C,LW) · **drop Arseny Gritsyuk** (NJD) — week +8.6 (3 vs 1 games left), later weeks +8.3/wk
+  - add proj/g: {'G': 0.3, 'A': 0.5, 'PPP': 0.3, 'PIM': 0.33, 'PM': 0.0, 'GWG': 0.04}
   - drop proj/g: {'G': 0.29, 'A': 0.42, 'PPP': 0.14, 'PIM': 0.23, 'PM': 0.12, 'GWG': 0.04}
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
@@ -30,23 +30,23 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Brayden Point | TBL | Will Smith | +4.0 | +13.6 | yes | 3 / 4 | 18.8 → 19.5 (0.8) | 0 | 221 | 7 |
-| Pavel Zacha | BOS | Will Smith | +4.5 | +12.9 | yes | 3 / 4 | 19.4 → 19.6 (0.3) | 2 | 238 | 5 |
-| Jack Quinn | BUF | Arseny Gritsyuk | +4.6 | +11.8 | yes | 2 / 4 | 18.8 → 18.5 (-0.3) | 0 | 183 | 0 |
-| Gabriel Landeskog | COL | Arseny Gritsyuk | +2.2 | +7.9 | yes | 1 / 4 | 15.9 → 19.2 (3.7) | 1 | 60 | 2 |
-| Nazem Kadri | COL | Arseny Gritsyuk | +2.2 | +7.1 | yes | 1 / 4 | 18.3 → 19.0 (0.8) | 0 | 241 | 0 |
-| Viktor Arvidsson | DET | Will Smith | +0.9 | +7.6 | yes | 2 / 4 | 17.8 → 16.4 (-1.6) | 0 | 154 | 2 |
-| Charle-Edouard D'Astous | TBL | Stian Solberg | +5.2 | +5.3 | yes | 3 / 4 | 18.1 → 21.3 (3.6) | 0 | 70 | 1 |
-| Anthony Cirelli | TBL | Will Smith | +0.7 | +7.1 | yes | 3 / 4 | 17.3 → 18.6 (1.4) | 1 | 230 | 0 |
+| Pavel Zacha | BOS | Will Smith | +4.4 | +12.9 | yes | 3 / 4 | 19.4 → 19.6 (0.3) | 2 | 238 | 5 |
+| Jack Quinn | BUF | Arseny Gritsyuk | +4.0 | +11.8 | yes | 2 / 4 | 18.8 → 18.5 (-0.3) | 0 | 183 | 0 |
+| Gabriel Landeskog | COL | Arseny Gritsyuk | +2.1 | +7.9 | yes | 1 / 4 | 15.9 → 19.2 (3.7) | 1 | 60 | 2 |
+| Nazem Kadri | COL | Arseny Gritsyuk | +2.1 | +7.1 | yes | 1 / 4 | 18.3 → 19.0 (0.8) | 0 | 241 | 0 |
+| Viktor Arvidsson | DET | Will Smith | +0.6 | +7.6 | yes | 2 / 4 | 17.8 → 16.4 (-1.6) | 0 | 154 | 2 |
+| Charle-Edouard D'Astous | TBL | Stian Solberg | +5.1 | +5.3 | yes | 3 / 4 | 18.1 → 21.3 (3.6) | 0 | 70 | 1 |
+| Ryan Leonard | WSH | Arseny Gritsyuk | +5.4 | +4.4 | yes | 2 / 3 | 14.4 → 14.6 (0.2) | 3 | 84 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 
-- Stian Solberg (ANA) 7.97
+- Stian Solberg (ANA) 7.96
 - Will Smith (SJS) 9.27 · keeper
 - Arseny Gritsyuk (NJD) 9.27
-- Moritz Seider (DET) 9.44
-- JJ Peterka (BOS) 9.61
+- Moritz Seider (DET) 9.43
+- JJ Peterka (BOS) 9.6
 - Carter Verhaeghe (FLA) 10.94
-- Miro Heiskanen (DAL) 11.51 · keeper (top-8, protected)
+- Miro Heiskanen (DAL) 11.5 · keeper (top-8, protected)
 - Joel Eriksson Ek (MIN) 13.31
 
 ## Goalies — starters first, ranked by team goals against and win % (blend of last season and this)
