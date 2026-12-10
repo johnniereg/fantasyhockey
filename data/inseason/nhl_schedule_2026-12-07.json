@@ -1514,32 +1514,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DET_dark.svg",
       "id": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "odds": [
-       {
-        "providerId": 6,
-        "value": "2.55"
-       },
-       {
-        "providerId": 9,
-        "value": "+154"
-       },
-       {
-        "providerId": 7,
-        "value": "+152"
-       },
-       {
-        "providerId": 3,
-        "value": "2.54"
-       },
-       {
-        "providerId": 8,
-        "value": "+157"
-       },
-       {
-        "providerId": 10,
-        "value": "3.70"
-       }
-      ],
       "placeName": {
        "default": "Detroit"
       },
@@ -1547,12 +1521,16 @@
        "default": "Detroit",
        "fr": "de Detroit"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/det-at-njd-condensed-game-6409494526112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/det-vs-njd/2026/12/09/2026020496",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "PRE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NJD",
@@ -1563,32 +1541,6 @@
       "homeSplitSquad": false,
       "id": 1,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-      "odds": [
-       {
-        "providerId": 6,
-        "value": "1.51"
-       },
-       {
-        "providerId": 9,
-        "value": "-185"
-       },
-       {
-        "providerId": 7,
-        "value": "-184"
-       },
-       {
-        "providerId": 3,
-        "value": "1.53"
-       },
-       {
-        "providerId": 8,
-        "value": "-194"
-       },
-       {
-        "providerId": 10,
-        "value": "1.77"
-       }
-      ],
       "placeName": {
        "default": "New Jersey"
       },
@@ -1596,19 +1548,19 @@
        "default": "New Jersey",
        "fr": "du New Jersey"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NJD/20262027/NJD-radio.m3u8"
+      "score": 7
      },
      "id": 2026020496,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-10T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/020064F091DF9D06?brand=nhl&wt.mc_id=NHL_LEAGUE_NJD_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NJD&utm_content=SCHED_PG_GM17",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/020064F091DF9D06?brand=nhl&wt.mc_id=NHL_LEAGUE_NJD_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NJD&utm_content=SCHED_PG_GM17",
+     "threeMinRecap": "/video/det-at-njd-recap-6409495105112",
+     "threeMinRecapFr": "/fr/video/det-vs-njd-09-12-2026-resume-6409495978112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1636,7 +1588,25 @@
       "default": "Prudential Center"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "N."
+      },
+      "lastName": {
+       "default": "Hischier"
+      },
+      "playerId": 8480002
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Hellebuyck"
+      },
+      "playerId": 8476945
+     }
     },
     {
      "awayTeam": {
@@ -1648,32 +1618,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TOR_dark.svg",
       "id": 10,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
-      "odds": [
-       {
-        "providerId": 8,
-        "value": "+157"
-       },
-       {
-        "providerId": 7,
-        "value": "+155"
-       },
-       {
-        "providerId": 9,
-        "value": "+154"
-       },
-       {
-        "providerId": 6,
-        "value": "1.52"
-       },
-       {
-        "providerId": 3,
-        "value": "2.52"
-       },
-       {
-        "providerId": 10,
-        "value": "3.50"
-       }
-      ],
       "placeName": {
        "default": "Toronto"
       },
@@ -1681,12 +1625,17 @@
        "default": "Toronto",
        "fr": "de Toronto"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TOR/20262027/TOR-radio.m3u8"
+      "score": 0
      },
+     "condensedGame": "/video/tor-at-dal-condensed-game-6409496699112",
+     "condensedGameFr": "/fr/video/match-condense-maple-leafs-stars-09-12-2026-6409495046112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/tor-vs-dal/2026/12/09/2026020497",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DAL",
@@ -1697,32 +1646,6 @@
       "homeSplitSquad": false,
       "id": 25,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "odds": [
-       {
-        "providerId": 8,
-        "value": "-195"
-       },
-       {
-        "providerId": 7,
-        "value": "-192"
-       },
-       {
-        "providerId": 9,
-        "value": "-185"
-       },
-       {
-        "providerId": 6,
-        "value": "2.52"
-       },
-       {
-        "providerId": 3,
-        "value": "1.53"
-       },
-       {
-        "providerId": 10,
-        "value": "1.90"
-       }
-      ],
       "placeName": {
        "default": "Dallas"
       },
@@ -1730,19 +1653,19 @@
        "default": "Dallas",
        "fr": "de Dallas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DAL/20262027/DAL-radio.m3u8"
+      "score": 3
      },
      "id": 2026020497,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-10T00:30:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/0C0064EDD6129D2F?brand=nhl&wt.mc_id=NHL_LEAGUE_DAL_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DAL&utm_content=SCHED_PG_GM17",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/0C0064EDD6129D2F?brand=nhl&wt.mc_id=NHL_LEAGUE_DAL_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DAL&utm_content=SCHED_PG_GM17",
+     "threeMinRecap": "/video/tor-at-dal-recap-6409495810112",
+     "threeMinRecapFr": "/fr/video/tor-vs-dal-09-12-2026-resume-6409495140112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1770,7 +1693,25 @@
       "default": "American Airlines Center"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "T."
+      },
+      "lastName": {
+       "default": "Seguin"
+      },
+      "playerId": 8475794
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Oettinger"
+      },
+      "playerId": 8479979
+     }
     },
     {
      "awayTeam": {
@@ -1782,32 +1723,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "id": 28,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.76"
-       },
-       {
-        "providerId": 9,
-        "value": "+180"
-       },
-       {
-        "providerId": 7,
-        "value": "+180"
-       },
-       {
-        "providerId": 8,
-        "value": "+180"
-       },
-       {
-        "providerId": 6,
-        "value": "1.45"
-       },
-       {
-        "providerId": 10,
-        "value": "3.80"
-       }
-      ],
       "placeName": {
        "default": "San Jose"
       },
@@ -1815,12 +1730,16 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/sjs-at-lak-condensed-game-6409498657112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/sjs-vs-lak/2026/12/09/2026020498",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "LAK",
@@ -1831,32 +1750,6 @@
       "homeSplitSquad": false,
       "id": 26,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.46"
-       },
-       {
-        "providerId": 9,
-        "value": "-218"
-       },
-       {
-        "providerId": 7,
-        "value": "-220"
-       },
-       {
-        "providerId": 8,
-        "value": "-223"
-       },
-       {
-        "providerId": 6,
-        "value": "2.72"
-       },
-       {
-        "providerId": 10,
-        "value": "1.77"
-       }
-      ],
       "placeName": {
        "default": "Los Angeles"
       },
@@ -1864,19 +1757,19 @@
        "default": "Los Angeles",
        "fr": "de Los Angeles"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/LAK/20262027/LAK-radio.m3u8"
+      "score": 6
      },
      "id": 2026020498,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-10T02:30:00Z",
-     "ticketsLink": "https://www.axs.com/events/1457751/la-kings-vs-san-jose-sharks-tickets?skin=lakings&cpch=LAKSCHEDNHL&cpdn=website&cpdate=LAK261209&cpsrc=single-game&utm_source=LAKSCHEDNHL&utm_medium=NHLwebsite&utm_campaign=single-game&utm_content=LAK261209&tags=LAKWEB",
-     "ticketsLinkFr": "https://www.axs.com/events/1457751/la-kings-vs-san-jose-sharks-tickets?skin=lakings&cpch=LAKSCHEDNHL&cpdn=website&cpdate=LAK261209&cpsrc=single-game&utm_source=LAKSCHEDNHL&utm_medium=NHLwebsite&utm_campaign=single-game&utm_content=LAK261209&tags=LAKWEB",
+     "threeMinRecap": "/video/sjs-at-lak-recap-6409498580112",
+     "threeMinRecapFr": "/fr/video/sjs-vs-lak-09-12-2026-resume-6409499635112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1904,7 +1797,25 @@
       "default": "Crypto.com Arena"
      },
      "venueTimezone": "America/Los_Angeles",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "Q."
+      },
+      "lastName": {
+       "default": "Byfield"
+      },
+      "playerId": 8482124
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "D."
+      },
+      "lastName": {
+       "default": "Kuemper"
+      },
+      "playerId": 8475311
+     }
     }
    ],
    "numberOfGames": 3
