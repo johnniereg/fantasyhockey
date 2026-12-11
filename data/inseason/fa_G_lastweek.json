@@ -121,9 +121,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796922683
+        }
        ],
        {
         "player_stats": {
@@ -262,9 +268,20 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796876639
+         "player_notes_last_timestamp": 1796926319
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-11"
+         },
+         {
+          "is_starting": 1
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -1777,9 +1794,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796921081
+        }
        ],
        {
         "player_stats": {
@@ -2052,9 +2075,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796702532
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1796919024
         }
        ],
        {
@@ -2762,7 +2787,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796830574
+         "player_notes_last_timestamp": 1796922543
         }
        ],
        {
@@ -2902,7 +2927,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796837337
+         "player_notes_last_timestamp": 1796916520
         }
        ],
        {
@@ -3180,9 +3205,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796831717
         }
@@ -3325,6 +3348,17 @@
         [],
         []
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-11"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -3521,7 +3555,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "121.07300758362ms",
+  "time": "129.76002693176ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=0/stats;type=lastweek"
  }

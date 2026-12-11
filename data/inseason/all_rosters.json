@@ -242,7 +242,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -352,7 +352,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -722,8 +722,8 @@
                "url": "https://sports.yahoo.com/nhl/players/32790"
               },
               {
-               "status": "DTD",
-               "status_full": "Day-to-Day"
+               "status": "O",
+               "status_full": "Out"
               },
               {
                "injury_note": "Undisclosed"
@@ -800,9 +800,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796772739
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796946676
               }
              ],
              {
@@ -820,7 +822,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -924,7 +926,18 @@
               ]
              },
              {
-              "is_editable": 1
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
+               }
+              ]
+             },
+             {
+              "is_editable": 0
              }
             ]
            },
@@ -1008,9 +1021,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796542826
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796924949
               }
              ],
              {
@@ -1024,6 +1039,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              },
@@ -1112,9 +1138,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796829925
               }
@@ -1134,7 +1158,18 @@
               ]
              },
              {
-              "is_editable": 1
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
+               }
+              ]
+             },
+             {
+              "is_editable": 0
              }
             ]
            },
@@ -1248,7 +1283,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -1362,7 +1397,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -1476,7 +1511,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -1590,7 +1625,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -2042,7 +2077,7 @@
               ]
              },
              {
-              "is_editable": 1
+              "is_editable": 0
              }
             ]
            },
@@ -2235,9 +2270,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796834100
               }
@@ -2918,13 +2951,9 @@
               },
               [],
               [],
-              {
-               "has_player_notes": 1
-              },
               [],
-              {
-               "player_notes_last_timestamp": 1796081016
-              }
+              [],
+              []
              ],
              {
               "selected_position": [
@@ -3153,7 +3182,7 @@
                "has_recent_player_notes": 1
               },
               {
-               "player_notes_last_timestamp": 1796830406
+               "player_notes_last_timestamp": 1796918219
               }
              ],
              {
@@ -3167,6 +3196,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -3268,6 +3308,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
                }
               ]
              }
@@ -3383,6 +3434,17 @@
                 "is_flex": 0
                }
               ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
+               }
+              ]
              }
             ]
            },
@@ -3476,9 +3538,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796842722
               }
@@ -3961,6 +4021,13 @@
                "url": "https://sports.yahoo.com/nhl/players/5995"
               },
               {
+               "status": "DTD",
+               "status_full": "Day-to-Day"
+              },
+              {
+               "injury_note": "Upper Body"
+              },
+              {
                "editorial_player_key": "nhl.p.5995"
               },
               {
@@ -4008,6 +4075,9 @@
                "eligible_positions": [
                 {
                  "position": "D"
+                },
+                {
+                 "position": "IR+"
                 }
                ]
               },
@@ -4026,9 +4096,15 @@
               },
               [],
               [],
-              [],
-              [],
-              []
+              {
+               "has_player_notes": 1
+              },
+              {
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796951921
+              }
              ],
              {
               "selected_position": [
@@ -4457,9 +4533,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796843412
               }
@@ -4792,9 +4866,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796842955
               }
@@ -5133,9 +5205,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796841362
               }
@@ -5247,9 +5317,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796749230
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796911985
               }
              ],
              {
@@ -5263,6 +5335,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -5470,9 +5553,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796834350
               }
@@ -5694,9 +5775,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796837854
               }
@@ -6243,9 +6322,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796829510
               }
@@ -6456,9 +6533,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796829297
               }
@@ -6569,9 +6644,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796831260
               }
@@ -7108,9 +7181,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796702556
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796945517
               }
              ],
              {
@@ -7124,6 +7199,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -7544,9 +7630,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796832677
               }
@@ -8201,13 +8285,9 @@
               },
               [],
               [],
-              {
-               "has_player_notes": 1
-              },
               [],
-              {
-               "player_notes_last_timestamp": 1796057128
-              }
+              [],
+              []
              ],
              {
               "selected_position": [
@@ -8415,9 +8495,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796844210
               }
@@ -8635,9 +8713,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796831536
               }
@@ -9119,9 +9195,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796852116
               }
@@ -9222,9 +9296,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796742691
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796935979
               }
              ],
              {
@@ -9238,6 +9314,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -9366,8 +9453,8 @@
                "url": "https://sports.yahoo.com/nhl/players/5057"
               },
               {
-               "status": "DTD",
-               "status_full": "Day-to-Day"
+               "status": "O",
+               "status_full": "Out"
               },
               {
                "injury_note": "Lower Body"
@@ -9438,7 +9525,7 @@
                "has_recent_player_notes": 1
               },
               {
-               "player_notes_last_timestamp": 1796832250
+               "player_notes_last_timestamp": 1796930846
               }
              ],
              {
@@ -11304,7 +11391,7 @@
                "has_recent_player_notes": 1
               },
               {
-               "player_notes_last_timestamp": 1796826986
+               "player_notes_last_timestamp": 1796916227
               }
              ],
              {
@@ -11318,6 +11405,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -11419,6 +11517,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
                }
               ]
              }
@@ -11728,9 +11837,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796828498
               }
@@ -13299,9 +13406,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796832156
               }
@@ -13342,16 +13447,6 @@
               },
               {
                "url": "https://sports.yahoo.com/nhl/players/5367"
-              },
-              {
-               "status": "IR-NR",
-               "status_full": "Injured Reserve"
-              },
-              {
-               "injury_note": "Personal"
-              },
-              {
-               "on_disabled_list": "1"
               },
               {
                "editorial_player_key": "nhl.p.5367"
@@ -13404,12 +13499,6 @@
                 },
                 {
                  "position": "RW"
-                },
-                {
-                 "position": "IR"
-                },
-                {
-                 "position": "IR+"
                 }
                ]
               },
@@ -13428,9 +13517,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796761822
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796923063
               }
              ],
              {
@@ -13529,9 +13620,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796830879
               }
@@ -13547,6 +13636,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
                }
               ]
              }
@@ -13632,9 +13732,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796529941
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796934574
               }
              ],
              {
@@ -13648,6 +13750,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -14060,9 +14173,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796832304
               }
@@ -14173,9 +14284,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796832213
               }
@@ -14621,9 +14730,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796840646
               }
@@ -14834,9 +14941,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796837572
               }
@@ -15169,9 +15274,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796831448
               }
@@ -15272,9 +15375,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796538461
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796921202
               }
              ],
              {
@@ -15288,6 +15393,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -15373,9 +15489,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796826148
               }
@@ -15387,10 +15501,21 @@
                 "date": "2026-12-10"
                },
                {
-                "position": "G"
+                "position": "BN"
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
                }
               ]
              }
@@ -16670,9 +16795,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796832406
               }
@@ -17457,9 +17580,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796801831
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796952884
               }
              ],
              {
@@ -17473,6 +17598,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -17576,6 +17712,17 @@
                 "is_flex": 0
                }
               ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
+               }
+              ]
              }
             ]
            },
@@ -17669,9 +17816,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796828526
               }
@@ -17936,16 +18081,6 @@
                "url": "https://sports.yahoo.com/nhl/players/6386"
               },
               {
-               "status": "IR",
-               "status_full": "Injured Reserve"
-              },
-              {
-               "injury_note": "Lower Body"
-              },
-              {
-               "on_disabled_list": "1"
-              },
-              {
                "editorial_player_key": "nhl.p.6386"
               },
               {
@@ -17996,12 +18131,6 @@
                 },
                 {
                  "position": "RW"
-                },
-                {
-                 "position": "IR"
-                },
-                {
-                 "position": "IR+"
                 }
                ]
               },
@@ -18020,9 +18149,11 @@
               {
                "has_player_notes": 1
               },
-              [],
               {
-               "player_notes_last_timestamp": 1796761139
+               "has_recent_player_notes": 1
+              },
+              {
+               "player_notes_last_timestamp": 1796947512
               }
              ],
              {
@@ -18353,9 +18484,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796842424
               }
@@ -18677,9 +18806,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796830621
               }
@@ -19249,13 +19376,9 @@
               },
               [],
               [],
-              {
-               "has_player_notes": 1
-              },
               [],
-              {
-               "player_notes_last_timestamp": 1796051489
-              }
+              [],
+              []
              ],
              {
               "selected_position": [
@@ -19500,9 +19623,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796837485
               }
@@ -19607,7 +19728,7 @@
                "has_recent_player_notes": 1
               },
               {
-               "player_notes_last_timestamp": 1796833060
+               "player_notes_last_timestamp": 1796929200
               }
              ],
              {
@@ -19621,6 +19742,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 1
                }
               ]
              }
@@ -19706,9 +19838,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796831842
               }
@@ -19724,6 +19854,17 @@
                },
                {
                 "is_flex": 0
+               }
+              ]
+             },
+             {
+              "starting_status": [
+               {
+                "coverage_type": "date",
+                "date": "2026-12-10"
+               },
+               {
+                "is_starting": 0
                }
               ]
              }
@@ -20138,9 +20279,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796830738
               }
@@ -20576,9 +20715,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796831445
               }
@@ -20689,9 +20826,7 @@
               {
                "has_player_notes": 1
               },
-              {
-               "has_recent_player_notes": 1
-              },
+              [],
               {
                "player_notes_last_timestamp": 1796841691
               }
@@ -20733,7 +20868,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "185.65392494202ms",
+  "time": "212.84103393555ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/teams/roster;date=2026-12-10"
  }

@@ -199,7 +199,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -429,7 +429,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -1279,8 +1279,8 @@
            "url": "https://sports.yahoo.com/nhl/players/32790"
           },
           {
-           "status": "DTD",
-           "status_full": "Day-to-Day"
+           "status": "O",
+           "status_full": "Out"
           },
           {
            "injury_note": "Undisclosed"
@@ -1357,9 +1357,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1796772739
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1796946676
           }
          ],
          {
@@ -1377,7 +1379,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -1601,7 +1603,18 @@
           ]
          },
          {
-          "is_editable": 1
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-10"
+           },
+           {
+            "is_starting": 0
+           }
+          ]
+         },
+         {
+          "is_editable": 0
          },
          {
           "player_stats": {
@@ -1737,9 +1750,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1796542826
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1796924949
           }
          ],
          {
@@ -1753,6 +1768,17 @@
            },
            {
             "is_flex": 0
+           }
+          ]
+         },
+         {
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-10"
+           },
+           {
+            "is_starting": 1
            }
           ]
          },
@@ -1893,9 +1919,7 @@
           {
            "has_player_notes": 1
           },
-          {
-           "has_recent_player_notes": 1
-          },
+          [],
           {
            "player_notes_last_timestamp": 1796829925
           }
@@ -1915,7 +1939,18 @@
           ]
          },
          {
-          "is_editable": 1
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-10"
+           },
+           {
+            "is_starting": 0
+           }
+          ]
+         },
+         {
+          "is_editable": 0
          },
          {
           "player_stats": {
@@ -2081,7 +2116,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2315,7 +2350,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2549,7 +2584,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2783,7 +2818,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3715,7 +3750,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3854,7 +3889,7 @@
     }
    }
   ],
-  "time": "93.896150588989ms",
+  "time": "83.30512046814ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.1/roster;date=2026-12-10/players/stats;type=season"
  }
