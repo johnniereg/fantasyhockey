@@ -796,10 +796,10 @@
           "week": 11
          },
          {
-          "value": 6
+          "value": 5
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1020,10 +1020,10 @@
           "week": 11
          },
          {
-          "value": 22
+          "value": 21
          },
          {
-          "delta": "-9"
+          "delta": "-10"
          }
         ]
        }
@@ -1127,10 +1127,10 @@
           "week": 11
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1158,8 +1158,8 @@
          "url": "https://sports.yahoo.com/nhl/players/4252"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Undisclosed"
@@ -1236,9 +1236,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796917829
         }
@@ -1349,9 +1347,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796930937
         }
@@ -1469,9 +1465,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796837485
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797012222
         }
        ],
        {
@@ -1481,10 +1479,10 @@
           "week": 11
          },
          {
-          "value": 21
+          "value": 20
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -1588,10 +1586,10 @@
           "week": 11
          },
          {
-          "value": 5
+          "value": 6
          },
          {
-          "delta": "2"
+          "delta": "3"
          }
         ]
        }
@@ -2024,10 +2022,10 @@
           "week": 11
          },
          {
-          "value": 81
+          "value": 80
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -2716,16 +2714,6 @@
          "url": "https://sports.yahoo.com/nhl/players/30742"
         },
         {
-         "status": "IR",
-         "status_full": "Injured Reserve"
-        },
-        {
-         "injury_note": "Upper Body"
-        },
-        {
-         "on_disabled_list": "1"
-        },
-        {
          "editorial_player_key": "nhl.p.30742"
         },
         {
@@ -2776,12 +2764,6 @@
           },
           {
            "position": "RW"
-          },
-          {
-           "position": "IR"
-          },
-          {
-           "position": "IR+"
           }
          ]
         },
@@ -2800,9 +2782,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796752344
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797016263
         }
        ],
        {
@@ -2826,7 +2810,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "93.348979949951ms",
+  "time": "86.349010467529ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=C;sort=AR;count=25;start=25/percent_owned"
  }

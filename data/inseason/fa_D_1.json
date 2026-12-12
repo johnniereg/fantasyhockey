@@ -362,10 +362,10 @@
           "week": 11
          },
          {
-          "value": 17
+          "value": 16
          },
          {
-          "delta": "-6"
+          "delta": "-7"
          }
         ]
        }
@@ -584,10 +584,10 @@
           "week": 11
          },
          {
-          "value": 3
+          "value": 4
          },
          {
-          "delta": "3"
+          "delta": "4"
          }
         ]
        }
@@ -902,10 +902,10 @@
           "week": 11
          },
          {
-          "value": 6
+          "value": 5
          },
          {
-          "delta": "-3"
+          "delta": "-4"
          }
         ]
        }
@@ -1148,8 +1148,8 @@
          "url": "https://sports.yahoo.com/nhl/players/6834"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Illness"
@@ -1226,9 +1226,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796922920
         }
@@ -1240,10 +1238,10 @@
           "week": 11
          },
          {
-          "value": 8
+          "value": 7
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -1347,10 +1345,10 @@
           "week": 11
          },
          {
-          "value": 21
+          "value": 20
          },
          {
-          "delta": "-3"
+          "delta": "-4"
          }
         ]
        }
@@ -1703,16 +1701,6 @@
          "url": "https://sports.yahoo.com/nhl/players/5783"
         },
         {
-         "status": "IR",
-         "status_full": "Injured Reserve"
-        },
-        {
-         "injury_note": "Hand"
-        },
-        {
-         "on_disabled_list": "1"
-        },
-        {
          "editorial_player_key": "nhl.p.5783"
         },
         {
@@ -1760,12 +1748,6 @@
          "eligible_positions": [
           {
            "position": "D"
-          },
-          {
-           "position": "IR"
-          },
-          {
-           "position": "IR+"
           }
          ]
         },
@@ -1784,9 +1766,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797039243
+        }
        ],
        {
         "percent_owned": [
@@ -2259,11 +2247,11 @@
          "url": "https://sports.yahoo.com/nhl/players/8656"
         },
         {
-         "status": "DTD",
-         "status_full": "Day-to-Day"
+         "status": "O",
+         "status_full": "Out"
         },
         {
-         "injury_note": "Undisclosed"
+         "injury_note": "Upper Body"
         },
         {
          "editorial_player_key": "nhl.p.8656"
@@ -2341,7 +2329,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1796954629
+         "player_notes_last_timestamp": 1797009255
         }
        ],
        {
@@ -2351,10 +2339,10 @@
           "week": 11
          },
          {
-          "value": 8
+          "value": 7
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -2450,9 +2438,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1796915072
         }
@@ -2678,10 +2664,10 @@
           "week": 11
          },
          {
-          "value": 22
+          "value": 23
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -2803,7 +2789,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "98.067045211792ms",
+  "time": "100.64911842346ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=D;sort=AR;count=25;start=25/percent_owned"
  }

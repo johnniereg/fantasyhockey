@@ -40,7 +40,7 @@
      "faab_balance": "81"
     },
     {
-     "number_of_moves": 34
+     "number_of_moves": 35
     },
     {
      "number_of_trades": 0
@@ -49,7 +49,7 @@
      "roster_adds": {
       "coverage_type": "week",
       "coverage_value": 11,
-      "value": "2"
+      "value": "3"
      }
     },
     [],
@@ -130,7 +130,7 @@
              "faab_balance": "81"
             },
             {
-             "number_of_moves": 34
+             "number_of_moves": 35
             },
             {
              "number_of_trades": 0
@@ -139,7 +139,7 @@
              "roster_adds": {
               "coverage_type": "week",
               "coverage_value": 11,
-              "value": "2"
+              "value": "3"
              }
             },
             [],
@@ -178,15 +178,15 @@
            {
             "team_points": {
              "coverage_type": "week",
-             "total": "6",
+             "total": "7",
              "week": "11"
             },
             "team_remaining_games": {
              "coverage_type": "week",
              "total": {
               "completed_games": 25,
-              "live_games": 0,
-              "remaining_games": 21
+              "live_games": 2,
+              "remaining_games": 18
              },
              "week": "11"
             },
@@ -196,49 +196,49 @@
               {
                "stat": {
                 "stat_id": "1",
-                "value": "10"
+                "value": 10
                }
               },
               {
                "stat": {
                 "stat_id": "2",
-                "value": "10"
+                "value": 13
                }
               },
               {
                "stat": {
                 "stat_id": "4",
-                "value": "5"
+                "value": 7
                }
               },
               {
                "stat": {
                 "stat_id": "5",
-                "value": "6"
+                "value": 8
                }
               },
               {
                "stat": {
                 "stat_id": "8",
-                "value": "4"
+                "value": 5
                }
               },
               {
                "stat": {
                 "stat_id": "12",
-                "value": "2"
+                "value": 2
                }
               },
               {
                "stat": {
                 "stat_id": "19",
-                "value": "1"
+                "value": 1
                }
               },
               {
                "stat": {
                 "stat_id": "22",
-                "value": "1"
+                "value": 1
                }
               },
               {
@@ -250,13 +250,13 @@
               {
                "stat": {
                 "stat_id": "25",
-                "value": "25"
+                "value": 25
                }
               },
               {
                "stat": {
                 "stat_id": "24",
-                "value": "26"
+                "value": 26
                }
               },
               {
@@ -268,7 +268,7 @@
               {
                "stat": {
                 "stat_id": "27",
-                "value": "0"
+                "value": 0
                }
               }
              ],
@@ -360,15 +360,15 @@
            {
             "team_points": {
              "coverage_type": "week",
-             "total": "2",
+             "total": "1",
              "week": "11"
             },
             "team_remaining_games": {
              "coverage_type": "week",
              "total": {
               "completed_games": 22,
-              "live_games": 0,
-              "remaining_games": 17
+              "live_games": 1,
+              "remaining_games": 14
              },
              "week": "11"
             },
@@ -378,49 +378,49 @@
               {
                "stat": {
                 "stat_id": "1",
-                "value": "1"
+                "value": 2
                }
               },
               {
                "stat": {
                 "stat_id": "2",
-                "value": "10"
+                "value": 10
                }
               },
               {
                "stat": {
                 "stat_id": "4",
-                "value": "-1"
+                "value": -1
                }
               },
               {
                "stat": {
                 "stat_id": "5",
-                "value": "8"
+                "value": 8
                }
               },
               {
                "stat": {
                 "stat_id": "8",
-                "value": "2"
+                "value": 3
                }
               },
               {
                "stat": {
                 "stat_id": "12",
-                "value": "0"
+                "value": 0
                }
               },
               {
                "stat": {
                 "stat_id": "19",
-                "value": "2"
+                "value": 2
                }
               },
               {
                "stat": {
                 "stat_id": "22",
-                "value": "5"
+                "value": 5
                }
               },
               {
@@ -432,13 +432,13 @@
               {
                "stat": {
                 "stat_id": "25",
-                "value": "26"
+                "value": 26
                }
               },
               {
                "stat": {
                 "stat_id": "24",
-                "value": "31"
+                "value": 31
                }
               },
               {
@@ -450,7 +450,7 @@
               {
                "stat": {
                 "stat_id": "27",
-                "value": "0"
+                "value": 0
                }
               }
              ],
@@ -474,8 +474,8 @@
         },
         {
          "stat_winner": {
-          "is_tied": 1,
-          "stat_id": "2"
+          "stat_id": "2",
+          "winner_team_key": "477.l.12088.t.1"
          }
         },
         {
@@ -486,8 +486,8 @@
         },
         {
          "stat_winner": {
-          "stat_id": "5",
-          "winner_team_key": "477.l.12088.t.5"
+          "is_tied": 1,
+          "stat_id": "5"
          }
         },
         {
@@ -537,7 +537,7 @@
     }
    }
   ],
-  "time": "125.44178962708ms",
+  "time": "127.46000289917ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.1/matchups;weeks=11"
  }
