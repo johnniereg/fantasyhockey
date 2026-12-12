@@ -2997,13 +2997,17 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8",
-      "score": 4
+      "score": 5
      },
+     "condensedGame": "/video/nyr-at-det-condensed-game-6409600931112",
+     "condensedGameFr": "/fr/video/match-condense-rangers-red-wings-11-12-2026-6409599983112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/nyr-vs-det/2026/12/11/2026020510",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DET",
@@ -3021,18 +3025,19 @@
        "default": "Detroit",
        "fr": "de Detroit"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8",
-      "score": 3
+      "score": 4
      },
      "id": 2026020510,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 2,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-12T00:00:00Z",
+     "threeMinRecap": "/video/nyr-at-det-recap-6409599167112",
+     "threeMinRecapFr": "/fr/video/nyr-vs-det-11-12-2026-resume-6409601705112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -3067,7 +3072,25 @@
       "default": "Little Caesars Arena"
      },
      "venueTimezone": "America/Detroit",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "W."
+      },
+      "lastName": {
+       "default": "Cuylle"
+      },
+      "playerId": 8482157
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Korpisalo"
+      },
+      "playerId": 8476914
+     }
     },
     {
      "awayTeam": {
@@ -3086,13 +3109,16 @@
        "default": "Calgary",
        "fr": "de Calgary"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CGY/20262027/CGY-radio.m3u8",
       "score": 0
      },
+     "condensedGame": "/video/cgy-at-phi-condensed-game-6409598826112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/cgy-vs-phi/2026/12/11/2026020511",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "PHI",
@@ -3111,18 +3137,19 @@
        "default": "Philadelphia",
        "fr": "de Philadelphie"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PHI/20262027/PHI-radio.m3u8",
-      "score": 3
+      "score": 4
      },
      "id": 2026020511,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 2,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-12T00:00:00Z",
+     "threeMinRecap": "/video/cgy-at-phi-recap-6409599306112",
+     "threeMinRecapFr": "/fr/video/cgy-vs-phi-11-12-2026-resume-6409598782112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3143,7 +3170,25 @@
       "default": "Xfinity Mobile Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "O."
+      },
+      "lastName": {
+       "default": "Tippett"
+      },
+      "playerId": 8480015
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Woll"
+      },
+      "playerId": 8479361
+     }
     },
     {
      "awayTeam": {
@@ -3162,13 +3207,16 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYI/20262027/NYI-radio.m3u8",
-      "score": 1
+      "score": 2
      },
+     "condensedGame": "/video/nyi-at-car-condensed-game-6409600547112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/nyi-vs-car/2026/12/11/2026020512",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CAR",
@@ -3187,18 +3235,19 @@
        "default": "Carolina",
        "fr": "de la Caroline"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8",
-      "score": 1
+      "score": 3
      },
      "id": 2026020512,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 2,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-12T00:00:00Z",
+     "threeMinRecap": "/video/nyi-at-car-recap-6409599760112",
+     "threeMinRecapFr": "/fr/video/nyi-vs-car-11-12-2026-resume-6409600533112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3233,7 +3282,25 @@
       "default": "Lenovo Center"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "S."
+      },
+      "lastName": {
+       "default": "Aho"
+      },
+      "playerId": 8478427
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "B."
+      },
+      "lastName": {
+       "default": "Bussi"
+      },
+      "playerId": 8483548
+     }
     },
     {
      "awayTeam": {
@@ -3245,32 +3312,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "id": 26,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.74"
-       },
-       {
-        "providerId": 6,
-        "value": "2.10"
-       },
-       {
-        "providerId": 9,
-        "value": "-135"
-       },
-       {
-        "providerId": 7,
-        "value": "-134"
-       },
-       {
-        "providerId": 8,
-        "value": "-139"
-       },
-       {
-        "providerId": 10,
-        "value": "2.25"
-       }
-      ],
       "placeName": {
        "default": "Los Angeles"
       },
@@ -3278,12 +3319,17 @@
        "default": "Los Angeles",
        "fr": "de Los Angeles"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/LAK/20262027/LAK-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/lak-at-sjs-condensed-game-6409604702112",
+     "condensedGameFr": "/fr/video/match-condense-kings-sharks-11-12-2026-6409604211112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/lak-vs-sjs/2026/12/11/2026020513",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "SJS",
@@ -3294,32 +3340,6 @@
       "homeSplitSquad": false,
       "id": 28,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "2.13"
-       },
-       {
-        "providerId": 6,
-        "value": "1.74"
-       },
-       {
-        "providerId": 9,
-        "value": "+114"
-       },
-       {
-        "providerId": 7,
-        "value": "+112"
-       },
-       {
-        "providerId": 8,
-        "value": "+113"
-       },
-       {
-        "providerId": 10,
-        "value": "2.85"
-       }
-      ],
       "placeName": {
        "default": "San Jose"
       },
@@ -3327,19 +3347,19 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8"
+      "score": 5
      },
      "id": 2026020513,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-12T03:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1C0064E79B109C23?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCHED_PG_GM17",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1C0064E79B109C23?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCHED_PG_GM17",
+     "threeMinRecap": "/video/lak-at-sjs-recap-6409604821112",
+     "threeMinRecapFr": "/fr/video/lak-vs-sjs-11-12-2026-resume-6409606292112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3376,7 +3396,25 @@
       "fr": "SAP Center de San Jose"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "M."
+      },
+      "lastName": {
+       "default": "Misa"
+      },
+      "playerId": 8485402
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Nedeljkovic"
+      },
+      "playerId": 8477968
+     }
     }
    ],
    "numberOfGames": 4
