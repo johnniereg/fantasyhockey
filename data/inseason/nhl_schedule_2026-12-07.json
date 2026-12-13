@@ -4801,12 +4801,17 @@
        "default": "Boston",
        "fr": "de Boston"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BOS/20262027/BOS-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/bos-at-car-condensed-game-6409662048112",
+     "condensedGameFr": "/fr/video/match-condense-bruins-hurricanes-13-12-2026-6409660764112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/bos-vs-car/2026/12/13/2026020527",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CAR",
@@ -4825,19 +4830,19 @@
        "default": "Carolina",
        "fr": "de la Caroline"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CAR/20262027/CAR-radio.m3u8"
+      "score": 4
      },
      "id": 2026020527,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-13T18:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/2D0064F4BD8CD22A?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCHED_PG_GM16",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/2D0064F4BD8CD22A?brand=nhl&wt.mc_id=NHL_LEAGUE_CAR_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CAR&utm_content=SCHED_PG_GM16",
+     "threeMinRecap": "/video/bos-at-car-recap-6409660861112",
+     "threeMinRecapFr": "/fr/video/bos-vs-car-13-12-2026-resume-6409661529112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4886,7 +4891,26 @@
       "default": "Lenovo Center"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "W."
+      },
+      "lastName": {
+       "default": "Carrier"
+      },
+      "playerId": 8477478
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "P."
+      },
+      "lastName": {
+       "default": "Kochetkov",
+       "fi": "Kotshetkov"
+      },
+      "playerId": 8481611
+     }
     },
     {
      "awayTeam": {
@@ -4905,12 +4929,13 @@
        "default": "Columbus",
        "fr": "de Columbus"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CBJ/20262027/CBJ-radio.m3u8"
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CBJ/20262027/CBJ-radio.m3u8",
+      "score": 1
      },
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/cbj-vs-nyr/2026/12/13/2026020528",
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "LIVE",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NYR",
@@ -4928,7 +4953,8 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8"
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8",
+      "score": 0
      },
      "id": 2026020528,
      "neutralSite": false,
@@ -4939,8 +4965,6 @@
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-13T23:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1E0446A?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM18&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4980,6 +5004,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
       "id": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+      "odds": [
+       {
+        "providerId": 3,
+        "value": "2.12"
+       },
+       {
+        "providerId": 6,
+        "value": "1.74"
+       },
+       {
+        "providerId": 8,
+        "value": "+112"
+       },
+       {
+        "providerId": 7,
+        "value": "+114"
+       },
+       {
+        "providerId": 9,
+        "value": "+114"
+       },
+       {
+        "providerId": 10,
+        "value": "2.80"
+       }
+      ],
       "placeName": {
        "default": "Anaheim"
       },
@@ -4992,7 +5042,7 @@
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/ana-vs-tor/2026/12/13/2026020529",
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "PRE",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "TOR",
@@ -5003,6 +5053,32 @@
       "homeSplitSquad": false,
       "id": 10,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+      "odds": [
+       {
+        "providerId": 3,
+        "value": "1.75"
+       },
+       {
+        "providerId": 6,
+        "value": "2.10"
+       },
+       {
+        "providerId": 8,
+        "value": "-136"
+       },
+       {
+        "providerId": 7,
+        "value": "-137"
+       },
+       {
+        "providerId": 9,
+        "value": "-135"
+       },
+       {
+        "providerId": 10,
+        "value": "2.20"
+       }
+      ],
       "placeName": {
        "default": "Toronto"
       },
@@ -5069,6 +5145,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
       "id": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+      "odds": [
+       {
+        "providerId": 7,
+        "value": "-120"
+       },
+       {
+        "providerId": 9,
+        "value": "-125"
+       },
+       {
+        "providerId": 3,
+        "value": "1.81"
+       },
+       {
+        "providerId": 8,
+        "value": "-126"
+       },
+       {
+        "providerId": 6,
+        "value": "1.80"
+       },
+       {
+        "providerId": 10,
+        "value": "2.35"
+       }
+      ],
       "placeName": {
        "default": "Tampa Bay"
       },
@@ -5092,6 +5194,32 @@
       "homeSplitSquad": false,
       "id": 19,
       "logo": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+      "odds": [
+       {
+        "providerId": 7,
+        "value": "+100"
+       },
+       {
+        "providerId": 9,
+        "value": "+105"
+       },
+       {
+        "providerId": 3,
+        "value": "2.04"
+       },
+       {
+        "providerId": 8,
+        "value": "+104"
+       },
+       {
+        "providerId": 6,
+        "value": "2.01"
+       },
+       {
+        "providerId": 10,
+        "value": "2.65"
+       }
+      ],
       "placeName": {
        "default": "St. Louis"
       },
