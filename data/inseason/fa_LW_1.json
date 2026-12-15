@@ -391,6 +391,13 @@
          "url": "https://sports.yahoo.com/nhl/players/5020"
         },
         {
+         "status": "O",
+         "status_full": "Out"
+        },
+        {
+         "injury_note": "Illness"
+        },
+        {
          "editorial_player_key": "nhl.p.5020"
         },
         {
@@ -441,6 +448,9 @@
           },
           {
            "position": "RW"
+          },
+          {
+           "position": "IR+"
           }
          ]
         },
@@ -459,9 +469,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1796804036
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797276645
         }
        ],
        {
@@ -582,10 +594,10 @@
           "week": 12
          },
          {
-          "value": 14
+          "value": 21
          },
          {
-          "delta": "3"
+          "delta": "10"
          }
         ]
        }
@@ -693,10 +705,10 @@
           "week": 12
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "1"
+          "delta": "0"
          }
         ]
        }
@@ -804,10 +816,10 @@
           "week": 12
          },
          {
-          "value": 21
+          "value": 20
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1244,10 +1256,10 @@
           "week": 12
          },
          {
-          "value": 17
+          "value": 15
          },
          {
-          "delta": "4"
+          "delta": "2"
          }
         ]
        }
@@ -1459,10 +1471,10 @@
           "week": 12
          },
          {
-          "value": 6
+          "value": 5
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -2005,10 +2017,10 @@
           "week": 12
          },
          {
-          "value": 2
+          "value": 3
          },
          {
-          "delta": "1"
+          "delta": "2"
          }
         ]
        }
@@ -2112,10 +2124,10 @@
           "week": 12
          },
          {
-          "value": 19
+          "value": 18
          },
          {
-          "delta": "-2"
+          "delta": "-3"
          }
         ]
        }
@@ -2342,10 +2354,10 @@
           "week": 12
          },
          {
-          "value": 34
+          "value": 31
          },
          {
-          "delta": "-4"
+          "delta": "-7"
          }
         ]
        }
@@ -2548,9 +2560,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797190670
         }
@@ -2673,10 +2683,10 @@
           "week": 12
          },
          {
-          "value": 15
+          "value": 14
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -2772,9 +2782,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797173709
         }
@@ -2786,10 +2794,10 @@
           "week": 12
          },
          {
-          "value": 12
+          "value": 13
          },
          {
-          "delta": "0"
+          "delta": "1"
          }
         ]
        }
@@ -2800,7 +2808,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "85.98804473877ms",
+  "time": "99.375009536743ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=LW;sort=AR;count=25;start=25/percent_owned"
  }
