@@ -333,7 +333,7 @@
       "lastPeriodType": "OT"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "COL",
@@ -428,13 +428,16 @@
        "default": "Vancouver",
        "fr": "de Vancouver"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VAN/20262027/VAN-radio.m3u8",
-      "score": 1
+      "score": 2
      },
+     "condensedGame": "/video/van-at-sjs-condensed-game-6409722515112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/van-vs-sjs/2026/12/14/2026020535",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "SJS",
@@ -452,8 +455,7 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8",
-      "score": 4
+      "score": 5
      },
      "id": 2026020535,
      "neutralSite": false,
@@ -464,6 +466,8 @@
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-15T03:00:00Z",
+     "threeMinRecap": "/video/van-at-sjs-recap-6409722131112",
+     "threeMinRecapFr": "/fr/video/van-vs-sjs-14-12-2026-resume-6409719957112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -486,7 +490,25 @@
       "fr": "SAP Center de San Jose"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "I."
+      },
+      "lastName": {
+       "default": "Stenberg"
+      },
+      "playerId": 8486103
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "Y."
+      },
+      "lastName": {
+       "default": "Askarov"
+      },
+      "playerId": 8482137
+     }
     }
    ],
    "numberOfGames": 5
