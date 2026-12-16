@@ -1,48 +1,50 @@
 {
  "current_week": 12,
- "date_et": "2026-12-15",
+ "date_et": "2026-12-16",
  "errors": {},
  "extras": {
   "daily_stats": {
    "backfill_remaining": 0,
-   "written": []
+   "written": [
+    "2026-12-15"
+   ]
   },
   "fa_snapshot": {
-   "date": "2026-12-15",
-   "players": 209,
-   "rows_read": 387
+   "date": "2026-12-16",
+   "players": 200,
+   "rows_read": 384
   },
   "goalie_starts": {
-   "games_added": 0,
+   "games_added": 11,
    "games_pending": 0,
-   "rows": 2140
+   "rows": 2184
   },
   "scoreboard_archive": {
    "archived": "scoreboard_week_11.json"
   },
   "skater_games": {
-   "games_added": 0,
+   "games_added": 11,
    "games_pending": 0
   },
   "waivers_0": "saved",
   "waivers_1": "saved"
  },
  "extras_errors": {},
- "fetched_at_utc": "2026-12-16T03:47:29+00:00",
- "finished_at_utc": "2026-12-16T03:47:41+00:00",
+ "fetched_at_utc": "2026-12-16T10:41:06+00:00",
+ "finished_at_utc": "2026-12-16T10:41:28+00:00",
  "games": {
-  "live_now": 2,
+  "live_now": 0,
   "today": {
    "all_final": false,
-   "date": "2026-12-15",
-   "final": 9,
-   "games": 11
+   "date": "2026-12-16",
+   "final": 0,
+   "games": 4
   },
   "yesterday": {
    "all_final": true,
-   "date": "2026-12-14",
-   "final": 5,
-   "games": 5
+   "date": "2026-12-15",
+   "final": 11,
+   "games": 11
   }
  },
  "league_key": "477.l.12088",
@@ -64,8 +66,6 @@
   "my_roster_stats",
   "my_matchup",
   "next_matchup",
-  "my_roster_2026-12-15",
-  "opp_roster_2026-12-15",
   "my_roster_2026-12-16",
   "opp_roster_2026-12-16",
   "my_roster_2026-12-17",
@@ -109,7 +109,6 @@
  ],
  "opp_team_key": "477.l.12088.t.7",
  "roster_dates": [
-  "2026-12-15",
   "2026-12-16",
   "2026-12-17",
   "2026-12-18",
@@ -117,7 +116,7 @@
   "2026-12-20"
  ],
  "team_key": "477.l.12088.t.1",
- "trigger": "schedule:schedule",
+ "trigger": "workflow_dispatch:morning",
  "warnings": [],
  "week_dates": {
   "12": [

@@ -657,7 +657,7 @@
       "lastPeriodType": "OT"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "BUF",
@@ -1063,7 +1063,7 @@
       "lastPeriodType": "REG"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DET",
@@ -1167,13 +1167,14 @@
       },
       "score": 2
      },
+     "condensedGame": "/video/wpg-at-stl-condensed-game-6409778072112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/wpg-vs-stl/2026/12/15/2026020542",
      "gameOutcome": {
       "lastPeriodType": "SO"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "STL",
@@ -1202,6 +1203,8 @@
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-16T01:00:00Z",
+     "threeMinRecap": "/video/wpg-at-stl-recap-6409778172112",
+     "threeMinRecapFr": "/fr/video/wpg-vs-stl-15-12-2026-resume-6409777600112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1259,13 +1262,14 @@
       },
       "score": 8
      },
+     "condensedGame": "/video/sea-at-nsh-condensed-game-6409777594112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/sea-vs-nsh/2026/12/15/2026020543",
      "gameOutcome": {
       "lastPeriodType": "REG"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NSH",
@@ -1294,6 +1298,8 @@
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-16T01:00:00Z",
+     "threeMinRecap": "/video/sea-at-nsh-recap-6409778064112",
+     "threeMinRecapFr": "/fr/video/sea-vs-nsh-15-12-2026-resume-6409777267112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1367,13 +1373,14 @@
       },
       "score": 2
      },
+     "condensedGame": "/video/tor-at-min-condensed-game-6409777385112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/tor-vs-min/2026/12/15/2026020544",
      "gameOutcome": {
       "lastPeriodType": "OT"
      },
      "gameScheduleState": "OK",
-     "gameState": "FINAL",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "MIN",
@@ -1402,6 +1409,8 @@
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-16T01:00:00Z",
+     "threeMinRecap": "/video/tor-at-min-recap-6409778655112",
+     "threeMinRecapFr": "/fr/video/tor-vs-min-15-12-2026-resume-6409777775112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1466,13 +1475,16 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYI/20262027/NYI-radio.m3u8",
-      "score": 1
+      "score": 3
      },
+     "condensedGame": "/video/nyi-at-uta-condensed-game-6409777538112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/nyi-vs-uta/2026/12/15/2026020545",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "UTA",
@@ -1490,18 +1502,19 @@
        "default": "Utah",
        "fr": "de l'Utah"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/UTA/20262027/UTA-radio.m3u8",
       "score": 2
      },
      "id": 2026020545,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 2,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-16T02:00:00Z",
+     "threeMinRecap": "/video/nyi-at-uta-recap-6409779107112",
+     "threeMinRecapFr": "/fr/video/nyi-vs-uta-15-12-2026-resume-6409779503112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1529,7 +1542,25 @@
       "default": "Delta Center"
      },
      "venueTimezone": "America/Denver",
-     "venueUTCOffset": "-07:00"
+     "venueUTCOffset": "-07:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "B."
+      },
+      "lastName": {
+       "default": "Horvat"
+      },
+      "playerId": 8477500
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "I."
+      },
+      "lastName": {
+       "default": "Sorokin"
+      },
+      "playerId": 8478009
+     }
     },
     {
      "awayTeam": {
@@ -1548,13 +1579,17 @@
        "default": "Washington",
        "fr": "de Washington"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/WSH/20262027/WSH-radio.m3u8",
-      "score": 1
+      "score": 3
      },
+     "condensedGame": "/video/wsh-at-dal-condensed-game-6409780598112",
+     "condensedGameFr": "/fr/video/match-condense-capitals-stars-15-12-2026-6409779622112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/wsh-vs-dal/2026/12/15/2026020546",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "LIVE",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DAL",
@@ -1572,18 +1607,19 @@
        "default": "Dallas",
        "fr": "de Dallas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DAL/20262027/DAL-radio.m3u8",
       "score": 1
      },
      "id": 2026020546,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 2,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-16T02:30:00Z",
+     "threeMinRecap": "/video/wsh-at-dal-recap-6409778935112",
+     "threeMinRecapFr": "/fr/video/wsh-vs-dal-15-12-2026-resume-6409778745112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1632,7 +1668,28 @@
       "default": "American Airlines Center"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "cs": "Ove\u010dkin",
+       "default": "Ovechkin",
+       "fi": "Ovetshkin",
+       "sk": "Ove\u010dkin"
+      },
+      "playerId": 8471214
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "L."
+      },
+      "lastName": {
+       "default": "Thompson"
+      },
+      "playerId": 8480313
+     }
     }
    ],
    "numberOfGames": 11
