@@ -229,7 +229,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797357386
+         "player_notes_last_timestamp": 1797434110
         }
        ],
        {
@@ -342,10 +342,10 @@
           "week": 12
          },
          {
-          "value": 2
+          "value": 1
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -431,9 +431,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797225688
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797444526
         }
        ],
        {
@@ -443,10 +445,10 @@
           "week": 12
          },
          {
-          "value": 3
+          "value": 4
          },
          {
-          "delta": "1"
+          "delta": "2"
          }
         ]
        }
@@ -838,7 +840,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797355034
+         "player_notes_last_timestamp": 1797436295
         }
        ],
        {
@@ -879,8 +881,8 @@
          "url": "https://sports.yahoo.com/nhl/players/5407"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Undisclosed"
@@ -947,13 +949,22 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797354289
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-17"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "percent_owned": [
          {
@@ -1855,9 +1866,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797333685
         }
@@ -1962,7 +1971,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797351504
+         "player_notes_last_timestamp": 1797438817
         }
        ],
        {
@@ -1972,10 +1981,10 @@
           "week": 12
          },
          {
-          "value": 46
+          "value": 45
          },
          {
-          "delta": "5"
+          "delta": "4"
          }
         ]
        }
@@ -2061,9 +2070,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797345618
         }
@@ -2459,9 +2466,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797346434
         }
@@ -2604,7 +2609,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "75.397968292236ms",
+  "time": "72.689056396484ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=25/percent_owned"
  }

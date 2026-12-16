@@ -247,9 +247,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797358980
         }
@@ -374,10 +372,10 @@
           "week": 12
          },
          {
-          "value": 16
+          "value": 17
          },
          {
-          "delta": "-2"
+          "delta": "-1"
          }
         ]
        }
@@ -596,10 +594,10 @@
           "week": 12
          },
          {
-          "value": 30
+          "value": 29
          },
          {
-          "delta": "8"
+          "delta": "7"
          }
         ]
        }
@@ -692,13 +690,9 @@
         },
         [],
         [],
-        {
-         "has_player_notes": 1
-        },
         [],
-        {
-         "player_notes_last_timestamp": 1796568185
-        }
+        [],
+        []
        ],
        {
         "percent_owned": [
@@ -914,13 +908,9 @@
         },
         [],
         [],
-        {
-         "has_player_notes": 1
-        },
         [],
-        {
-         "player_notes_last_timestamp": 1796568392
-        }
+        [],
+        []
        ],
        {
         "percent_owned": [
@@ -929,10 +919,10 @@
           "week": 12
          },
          {
-          "value": 17
+          "value": 16
          },
          {
-          "delta": "-1"
+          "delta": "-2"
          }
         ]
        }
@@ -1151,10 +1141,10 @@
           "week": 12
          },
          {
-          "value": 22
+          "value": 21
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1594,9 +1584,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797434029
+        }
        ],
        {
         "percent_owned": [
@@ -2832,7 +2828,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "98.62208366394ms",
+  "time": "84.737062454224ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=C;sort=AR;count=25;start=0/percent_owned"
  }
