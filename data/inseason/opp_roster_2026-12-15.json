@@ -616,13 +616,9 @@
           },
           [],
           [],
-          {
-           "has_player_notes": 1
-          },
           [],
-          {
-           "player_notes_last_timestamp": 1796484677
-          }
+          [],
+          []
          ],
          {
           "selected_position": [
@@ -660,16 +656,6 @@
           },
           {
            "url": "https://sports.yahoo.com/nhl/players/7267"
-          },
-          {
-           "status": "IR",
-           "status_full": "Injured Reserve"
-          },
-          {
-           "injury_note": "Face"
-          },
-          {
-           "on_disabled_list": "1"
           },
           {
            "editorial_player_key": "nhl.p.7267"
@@ -722,12 +708,6 @@
             },
             {
              "position": "RW"
-            },
-            {
-             "position": "IR"
-            },
-            {
-             "position": "IR+"
             }
            ]
           },
@@ -743,9 +723,15 @@
           },
           [],
           [],
-          [],
-          [],
-          []
+          {
+           "has_player_notes": 1
+          },
+          {
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1797352625
+          }
          ],
          {
           "selected_position": [
@@ -869,9 +855,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1797101533
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1797366344
           }
          ],
          {
@@ -1071,9 +1059,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1797143108
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1797356544
           }
          ],
          {
@@ -1087,6 +1077,17 @@
            },
            {
             "is_flex": 0
+           }
+          ]
+         },
+         {
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-15"
+           },
+           {
+            "is_starting": 1
            }
           ]
          }
@@ -1394,9 +1395,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1797173834
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1797332348
           }
          ],
          {
@@ -2096,7 +2099,7 @@
     }
    }
   ],
-  "time": "81.821918487549ms",
+  "time": "78.399896621704ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.7/roster;date=2026-12-15/players"
  }

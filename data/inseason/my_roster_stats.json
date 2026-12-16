@@ -199,7 +199,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -433,7 +433,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -1111,9 +1111,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1797061750
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1797333858
           }
          ],
          {
@@ -1365,7 +1367,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -1589,9 +1591,7 @@
           {
            "has_player_notes": 1
           },
-          {
-           "has_recent_player_notes": 1
-          },
+          [],
           {
            "player_notes_last_timestamp": 1797293759
           }
@@ -1819,7 +1819,7 @@
            "has_recent_player_notes": 1
           },
           {
-           "player_notes_last_timestamp": 1797298460
+           "player_notes_last_timestamp": 1797332205
           }
          ],
          {
@@ -1837,7 +1837,18 @@
           ]
          },
          {
-          "is_editable": 1
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-15"
+           },
+           {
+            "is_starting": 0
+           }
+          ]
+         },
+         {
+          "is_editable": 0
          },
          {
           "player_stats": {
@@ -2159,7 +2170,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2389,7 +2400,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2623,7 +2634,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -2857,7 +2868,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3091,7 +3102,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3325,7 +3336,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3559,7 +3570,7 @@
           ]
          },
          {
-          "is_editable": 1
+          "is_editable": 0
          },
          {
           "player_advanced_stats": {
@@ -3928,7 +3939,7 @@
     }
    }
   ],
-  "time": "83.806037902832ms",
+  "time": "92.976093292236ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.1/roster;date=2026-12-15/players/stats;type=season"
  }
