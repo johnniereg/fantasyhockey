@@ -1709,32 +1709,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "id": 3,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-      "odds": [
-       {
-        "providerId": 9,
-        "value": "+124"
-       },
-       {
-        "providerId": 7,
-        "value": "+132"
-       },
-       {
-        "providerId": 8,
-        "value": "+128"
-       },
-       {
-        "providerId": 6,
-        "value": "2.25"
-       },
-       {
-        "providerId": 3,
-        "value": "2.32"
-       },
-       {
-        "providerId": 10,
-        "value": "3.05"
-       }
-      ],
       "placeName": {
        "default": "New York"
       },
@@ -1742,12 +1716,16 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/nyr-at-phi-condensed-game-6409822828112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/nyr-vs-phi/2026/12/16/2026020547",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "PHI",
@@ -1758,32 +1736,6 @@
       "homeSplitSquad": false,
       "id": 4,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-      "odds": [
-       {
-        "providerId": 9,
-        "value": "-148"
-       },
-       {
-        "providerId": 7,
-        "value": "-160"
-       },
-       {
-        "providerId": 8,
-        "value": "-156"
-       },
-       {
-        "providerId": 6,
-        "value": "1.64"
-       },
-       {
-        "providerId": 3,
-        "value": "1.63"
-       },
-       {
-        "providerId": 10,
-        "value": "2.10"
-       }
-      ],
       "placeName": {
        "default": "Philadelphia",
        "fr": "Philadelphie"
@@ -1792,19 +1744,19 @@
        "default": "Philadelphia",
        "fr": "de Philadelphie"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PHI/20262027/PHI-radio.m3u8"
+      "score": 4
      },
      "id": 2026020547,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-17T00:30:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/300064EEEEDEE1D0?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCHED_PG_GM18",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/300064EEEEDEE1D0?brand=nhl&wt.mc_id=NHL_LEAGUE_PHI_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PHI&utm_content=SCHED_PG_GM18",
+     "threeMinRecap": "/video/nyr-at-phi-recap-6409822830112",
+     "threeMinRecapFr": "/fr/video/nyr-vs-phi-16-12-2026-resume-6409822742112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1832,7 +1784,25 @@
       "default": "Xfinity Mobile Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "D."
+      },
+      "lastName": {
+       "default": "Barkey"
+      },
+      "playerId": 8484142
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Woll"
+      },
+      "playerId": 8479361
+     }
     },
     {
      "awayTeam": {
@@ -1844,32 +1814,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYI_dark.svg",
       "id": 2,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "3.04"
-       },
-       {
-        "providerId": 9,
-        "value": "+215"
-       },
-       {
-        "providerId": 7,
-        "value": "+210"
-       },
-       {
-        "providerId": 8,
-        "value": "+217"
-       },
-       {
-        "providerId": 6,
-        "value": "2.68"
-       },
-       {
-        "providerId": 10,
-        "value": "4.40"
-       }
-      ],
       "placeName": {
        "default": "New York"
       },
@@ -1877,12 +1821,16 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYI/20262027/NYI-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/nyi-at-col-condensed-game-6409824903112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/nyi-vs-col/2026/12/16/2026020548",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "COL",
@@ -1893,32 +1841,6 @@
       "homeSplitSquad": false,
       "id": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.39"
-       },
-       {
-        "providerId": 9,
-        "value": "-265"
-       },
-       {
-        "providerId": 7,
-        "value": "-260"
-       },
-       {
-        "providerId": 8,
-        "value": "-274"
-       },
-       {
-        "providerId": 6,
-        "value": "1.47"
-       },
-       {
-        "providerId": 10,
-        "value": "1.67"
-       }
-      ],
       "placeName": {
        "default": "Colorado"
       },
@@ -1926,19 +1848,19 @@
        "default": "Colorado",
        "fr": "du Colorado"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/COL/20262027/COL-radio.m3u8"
+      "score": 5
      },
      "id": 2026020548,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-17T02:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1E0064EEB2E39F5E?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCHED_PG_GM16",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1E0064EEB2E39F5E?brand=nhl&wt.mc_id=NHL_LEAGUE_COL_SCHED_PG_GM16&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_COL&utm_content=SCHED_PG_GM16",
+     "threeMinRecap": "/video/nyi-at-col-recap-6409825809112",
+     "threeMinRecapFr": "/fr/video/nyi-vs-col-16-12-2026-resume-6409825516112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1973,7 +1895,25 @@
       "default": "Ball Arena"
      },
      "venueTimezone": "America/Denver",
-     "venueUTCOffset": "-07:00"
+     "venueUTCOffset": "-07:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "N."
+      },
+      "lastName": {
+       "default": "Roy"
+      },
+      "playerId": 8478462
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "I."
+      },
+      "lastName": {
+       "default": "Nabokov"
+      },
+      "playerId": 8484996
+     }
     },
     {
      "awayTeam": {
@@ -1985,32 +1925,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/VAN_dark.svg",
       "id": 23,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "3.08"
-       },
-       {
-        "providerId": 6,
-        "value": "3.01"
-       },
-       {
-        "providerId": 9,
-        "value": "+225"
-       },
-       {
-        "providerId": 7,
-        "value": "+220"
-       },
-       {
-        "providerId": 8,
-        "value": "+224"
-       },
-       {
-        "providerId": 10,
-        "value": "4.40"
-       }
-      ],
       "placeName": {
        "default": "Vancouver"
       },
@@ -2018,12 +1932,17 @@
        "default": "Vancouver",
        "fr": "de Vancouver"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VAN/20262027/VAN-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/van-at-ana-condensed-game-6409827845112",
+     "condensedGameFr": "/fr/video/match-condense-canucks-ducks-16-12-2026-6409826202112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/van-vs-ana/2026/12/16/2026020549",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "ANA",
@@ -2034,32 +1953,6 @@
       "homeSplitSquad": false,
       "id": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-      "odds": [
-       {
-        "providerId": 3,
-        "value": "1.38"
-       },
-       {
-        "providerId": 6,
-        "value": "1.39"
-       },
-       {
-        "providerId": 9,
-        "value": "-278"
-       },
-       {
-        "providerId": 7,
-        "value": "-275"
-       },
-       {
-        "providerId": 8,
-        "value": "-283"
-       },
-       {
-        "providerId": 10,
-        "value": "1.63"
-       }
-      ],
       "placeName": {
        "default": "Anaheim"
       },
@@ -2067,19 +1960,19 @@
        "default": "Anaheim",
        "fr": "d'Anaheim"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ANA/20262027/ANA-radio.m3u8"
+      "score": 4
      },
      "id": 2026020549,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-17T02:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/090064EA31AD8C57?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM17",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/090064EA31AD8C57?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM17&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM17",
+     "threeMinRecap": "/video/van-at-ana-recap-6409826594112",
+     "threeMinRecapFr": "/fr/video/van-vs-ana-16-12-2026-resume-6409825886112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -2107,7 +2000,25 @@
       "default": "Honda Center"
      },
      "venueTimezone": "America/Los_Angeles",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Gauthier"
+      },
+      "playerId": 8483445
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "V."
+      },
+      "lastName": {
+       "default": "Husso"
+      },
+      "playerId": 8478024
+     }
     },
     {
      "awayTeam": {
@@ -2119,32 +2030,6 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SJS_dark.svg",
       "id": 28,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-      "odds": [
-       {
-        "providerId": 6,
-        "value": "2.75"
-       },
-       {
-        "providerId": 9,
-        "value": "+195"
-       },
-       {
-        "providerId": 3,
-        "value": "2.90"
-       },
-       {
-        "providerId": 8,
-        "value": "+200"
-       },
-       {
-        "providerId": 7,
-        "value": "+198"
-       },
-       {
-        "providerId": 10,
-        "value": "4.10"
-       }
-      ],
       "placeName": {
        "default": "San Jose"
       },
@@ -2152,12 +2037,16 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8"
+      "score": 4
      },
+     "condensedGame": "/video/sjs-at-vgk-condensed-game-6409828677112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/sjs-vs-vgk/2026/12/16/2026020550",
+     "gameOutcome": {
+      "lastPeriodType": "SO"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "VGK",
@@ -2168,32 +2057,6 @@
       "homeSplitSquad": false,
       "id": 54,
       "logo": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-      "odds": [
-       {
-        "providerId": 6,
-        "value": "1.45"
-       },
-       {
-        "providerId": 9,
-        "value": "-238"
-       },
-       {
-        "providerId": 3,
-        "value": "1.42"
-       },
-       {
-        "providerId": 8,
-        "value": "-250"
-       },
-       {
-        "providerId": 7,
-        "value": "-245"
-       },
-       {
-        "providerId": 10,
-        "value": "1.73"
-       }
-      ],
       "placeName": {
        "default": "Vegas"
       },
@@ -2201,19 +2064,19 @@
        "default": "Vegas",
        "fr": "de Vegas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VGK/20262027/VGK-radio.m3u8"
+      "score": 3
      },
      "id": 2026020550,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 5,
+      "periodType": "SO"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-17T03:00:00Z",
-     "ticketsLink": "https://www.nhl.com/goldenknights/tickets/",
-     "ticketsLinkFr": "https://www.nhl.com/goldenknights/tickets/",
+     "threeMinRecap": "/video/sjs-at-vgk-recap-6409829361112",
+     "threeMinRecapFr": "/fr/video/sjs-vs-vgk-16-12-2026-resume-6409828674112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -2241,7 +2104,16 @@
       "default": "T-Mobile Arena"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "Y."
+      },
+      "lastName": {
+       "default": "Askarov"
+      },
+      "playerId": 8482137
+     }
     }
    ],
    "numberOfGames": 4
