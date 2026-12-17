@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-17T05:41-05:00 ET (data 2026-12-17T10:40:55+00:00 UTC)
+# AGM moves — 2026-12-17T10:12-05:00 ET (data 2026-12-17T15:11:49+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -30,13 +30,13 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Jack Quinn | BUF | Will Smith | +11.7 | +8.2 | yes | 2 / 2 | 19.1 → 20.2 (1.3) | 0 | 183 | 5 |
+| Victor Olofsson | VGK | Carter Verhaeghe | +5.9 | +2.9 | yes | 1 / 3 | 15.8 → 16.2 (0.5) | 3 | 185 | 1 |
 | Viktor Arvidsson | DET | Carter Verhaeghe | +7.7 | -0.0 | yes | 2 / 2 | 17.8 → 18.2 (0.4) | 1 | 154 | 2 |
 | Charlie Coyle | CBJ | Will Smith | -0.4 | +8.0 | no | 1 / 4 | 20.2 → 18.9 (-1.4) | 0 | 247 | 1 |
 | Matthew Knies | CBJ | Will Smith | -0.4 | +6.5 | no | 1 / 4 | 18.7 → 19.0 (0.3) | 1 | 237 | 0 |
 | Jake Neighbours | STL | Will Smith | +0.7 | +5.7 | no | 1 / 3 | 16.3 → 17.4 (1.2) | 2 | 228 | 2 |
 | Ivan Barbashev | VGK | Will Smith | +6.1 | +1.5 | no | 1 / 3 | 15.4 → 17.6 (2.4) | 0 | 234 | 0 |
 | Brayden Schenn | NYI | Will Smith | +7.8 | +0.4 | no | 2 / 3 | 16.4 → 15.7 (-0.6) | 0 | 244 | 0 |
-| Blake Coleman | MIN | Will Smith | +8.2 | -0.0 | no | 2 / 2 | 16.3 → 18.9 (2.8) | 0 | 147 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 
