@@ -16,7 +16,7 @@
    "add_team": "BUF",
    "add_pos": "RW",
    "waiver": false,
-   "own_pct": 73,
+   "own_pct": 74,
    "best_drop": "Jaccob Slavin",
    "week_gain": 2.3,
    "ros_gain_per_week": 24.4,
@@ -180,7 +180,7 @@
    "add_team": "WSH",
    "add_pos": "LW,RW",
    "waiver": false,
-   "own_pct": 62,
+   "own_pct": 61,
    "best_drop": "Jaccob Slavin",
    "week_gain": 2.2,
    "ros_gain_per_week": 22.2,
@@ -329,8 +329,8 @@
    "first_listed": null
   }
  ],
- "generated_at_et": "2026-12-18T05:41-05:00",
- "data_fetched_utc": "2026-12-18T10:41:12+00:00",
+ "generated_at_et": "2026-12-18T10:07-05:00",
+ "data_fetched_utc": "2026-12-18T15:07:09+00:00",
  "dates": [
   "2026-12-18",
   "2026-12-19",
@@ -385,42 +385,8 @@
   }
  },
  "base_week_value": 175.11,
- "adds_left": 1,
- "recommendations": [
-  {
-   "add": "Jack Quinn",
-   "add_team": "BUF",
-   "add_pos": "RW",
-   "waiver": false,
-   "own_pct": 73,
-   "drop": "Jaccob Slavin",
-   "drop_team": "CAR",
-   "drop_keeper": false,
-   "week_gain": 2.3,
-   "ros_gain_per_week": 24.4,
-   "add_proj": {
-    "G": 0.45,
-    "A": 0.5,
-    "PPP": 0.27,
-    "PIM": 0.35,
-    "PM": -0.03,
-    "GWG": 0.07
-   },
-   "drop_proj": {
-    "G": 0.07,
-    "A": 0.22,
-    "PPP": 0.0,
-    "PIM": 0.11,
-    "PM": 0.3,
-    "GWG": 0.01
-   },
-   "add_games": 1,
-   "drop_games": 0,
-   "days_top": 5,
-   "days_listed": 6,
-   "first_listed": "2026-12-09"
-  }
- ],
+ "adds_left": 0,
+ "recommendations": [],
  "drop_order": [
   {
    "name": "Jaccob Slavin",
@@ -538,21 +504,6 @@
    "team_sa_pg": 26.4
   },
   {
-   "name": "Dennis Hildeby",
-   "team": "TBL",
-   "ours": false,
-   "status": "",
-   "sv_season": 0.86729,
-   "gs": 8,
-   "share": 1.0,
-   "team_games": 2,
-   "exp_starts": 2.0,
-   "exp_wins": 1.14,
-   "team_win_pct": 0.57,
-   "team_ga_pg": 2.9,
-   "team_sa_pg": 25.2
-  },
-  {
    "name": "Semyon Varlamov",
    "team": "NYI",
    "ours": false,
@@ -643,31 +594,16 @@
    "team_sa_pg": 27.9
   },
   {
-   "name": "Michal Postava",
-   "team": "DET",
-   "ours": false,
-   "status": "",
-   "sv_season": 0.94202,
-   "gs": 2,
-   "share": 0.4,
-   "team_games": 1,
-   "exp_starts": 0.4,
-   "exp_wins": 0.16,
-   "team_win_pct": 0.396,
-   "team_ga_pg": 3.09,
-   "team_sa_pg": 26.1
-  },
-  {
    "name": "Daniil Tarasov",
    "team": "DET",
    "ours": false,
    "status": "",
    "sv_season": 0.89373,
    "gs": 14,
-   "share": 0.6,
+   "share": 0.5,
    "team_games": 1,
-   "exp_starts": 0.6,
-   "exp_wins": 0.24,
+   "exp_starts": 0.5,
+   "exp_wins": 0.2,
    "team_win_pct": 0.396,
    "team_ga_pg": 3.09,
    "team_sa_pg": 26.1
@@ -866,6 +802,21 @@
    "team_win_pct": 0.607,
    "team_ga_pg": 2.89,
    "team_sa_pg": 26.6
+  },
+  {
+   "name": "Dennis Hildeby",
+   "team": "TBL",
+   "ours": false,
+   "status": "",
+   "sv_season": 0.86729,
+   "gs": 8,
+   "share": 0.33,
+   "team_games": 2,
+   "exp_starts": 0.7,
+   "exp_wins": 0.38,
+   "team_win_pct": 0.57,
+   "team_ga_pg": 2.9,
+   "team_sa_pg": 25.2
   },
   {
    "name": "Michael DiPietro",
@@ -1108,16 +1059,31 @@
    "team_sa_pg": 26.6
   },
   {
+   "name": "Michal Postava",
+   "team": "DET",
+   "ours": false,
+   "status": "",
+   "sv_season": 0.94202,
+   "gs": 2,
+   "share": 0.33,
+   "team_games": 1,
+   "exp_starts": 0.3,
+   "exp_wins": 0.13,
+   "team_win_pct": 0.396,
+   "team_ga_pg": 3.09,
+   "team_sa_pg": 26.1
+  },
+  {
    "name": "John Gibson",
    "team": "DET",
    "ours": false,
-   "status": "O",
+   "status": "DTD",
    "sv_season": 0.86118,
    "gs": 17,
-   "share": 0,
+   "share": 0.17,
    "team_games": 1,
-   "exp_starts": 0,
-   "exp_wins": 0.0,
+   "exp_starts": 0.2,
+   "exp_wins": 0.07,
    "team_win_pct": 0.396,
    "team_ga_pg": 3.09,
    "team_sa_pg": 26.1
@@ -1291,15 +1257,6 @@
  "goalie_plan": {
   "our_exp_starts": 1.5,
   "short_of_min": true,
-  "rec": {
-   "add": "Dennis Hildeby",
-   "add_team": "TBL",
-   "add_exp_starts": 2.0,
-   "add_exp_wins": 1.14,
-   "drop": "Ilya Nabokov",
-   "drop_exp_wins": 0.42,
-   "exp_wins_edge": 0.72,
-   "reason": "short of 3 appearances"
-  }
+  "rec": null
  }
 }

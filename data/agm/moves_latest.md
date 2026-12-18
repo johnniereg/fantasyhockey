@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-18T05:41-05:00 ET (data 2026-12-18T10:41:12+00:00 UTC)
+# AGM moves — 2026-12-18T10:07-05:00 ET (data 2026-12-18T15:07:09+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -13,14 +13,11 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 | +/- | -2.2 | -4.4 | 63% | 5.69 | 3.99 |
 | GWG | 2.1 | 2.9 | 30% | 24.27 | 23.35 |
 
-## Recommended moves (1 adds left this week)
+## Recommended moves (0 adds left this week)
 
 _Gain = percentage points of category wins (+10 = +0.1 categories). This week counts nights from tomorrow; later weeks = average per future week._
 
-- **Add Jack Quinn** (BUF RW) · **drop Jaccob Slavin** (CAR) — week +2.3 (1 vs 0 games left), later weeks +24.4/wk
-  - add proj/g: {'G': 0.45, 'A': 0.5, 'PPP': 0.27, 'PIM': 0.35, 'PM': -0.03, 'GWG': 0.07}
-  - drop proj/g: {'G': 0.07, 'A': 0.22, 'PPP': 0.0, 'PIM': 0.11, 'PM': 0.3, 'GWG': 0.01}
-  - REPEAT: top pick on 5 earlier day(s), listed on 6 since 2026-12-09
+None clear the bar.
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
 
@@ -54,18 +51,18 @@ _Individual save % doesn't predict next season (tested r = -0.12); team defence 
 |---|---|---|---|---|---|---|---|---|---|---|
 | Ilya Nabokov | COL | ✔ | 0.67 | 3 | 1 | 0.7 | 0.630 | 2.6 | 26.4 | 0.905 |
 | Karel Vejmelka | UTA | ✔ | 0.83 | 23 | 1 | 0.8 | 0.527 | 3.19 | 25.9 | 0.883 |
-| Dennis Hildeby | TBL |  | 1.0 | 8 | 2 | 2.0 | 0.570 | 2.9 | 25.2 | 0.867 |
 | Semyon Varlamov | NYI |  | 0.5 | 10 | 1 | 0.5 | 0.481 | 2.8 | 28.5 | 0.895 |
 | Colten Ellis | BUF |  | 0.5 | 11 | 1 | 0.5 | 0.522 | 3.14 | 28.1 | 0.875 |
 | Nico Daws | WPG |  | 0.67 | 13 | 2 | 1.3 | 0.456 | 3.11 | 28.6 | 0.906 |
 | Jet Greaves | CBJ |  | 0.67 | 16 | 1 | 0.7 | 0.457 | 3.14 | 28.7 | 0.890 |
 | Darcy Kuemper (DTD) | LAK |  | 0.67 | 20 | 2 | 1.3 | 0.422 | 3.12 | 27.9 | 0.890 |
-| Michal Postava | DET |  | 0.4 | 2 | 1 | 0.4 | 0.396 | 3.09 | 26.1 | 0.942 |
-| Daniil Tarasov | DET |  | 0.6 | 14 | 1 | 0.6 | 0.396 | 3.09 | 26.1 | 0.894 |
+| Daniil Tarasov | DET |  | 0.5 | 14 | 1 | 0.5 | 0.396 | 3.09 | 26.1 | 0.894 |
 | Sergei Murashov | PIT |  | 0.67 | 14 | 0 | 0.0 | 0.444 | 3.29 | 27.3 | 0.893 |
 | Philipp Grubauer | SEA |  | 0.75 | 14 | 1 | 0.8 | 0.448 | 3.4 | 30.0 | 0.898 |
+| Devin Cooley | CGY |  | 0.5 | 16 | 1 | 0.5 | 0.405 | 3.41 | 30.0 | 0.898 |
+| Dustin Wolf | CGY |  | 0.5 | 18 | 1 | 0.5 | 0.405 | 3.41 | 30.0 | 0.878 |
 
 ## Goalie plan
 
 Our expected starts rest of week: 1.5 (minimum 3) — SHORT.
-- **Add Dennis Hildeby** (TBL, 2.0 exp starts, 1.14 exp W) · drop Ilya Nabokov (0.42 exp W) — short of 3 appearances, edge +0.72 W
+- No goalie move clears the bar.
