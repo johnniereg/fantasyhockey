@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-20T05:41-05:00 ET (data 2026-12-20T10:40:53+00:00 UTC)
+# AGM moves — 2026-12-20T09:40-05:00 ET (data 2026-12-20T14:39:25+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -7,8 +7,8 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
 | G | 14.7 | 9.1 | 99% | 0.69 | 9.1 |
-| A | 18.6 | 20.6 | 25% | 10.5 | 6.87 |
-| PPP | 14.4 | 10.3 | 97% | 3.03 | 11.22 |
+| A | 18.6 | 21.6 | 16% | 7.98 | 6.87 |
+| PPP | 14.4 | 11.3 | 92% | 6.53 | 11.22 |
 | PIM | 11.6 | 22.7 | 1% | 0.68 | 2.91 |
 | +/- | -12.7 | -7.9 | 12% | 4.92 | 3.99 |
 | GWG | 2.4 | 4.3 | 1% | 3.92 | 23.36 |

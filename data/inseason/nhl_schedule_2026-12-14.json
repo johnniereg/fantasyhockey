@@ -4854,12 +4854,13 @@
        "default": "Ottawa",
        "fr": "d'Ottawa"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/OTT/20262027/OTT-radio.m3u8"
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/OTT/20262027/OTT-radio.m3u8",
+      "score": 2
      },
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/ott-vs-chi/2026/12/20/2026020577",
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "LIVE",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CHI",
@@ -4877,13 +4878,14 @@
        "default": "Chicago",
        "fr": "de Chicago"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CHI/20262027/CHI-radio.m3u8"
+      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CHI/20262027/CHI-radio.m3u8",
+      "score": 0
      },
      "id": 2026020577,
      "neutralSite": true,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 2,
       "periodType": "REG"
      },
      "season": 20262027,
@@ -4898,8 +4900,6 @@
       "parentId": 36
      },
      "startTimeUTC": "2026-12-20T13:00:00Z",
-     "ticketsLink": "https://www.nhl.com/blackhawks/tickets/",
-     "ticketsLinkFr": "https://www.nhl.com/blackhawks/tickets/",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -4953,6 +4953,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/PHI_dark.svg",
       "id": 4,
       "logo": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-110"
+       },
+       {
+        "providerId": 3,
+        "value": "1.91"
+       },
+       {
+        "providerId": 8,
+        "value": "-111"
+       },
+       {
+        "providerId": 7,
+        "value": "-113"
+       },
+       {
+        "providerId": 6,
+        "value": "1.92"
+       },
+       {
+        "providerId": 10,
+        "value": "2.55"
+       }
+      ],
       "placeName": {
        "default": "Philadelphia",
        "fr": "Philadelphie"
@@ -4977,6 +5003,32 @@
       "homeSplitSquad": false,
       "id": 6,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-110"
+       },
+       {
+        "providerId": 3,
+        "value": "1.93"
+       },
+       {
+        "providerId": 8,
+        "value": "-110"
+       },
+       {
+        "providerId": 7,
+        "value": "-106"
+       },
+       {
+        "providerId": 6,
+        "value": "1.87"
+       },
+       {
+        "providerId": 10,
+        "value": "2.40"
+       }
+      ],
       "placeName": {
        "default": "Boston"
       },
@@ -5043,6 +5095,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/TBL_dark.svg",
       "id": 14,
       "logo": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-122"
+       },
+       {
+        "providerId": 3,
+        "value": "1.83"
+       },
+       {
+        "providerId": 8,
+        "value": "-125"
+       },
+       {
+        "providerId": 7,
+        "value": "-122"
+       },
+       {
+        "providerId": 6,
+        "value": "2.02"
+       },
+       {
+        "providerId": 10,
+        "value": "2.35"
+       }
+      ],
       "placeName": {
        "default": "Tampa Bay"
       },
@@ -5066,6 +5144,32 @@
       "homeSplitSquad": false,
       "id": 17,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+102"
+       },
+       {
+        "providerId": 3,
+        "value": "2.01"
+       },
+       {
+        "providerId": 8,
+        "value": "+103"
+       },
+       {
+        "providerId": 7,
+        "value": "+102"
+       },
+       {
+        "providerId": 6,
+        "value": "1.80"
+       },
+       {
+        "providerId": 10,
+        "value": "2.65"
+       }
+      ],
       "placeName": {
        "default": "Detroit"
       },
@@ -5132,6 +5236,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/DAL_dark.svg",
       "id": 25,
       "logo": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-125"
+       },
+       {
+        "providerId": 3,
+        "value": "1.78"
+       },
+       {
+        "providerId": 8,
+        "value": "-130"
+       },
+       {
+        "providerId": 7,
+        "value": "-128"
+       },
+       {
+        "providerId": 6,
+        "value": "1.78"
+       },
+       {
+        "providerId": 10,
+        "value": "2.25"
+       }
+      ],
       "placeName": {
        "default": "Dallas"
       },
@@ -5155,6 +5285,32 @@
       "homeSplitSquad": false,
       "id": 52,
       "logo": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+105"
+       },
+       {
+        "providerId": 3,
+        "value": "2.07"
+       },
+       {
+        "providerId": 8,
+        "value": "+106"
+       },
+       {
+        "providerId": 7,
+        "value": "+106"
+       },
+       {
+        "providerId": 6,
+        "value": "2.04"
+       },
+       {
+        "providerId": 10,
+        "value": "2.80"
+       }
+      ],
       "placeName": {
        "default": "Winnipeg"
       },
@@ -5207,6 +5363,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/LAK_dark.svg",
       "id": 26,
       "logo": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+136"
+       },
+       {
+        "providerId": 3,
+        "value": "2.31"
+       },
+       {
+        "providerId": 8,
+        "value": "+136"
+       },
+       {
+        "providerId": 7,
+        "value": "+136"
+       },
+       {
+        "providerId": 6,
+        "value": "1.64"
+       },
+       {
+        "providerId": 10,
+        "value": "3.10"
+       }
+      ],
       "placeName": {
        "default": "Los Angeles"
       },
@@ -5230,6 +5412,32 @@
       "homeSplitSquad": false,
       "id": 7,
       "logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-162"
+       },
+       {
+        "providerId": 3,
+        "value": "1.63"
+       },
+       {
+        "providerId": 8,
+        "value": "-166"
+       },
+       {
+        "providerId": 7,
+        "value": "-164"
+       },
+       {
+        "providerId": 6,
+        "value": "2.25"
+       },
+       {
+        "providerId": 10,
+        "value": "2.07"
+       }
+      ],
       "placeName": {
        "default": "Buffalo"
       },
@@ -5296,6 +5504,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NSH_dark.svg",
       "id": 18,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+136"
+       },
+       {
+        "providerId": 3,
+        "value": "2.30"
+       },
+       {
+        "providerId": 7,
+        "value": "+132"
+       },
+       {
+        "providerId": 8,
+        "value": "+133"
+       },
+       {
+        "providerId": 6,
+        "value": "1.67"
+       },
+       {
+        "providerId": 10,
+        "value": "3.05"
+       }
+      ],
       "placeName": {
        "default": "Nashville"
       },
@@ -5319,6 +5553,32 @@
       "homeSplitSquad": false,
       "id": 1,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-162"
+       },
+       {
+        "providerId": 3,
+        "value": "1.64"
+       },
+       {
+        "providerId": 7,
+        "value": "-160"
+       },
+       {
+        "providerId": 8,
+        "value": "-163"
+       },
+       {
+        "providerId": 6,
+        "value": "2.22"
+       },
+       {
+        "providerId": 10,
+        "value": "2.10"
+       }
+      ],
       "placeName": {
        "default": "New Jersey"
       },
@@ -5371,6 +5631,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/NYR_dark.svg",
       "id": 3,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "2.07"
+       },
+       {
+        "providerId": 9,
+        "value": "+105"
+       },
+       {
+        "providerId": 3,
+        "value": "2.09"
+       },
+       {
+        "providerId": 7,
+        "value": "+102"
+       },
+       {
+        "providerId": 8,
+        "value": "+104"
+       },
+       {
+        "providerId": 10,
+        "value": "2.70"
+       }
+      ],
       "placeName": {
        "default": "New York"
       },
@@ -5394,6 +5680,32 @@
       "homeSplitSquad": false,
       "id": 2,
       "logo": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "1.76"
+       },
+       {
+        "providerId": 9,
+        "value": "-125"
+       },
+       {
+        "providerId": 3,
+        "value": "1.77"
+       },
+       {
+        "providerId": 7,
+        "value": "-122"
+       },
+       {
+        "providerId": 8,
+        "value": "-126"
+       },
+       {
+        "providerId": 10,
+        "value": "2.35"
+       }
+      ],
       "placeName": {
        "default": "New York"
       },
@@ -5446,6 +5758,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/ANA_dark.svg",
       "id": 24,
       "logo": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "+120"
+       },
+       {
+        "providerId": 3,
+        "value": "2.23"
+       },
+       {
+        "providerId": 7,
+        "value": "+120"
+       },
+       {
+        "providerId": 8,
+        "value": "+121"
+       },
+       {
+        "providerId": 6,
+        "value": "1.61"
+       },
+       {
+        "providerId": 10,
+        "value": "2.90"
+       }
+      ],
       "placeName": {
        "default": "Anaheim"
       },
@@ -5469,6 +5807,32 @@
       "homeSplitSquad": false,
       "id": 22,
       "logo": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+      "odds": [
+       {
+        "providerId": 9,
+        "value": "-142"
+       },
+       {
+        "providerId": 3,
+        "value": "1.68"
+       },
+       {
+        "providerId": 7,
+        "value": "-144"
+       },
+       {
+        "providerId": 8,
+        "value": "-146"
+       },
+       {
+        "providerId": 6,
+        "value": "2.30"
+       },
+       {
+        "providerId": 10,
+        "value": "2.17"
+       }
+      ],
       "placeName": {
        "default": "Edmonton"
       },
@@ -5528,6 +5892,32 @@
       "darkLogo": "https://assets.nhle.com/logos/nhl/svg/SEA_dark.svg",
       "id": 55,
       "logo": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "1.37"
+       },
+       {
+        "providerId": 9,
+        "value": "+260"
+       },
+       {
+        "providerId": 3,
+        "value": "3.53"
+       },
+       {
+        "providerId": 7,
+        "value": "+260"
+       },
+       {
+        "providerId": 8,
+        "value": "+263"
+       },
+       {
+        "providerId": 10,
+        "value": "5.00"
+       }
+      ],
       "placeName": {
        "default": "Seattle"
       },
@@ -5551,6 +5941,32 @@
       "homeSplitSquad": false,
       "id": 21,
       "logo": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+      "odds": [
+       {
+        "providerId": 6,
+        "value": "3.10"
+       },
+       {
+        "providerId": 9,
+        "value": "-325"
+       },
+       {
+        "providerId": 3,
+        "value": "1.30"
+       },
+       {
+        "providerId": 7,
+        "value": "-330"
+       },
+       {
+        "providerId": 8,
+        "value": "-340"
+       },
+       {
+        "providerId": 10,
+        "value": "1.60"
+       }
+      ],
       "placeName": {
        "default": "Colorado"
       },

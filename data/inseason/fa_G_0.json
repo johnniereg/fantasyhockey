@@ -239,10 +239,10 @@
           "week": 12
          },
          {
-          "value": 40
+          "value": 39
          },
          {
-          "delta": "7"
+          "delta": "6"
          }
         ]
        }
@@ -476,16 +476,16 @@
          "editorial_player_key": "nhl.p.6043"
         },
         {
-         "editorial_team_key": "nhl.t.13"
+         "editorial_team_key": "nhl.t.4"
         },
         {
-         "editorial_team_full_name": "New York Rangers"
+         "editorial_team_full_name": "Chicago Blackhawks"
         },
         {
-         "editorial_team_abbr": "NYR"
+         "editorial_team_abbr": "CHI"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/ny-rangers/"
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/chicago/"
         },
         {
          "is_keeper": {
@@ -528,9 +528,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797770764
+        }
        ],
        {
         "percent_owned": [
@@ -1361,10 +1367,10 @@
           "week": 12
          },
          {
-          "value": 17
+          "value": 16
          },
          {
-          "delta": "3"
+          "delta": "2"
          }
         ]
        }
@@ -1964,9 +1970,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797655240
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797768712
         }
        ],
        {
@@ -2492,10 +2500,10 @@
           "week": 12
          },
          {
-          "value": 38
+          "value": 39
          },
          {
-          "delta": "21"
+          "delta": "22"
          }
         ]
        }
@@ -2595,10 +2603,10 @@
           "week": 12
          },
          {
-          "value": 15
+          "value": 14
          },
          {
-          "delta": "2"
+          "delta": "1"
          }
         ]
        }
@@ -2609,7 +2617,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "70.545196533203ms",
+  "time": "101.96208953857ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=0/percent_owned"
  }
