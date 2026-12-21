@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-21T05:42-05:00 ET (data 2026-12-21T10:41:06+00:00 UTC)
+# AGM moves — 2026-12-21T13:00-05:00 ET (data 2026-12-21T17:59:06+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -17,17 +17,21 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 _Gain = percentage points of category wins (+10 = +0.1 categories). This week counts nights from tomorrow; later weeks = average per future week._
 
+- **Add Evgeni Malkin** (PIT C,LW,RW) · **drop Will Smith** (SJS, keeper) — week +4.6 (2 vs 2 games left), later weeks +10.5/wk
+  - add proj/g: {'G': 0.32, 'A': 0.62, 'PPP': 0.29, 'PIM': 0.62, 'PM': -0.08, 'GWG': 0.05}
+  - drop proj/g: {'G': 0.35, 'A': 0.44, 'PPP': 0.23, 'PIM': 0.32, 'PM': -0.18, 'GWG': 0.05}
 - **Add Brock Nelson** (COL C) · **drop Arseny Gritsyuk** (NJD) — week +3.1 (1 vs 3 games left), later weeks +9.2/wk
   - add proj/g: {'G': 0.42, 'A': 0.44, 'PPP': 0.21, 'PIM': 0.39, 'PM': 0.21, 'GWG': 0.06}
   - drop proj/g: {'G': 0.32, 'A': 0.41, 'PPP': 0.13, 'PIM': 0.22, 'PM': 0.17, 'GWG': 0.05}
-- **Add Ryan Leonard** (WSH LW,RW) · **drop Will Smith** (SJS, keeper) — week +2.8 (1 vs 2 games left), later weeks +8.0/wk
+- **Add Ryan Leonard** (WSH LW,RW) · **drop Carter Verhaeghe** (FLA) — week +1.7 (1 vs 1 games left), later weeks +5.4/wk
   - add proj/g: {'G': 0.33, 'A': 0.42, 'PPP': 0.28, 'PIM': 0.82, 'PM': -0.05, 'GWG': 0.05}
-  - drop proj/g: {'G': 0.35, 'A': 0.44, 'PPP': 0.23, 'PIM': 0.32, 'PM': -0.18, 'GWG': 0.05}
+  - drop proj/g: {'G': 0.34, 'A': 0.42, 'PPP': 0.21, 'PIM': 0.47, 'PM': -0.0, 'GWG': 0.05}
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
 
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Evgeni Malkin | PIT | Will Smith | +4.6 | +10.5 | yes | 2 / 4 | 17.9 → 18.4 (0.5) | 0 | 274 | 0 |
 | Brock Nelson | COL | Arseny Gritsyuk | +3.1 | +9.2 | yes | 1 / 3 | 18.5 → 23.0 (4.4) | 0 | 243 | 0 |
 | Ryan Nugent-Hopkins | EDM | Arseny Gritsyuk | +0.8 | +9.2 | yes | 1 / 4 | 18.6 → 17.5 (-1.1) | 0 | 230 | 0 |
 | Ryan Leonard | WSH | Will Smith | +2.8 | +8.0 | yes | 1 / 4 | 14.5 → 15.5 (1.0) | 2 | 84 | 1 |
@@ -35,7 +39,6 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 | Dylan Cozens | OTT | Arseny Gritsyuk | +1.4 | +3.3 | yes | 1 / 3 | 17.2 → 16.9 (-0.3) | 1 | 243 | 0 |
 | Jack Quinn | BUF | Arseny Gritsyuk | -7.1 | +9.2 | no | 2 / 3 | 19.1 → 20.4 (1.4) | 1 | 183 | 7 |
 | Pierre-Luc Dubois | WSH | Arseny Gritsyuk | -8.4 | +9.8 | no | 1 / 4 | 16.4 → 16.6 (0.2) | 1 | 164 | 0 |
-| Tomas Hertl | VGK | Arseny Gritsyuk | -9.4 | +9.8 | no | 2 / 4 | 15.6 → 16.2 (0.5) | 3 | 155 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 

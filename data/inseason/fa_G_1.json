@@ -338,10 +338,10 @@
           "week": 13
          },
          {
-          "value": 6
+          "value": 8
          },
          {
-          "delta": "1"
+          "delta": "3"
          }
         ]
        }
@@ -1243,9 +1243,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797226488
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797872187
         }
        ],
        {
@@ -1451,6 +1453,17 @@
         }
        ],
        {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-22"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
+       {
         "percent_owned": [
          {
           "coverage_type": "week",
@@ -1558,10 +1571,10 @@
           "week": 13
          },
          {
-          "value": 15
+          "value": 14
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1762,10 +1775,10 @@
           "week": 13
          },
          {
-          "value": 31
+          "value": 30
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1851,11 +1864,24 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797229119
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797874555
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-22"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "percent_owned": [
          {
@@ -1957,6 +1983,17 @@
         [],
         []
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-22"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "percent_owned": [
          {
@@ -2368,10 +2405,10 @@
           "week": 13
          },
          {
-          "value": 41
+          "value": 42
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -2461,7 +2498,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797787694
+         "player_notes_last_timestamp": 1797871390
         }
        ],
        {
@@ -2471,10 +2508,10 @@
           "week": 13
          },
          {
-          "value": 11
+          "value": 9
          },
          {
-          "delta": "7"
+          "delta": "5"
          }
         ]
        }
@@ -2586,7 +2623,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "74.280977249146ms",
+  "time": "117.65384674072ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=25/percent_owned"
  }

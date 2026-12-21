@@ -128,9 +128,20 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797803059
+         "player_notes_last_timestamp": 1797873037
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-22"
+         },
+         {
+          "is_starting": 1
+         }
+        ]
+       },
        {
         "player_stats": {
          "0": {
@@ -264,9 +275,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797727582
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797869776
         }
        ],
        {
@@ -482,6 +495,10 @@
          "url": "https://sports.yahoo.com/nhl/players/5888"
         },
         {
+         "status": "NA",
+         "status_full": "Not Active"
+        },
+        {
          "editorial_player_key": "nhl.p.5888"
         },
         {
@@ -537,9 +554,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797869956
+        }
        ],
        {
         "player_stats": {
@@ -678,9 +701,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797770764
         }
@@ -2372,7 +2393,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797802431
+         "player_notes_last_timestamp": 1797871602
         }
        ],
        {
@@ -2932,6 +2953,17 @@
         }
        ],
        {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-22"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
+       {
         "player_stats": {
          "0": {
           "coverage_type": "lastweek"
@@ -3206,7 +3238,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797800838
+         "player_notes_last_timestamp": 1797871815
         }
        ],
        {
@@ -3346,7 +3378,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1797803260
+         "player_notes_last_timestamp": 1797869344
         }
        ],
        {
@@ -3545,7 +3577,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "105.11994361877ms",
+  "time": "116.11080169678ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=0/stats;type=lastweek"
  }

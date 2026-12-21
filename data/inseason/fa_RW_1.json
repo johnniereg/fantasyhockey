@@ -1174,8 +1174,8 @@
          "url": "https://sports.yahoo.com/nhl/players/6549"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Undisclosed"
@@ -1593,10 +1593,10 @@
           "week": 13
          },
          {
-          "value": 3
+          "value": 2
          },
          {
-          "delta": "0"
+          "delta": "-1"
          }
         ]
        }
@@ -1704,10 +1704,10 @@
           "week": 13
          },
          {
-          "value": 17
+          "value": 23
          },
          {
-          "delta": "2"
+          "delta": "8"
          }
         ]
        }
@@ -1733,13 +1733,6 @@
         },
         {
          "url": "https://sports.yahoo.com/nhl/players/6055"
-        },
-        {
-         "status": "DTD",
-         "status_full": "Day-to-Day"
-        },
-        {
-         "injury_note": "Lower Body"
         },
         {
          "editorial_player_key": "nhl.p.6055"
@@ -1795,9 +1788,6 @@
           },
           {
            "position": "RW"
-          },
-          {
-           "position": "IR+"
           }
          ]
         },
@@ -1813,9 +1803,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797720902
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1797874074
         }
        ],
        {
@@ -2826,7 +2818,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "130.30385971069ms",
+  "time": "94.006061553955ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=RW;sort=AR;count=25;start=25/percent_owned"
  }
