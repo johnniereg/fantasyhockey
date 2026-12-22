@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-22T05:42-05:00 ET (data 2026-12-22T10:41:21+00:00 UTC)
+# AGM moves — 2026-12-22T10:58-05:00 ET (data 2026-12-22T15:57:53+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
