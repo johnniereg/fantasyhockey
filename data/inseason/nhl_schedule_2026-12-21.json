@@ -583,12 +583,16 @@
        "default": "St. Louis",
        "fr": "de St. Louis"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/STL/20262027/STL-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/stl-at-tbl-condensed-game-6410074444112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/stl-vs-tbl/2026/12/22/2026020590",
+     "gameOutcome": {
+      "lastPeriodType": "SO"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "TBL",
@@ -606,19 +610,19 @@
        "default": "Tampa Bay",
        "fr": "de Tampa Bay"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TBL/20262027/TBL-radio.m3u8"
+      "score": 1
      },
      "id": 2026020590,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 5,
+      "periodType": "SO"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/0D0064F8CF929E34?brand=nhl&wt.mc_id=NHL_LEAGUE_TBL_SCHED_PG_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_TBL&utm_content=SCHED_PG_GM19",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/0D0064F8CF929E34?brand=nhl&wt.mc_id=NHL_LEAGUE_TBL_SCHED_PG_GM19&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_TBL&utm_content=SCHED_PG_GM19",
+     "threeMinRecap": "/video/stl-at-tbl-recap-6410073670112",
+     "threeMinRecapFr": "/fr/video/stl-vs-tbl-22-12-2026-resume-6410074437112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -653,7 +657,16 @@
       "default": "Benchmark International Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Hofer"
+      },
+      "playerId": 8480981
+     }
     },
     {
      "awayTeam": {
@@ -672,12 +685,16 @@
        "default": "Boston",
        "fr": "de Boston"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BOS/20262027/BOS-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/bos-at-nyi-condensed-game-6410073245112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/bos-vs-nyi/2026/12/22/2026020591",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NYI",
@@ -695,19 +712,19 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYI/20262027/NYI-radio.m3u8"
+      "score": 5
      },
      "id": 2026020591,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/300064E2D2A66229?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCHED_PG_GM19&utm_source=nhl_website&utm_medium=leagueschedule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCHED_PG_GM19",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/300064E2D2A66229?brand=nhl&wt.mc_id=NHL_LEAGUE_NYI_SCHED_PG_GM19&utm_source=nhl_website&utm_medium=leagueschedule&utm_campaign=NHL_LEAGUE_NYI&utm_content=SCHED_PG_GM19",
+     "threeMinRecap": "/video/bos-at-nyi-recap-6410072439112",
+     "threeMinRecapFr": "/fr/video/bos-vs-nyi-22-12-2026-resume-6410074694112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -728,7 +745,25 @@
       "default": "UBS Arena"
      },
      "venueTimezone": "America/New_York",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "K."
+      },
+      "lastName": {
+       "default": "MacLean"
+      },
+      "playerId": 8481237
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "S."
+      },
+      "lastName": {
+       "default": "Varlamov"
+      },
+      "playerId": 8473575
+     }
     },
     {
      "awayTeam": {
@@ -747,12 +782,16 @@
        "default": "New Jersey",
        "fr": "du New Jersey"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NJD/20262027/NJD-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/njd-at-nyr-condensed-game-6410073531112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/njd-vs-nyr/2026/12/22/2026020592",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NYR",
@@ -770,19 +809,19 @@
        "default": "New York",
        "fr": "de New York"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NYR/20262027/NYR-radio.m3u8"
+      "score": 3
      },
      "id": 2026020592,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/3B0064F1B1E1446F?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM20&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/3B0064F1B1E1446F?brand=nhl&wt.mc_id=NHL_LEAGUE_NYR_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_NYR&utm_content=SCHED_PG_GM20&CAMEFROM=CFC_RANGERS_WEB_NHL_SCHED_260803",
+     "threeMinRecap": "/video/njd-at-nyr-recap-6410074594112",
+     "threeMinRecapFr": "/fr/video/njd-vs-nyr-22-12-2026-resume-6410074788112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -803,7 +842,25 @@
       "default": "Madison Square Garden"
      },
      "venueTimezone": "America/New_York",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "M."
+      },
+      "lastName": {
+       "default": "Zibanejad"
+      },
+      "playerId": 8476459
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Korpisalo"
+      },
+      "playerId": 8476914
+     }
     },
     {
      "awayTeam": {
@@ -822,12 +879,16 @@
        "default": "Buffalo",
        "fr": "de Buffalo"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BUF/20262027/BUF-radio.m3u8"
+      "score": 4
      },
+     "condensedGame": "/video/buf-at-pit-condensed-game-6410073822112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/buf-vs-pit/2026/12/22/2026020593",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "PIT",
@@ -845,19 +906,19 @@
        "default": "Pittsburgh",
        "fr": "de Pittsburgh"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PIT/20262027/PIT-radio.m3u8"
+      "score": 3
      },
      "id": 2026020593,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/160064EAF5C3B92B?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM20&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/160064EAF5C3B92B?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM20&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
+     "threeMinRecap": "/video/buf-at-pit-recap-6410073994112",
+     "threeMinRecapFr": "/fr/video/buf-vs-pit-22-12-2026-resume-6410072760112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -878,7 +939,25 @@
       "default": "PPG Paints Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "Z."
+      },
+      "lastName": {
+       "default": "Benson"
+      },
+      "playerId": 8484145
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Ellis"
+      },
+      "playerId": 8481551
+     }
     },
     {
      "awayTeam": {
@@ -897,12 +976,17 @@
        "default": "Montr\u00e9al",
        "fr": "de Montr\u00e9al"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/MTL/20262027/MTL-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/mtl-at-cbj-condensed-game-6410073824112",
+     "condensedGameFr": "/fr/video/match-condense-canadiens-blue-jackets-22-12-2026-6410074001112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/mtl-vs-cbj/2026/12/22/2026020594",
+     "gameOutcome": {
+      "lastPeriodType": "OT"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CBJ",
@@ -920,19 +1004,19 @@
        "default": "Columbus",
        "fr": "de Columbus"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CBJ/20262027/CBJ-radio.m3u8"
+      "score": 4
      },
      "id": 2026020594,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 4,
+      "periodType": "OT"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/050064EDD78DD046?brand=nhl&wt.mc_id=NHL_LEAGUE_CBJ_SCHED_PG_GM20&utm_source=web_schedule&utm_medium=NHL.com&utm_campaign=NHL_LEAGUE_CBJ&utm_content=SCHED_PG_GM20",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/050064EDD78DD046?brand=nhl&wt.mc_id=NHL_LEAGUE_CBJ_SCHED_PG_GM20&utm_source=web_schedule&utm_medium=NHL.com&utm_campaign=NHL_LEAGUE_CBJ&utm_content=SCHED_PG_GM20",
+     "threeMinRecap": "/video/mtl-at-cbj-recap-6410072662112",
+     "threeMinRecapFr": "/fr/video/mtl-vs-cbj-22-12-2026-resume-6410074294112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -967,7 +1051,25 @@
       "default": "Nationwide Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Coyle"
+      },
+      "playerId": 8475745
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Greaves"
+      },
+      "playerId": 8482982
+     }
     },
     {
      "awayTeam": {
@@ -986,12 +1088,16 @@
        "default": "Toronto",
        "fr": "de Toronto"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/TOR/20262027/TOR-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/tor-at-det-condensed-game-6410071544112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/tor-vs-det/2026/12/22/2026020595",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DET",
@@ -1009,19 +1115,19 @@
        "default": "Detroit",
        "fr": "de Detroit"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DET/20262027/DET-radio.m3u8"
+      "score": 6
      },
      "id": 2026020595,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T00:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/080064EED80B801D?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCHED_PG_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCHED_PG_GM21",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/080064EED80B801D?brand=nhl&wt.mc_id=NHL_LEAGUE_DET_SCHED_PG_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DET&utm_content=SCHED_PG_GM21",
+     "threeMinRecap": "/video/tor-at-det-recap-6410072137112",
+     "threeMinRecapFr": "/fr/video/tor-vs-det-22-12-2026-resume-6410073120112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1042,7 +1148,25 @@
       "default": "Little Caesars Arena"
      },
      "venueTimezone": "America/Detroit",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Copp"
+      },
+      "playerId": 8477429
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "M."
+      },
+      "lastName": {
+       "default": "Postava"
+      },
+      "playerId": 8485545
+     }
     },
     {
      "awayTeam": {
@@ -1061,12 +1185,16 @@
        "default": "Winnipeg",
        "fr": "de Winnipeg"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/WPG/20262027/WPG-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/wpg-at-nsh-condensed-game-6410077524112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/wpg-vs-nsh/2026/12/22/2026020596",
+     "gameOutcome": {
+      "lastPeriodType": "SO"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NSH",
@@ -1084,19 +1212,19 @@
        "default": "Nashville",
        "fr": "de Nashville"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8"
+      "score": 2
      },
      "id": 2026020596,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 5,
+      "periodType": "SO"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T01:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1B006507F041E509?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM18",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1B006507F041E509?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM18",
+     "threeMinRecap": "/video/wpg-at-nsh-recap-6410076840112",
+     "threeMinRecapFr": "/fr/video/wpg-vs-nsh-22-12-2026-resume-6410075488112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1117,7 +1245,16 @@
       "default": "Bridgestone Arena"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "S."
+      },
+      "lastName": {
+       "default": "Skinner"
+      },
+      "playerId": 8479973
+     }
     },
     {
      "awayTeam": {
@@ -1136,12 +1273,16 @@
        "default": "Calgary",
        "fr": "de Calgary"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CGY/20262027/CGY-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/cgy-at-dal-condensed-game-6410076927112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/cgy-vs-dal/2026/12/22/2026020597",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "DAL",
@@ -1159,19 +1300,19 @@
        "default": "Dallas",
        "fr": "de Dallas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/DAL/20262027/DAL-radio.m3u8"
+      "score": 5
      },
      "id": 2026020597,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T01:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/0C0064EDD91AA0E7?brand=nhl&wt.mc_id=NHL_LEAGUE_DAL_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DAL&utm_content=SCHED_PG_GM20",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/0C0064EDD91AA0E7?brand=nhl&wt.mc_id=NHL_LEAGUE_DAL_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_DAL&utm_content=SCHED_PG_GM20",
+     "threeMinRecap": "/video/cgy-at-dal-recap-6410077324112",
+     "threeMinRecapFr": "/fr/video/cgy-vs-dal-22-12-2026-resume-6410075284112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1199,7 +1340,25 @@
       "default": "American Airlines Center"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Kiviranta"
+      },
+      "playerId": 8481641
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Oettinger"
+      },
+      "playerId": 8479979
+     }
     },
     {
      "awayTeam": {
@@ -1218,12 +1377,16 @@
        "default": "Los Angeles",
        "fr": "de Los Angeles"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/LAK/20262027/LAK-radio.m3u8"
+      "score": 9
      },
+     "condensedGame": "/video/lak-at-min-condensed-game-6410077717112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/lak-vs-min/2026/12/22/2026020598",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "MIN",
@@ -1241,19 +1404,19 @@
        "default": "Minnesota",
        "fr": "du Minnesota"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/MIN/20262027/MIN-radio.m3u8"
+      "score": 3
      },
      "id": 2026020598,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T01:00:00Z",
-     "ticketsLink": "https://mnwild.co/ivzusy94",
-     "ticketsLinkFr": "https://mnwild.co/ivzusy94",
+     "threeMinRecap": "/video/lak-at-min-recap-6410075839112",
+     "threeMinRecapFr": "/fr/video/lak-vs-min-22-12-2026-resume-6410077024112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1281,7 +1444,25 @@
       "default": "Grand Casino Arena"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Laferriere"
+      },
+      "playerId": 8482155
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Forsberg"
+      },
+      "playerId": 8476341
+     }
     },
     {
      "awayTeam": {
@@ -1300,12 +1481,16 @@
        "default": "Vegas",
        "fr": "de Vegas"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/VGK/20262027/VGK-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/vgk-at-ana-condensed-game-6410077705112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/vgk-vs-ana/2026/12/22/2026020600",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "ANA",
@@ -1323,19 +1508,19 @@
        "default": "Anaheim",
        "fr": "d'Anaheim"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ANA/20262027/ANA-radio.m3u8"
+      "score": 3
      },
      "id": 2026020600,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T02:30:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/090064EA31FF8CE8?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM18",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/090064EA31FF8CE8?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM18",
+     "threeMinRecap": "/video/vgk-at-ana-recap-6410079154112",
+     "threeMinRecapFr": "/fr/video/vgk-vs-ana-22-12-2026-resume-6410079247112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -1370,7 +1555,25 @@
       "default": "Honda Center"
      },
      "venueTimezone": "America/Los_Angeles",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "C."
+      },
+      "lastName": {
+       "default": "Gauthier"
+      },
+      "playerId": 8483445
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "V."
+      },
+      "lastName": {
+       "default": "Husso"
+      },
+      "playerId": 8478024
+     }
     },
     {
      "awayTeam": {
@@ -1389,12 +1592,16 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8"
+      "score": 5
      },
+     "condensedGame": "/video/sjs-at-sea-condensed-game-6410079751112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/sjs-vs-sea/2026/12/22/2026020599",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "SEA",
@@ -1412,19 +1619,19 @@
        "default": "Seattle",
        "fr": "de Seattle"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SEA/20262027/SEA-radio.m3u8"
+      "score": 2
      },
      "id": 2026020599,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2026-12-23T02:40:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/0F0064C4A099A2F2?brand=nhl&wt.mc_id=NHL_LEAGUE_SEA_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SEA&utm_content=SCHED_PG_GM18",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/0F0064C4A099A2F2?brand=nhl&wt.mc_id=NHL_LEAGUE_SEA_SCHED_PG_GM18&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SEA&utm_content=SCHED_PG_GM18",
+     "threeMinRecap": "/video/sjs-at-sea-recap-6410079653112",
+     "threeMinRecapFr": "/fr/video/sjs-vs-sea-22-12-2026-resume-6410079947112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -1466,7 +1673,25 @@
       "default": "Climate Pledge Arena"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "K."
+      },
+      "lastName": {
+       "default": "Sherwood"
+      },
+      "playerId": 8480748
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "A."
+      },
+      "lastName": {
+       "default": "Nedeljkovic"
+      },
+      "playerId": 8477968
+     }
     }
    ],
    "numberOfGames": 11
