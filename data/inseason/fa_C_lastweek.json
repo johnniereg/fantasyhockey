@@ -417,9 +417,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798039981
+        }
        ],
        {
         "player_stats": {
@@ -1204,8 +1210,8 @@
          "url": "https://sports.yahoo.com/nhl/players/3638"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Upper Body"
@@ -2270,9 +2276,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1797948889
         }
@@ -3631,7 +3635,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "138.20505142212ms",
+  "time": "113.11388015747ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=C;sort=AR;count=25;start=0/stats;type=lastweek"
  }
