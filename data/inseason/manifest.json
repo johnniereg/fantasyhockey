@@ -1,16 +1,18 @@
 {
  "current_week": 13,
- "date_et": "2026-12-24",
+ "date_et": "2026-12-25",
  "errors": {},
  "extras": {
   "daily_stats": {
    "backfill_remaining": 0,
-   "written": []
+   "written": [
+    "2026-12-24"
+   ]
   },
   "fa_snapshot": {
-   "date": "2026-12-24",
-   "players": 204,
-   "rows_read": 380
+   "date": "2026-12-25",
+   "players": 203,
+   "rows_read": 377
   },
   "goalie_starts": {
    "games_added": 0,
@@ -28,19 +30,19 @@
   "waivers_1": "saved"
  },
  "extras_errors": {},
- "fetched_at_utc": "2026-12-24T15:45:53+00:00",
- "finished_at_utc": "2026-12-24T15:46:06+00:00",
+ "fetched_at_utc": "2026-12-25T10:40:58+00:00",
+ "finished_at_utc": "2026-12-25T10:41:25+00:00",
  "games": {
   "live_now": 0,
   "today": {
    "all_final": true,
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "final": 0,
    "games": 0
   },
   "yesterday": {
    "all_final": true,
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "final": 0,
    "games": 0
   }
@@ -64,8 +66,6 @@
   "my_roster_stats",
   "my_matchup",
   "next_matchup",
-  "my_roster_2026-12-24",
-  "opp_roster_2026-12-24",
   "my_roster_2026-12-25",
   "opp_roster_2026-12-25",
   "my_roster_2026-12-26",
@@ -105,13 +105,12 @@
  ],
  "opp_team_key": "477.l.12088.t.4",
  "roster_dates": [
-  "2026-12-24",
   "2026-12-25",
   "2026-12-26",
   "2026-12-27"
  ],
  "team_key": "477.l.12088.t.1",
- "trigger": "schedule:schedule",
+ "trigger": "workflow_dispatch:morning",
  "warnings": [],
  "week_dates": {
   "13": [

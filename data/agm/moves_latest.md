@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-24T10:46-05:00 ET (data 2026-12-24T15:45:53+00:00 UTC)
+# AGM moves — 2026-12-25T05:41-05:00 ET (data 2026-12-25T10:40:58+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -20,11 +20,11 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 - **Add Evgeni Malkin** (PIT C,LW,RW) · **drop Will Smith** (SJS, keeper) — week +3.4 (1 vs 1 games left), later weeks +10.1/wk
   - add proj/g: {'G': 0.32, 'A': 0.62, 'PPP': 0.29, 'PIM': 0.62, 'PM': -0.08, 'GWG': 0.05}
   - drop proj/g: {'G': 0.35, 'A': 0.44, 'PPP': 0.23, 'PIM': 0.32, 'PM': -0.18, 'GWG': 0.05}
-  - REPEAT: top pick on 3 earlier day(s), listed on 3 since 2026-12-21
+  - REPEAT: top pick on 4 earlier day(s), listed on 4 since 2026-12-21
 - **Add Brock Nelson** (COL C) · **drop Arseny Gritsyuk** (NJD) — week +3.9 (1 vs 2 games left), later weeks +9.3/wk
   - add proj/g: {'G': 0.42, 'A': 0.44, 'PPP': 0.21, 'PIM': 0.39, 'PM': 0.21, 'GWG': 0.06}
   - drop proj/g: {'G': 0.32, 'A': 0.41, 'PPP': 0.13, 'PIM': 0.22, 'PM': 0.17, 'GWG': 0.05}
-  - REPEAT: top pick on 2 earlier day(s), listed on 3 since 2026-12-21
+  - REPEAT: top pick on 2 earlier day(s), listed on 4 since 2026-12-21
 - **Add Alex Tuch** (WSH LW,RW) · **drop Carter Verhaeghe** (FLA) — week +1.0 (1 vs 1 games left), later weeks +5.0/wk
   - add proj/g: {'G': 0.48, 'A': 0.38, 'PPP': 0.13, 'PIM': 0.44, 'PM': 0.23, 'GWG': 0.07}
   - drop proj/g: {'G': 0.35, 'A': 0.42, 'PPP': 0.21, 'PIM': 0.47, 'PM': -0.0, 'GWG': 0.05}
@@ -33,10 +33,10 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Evgeni Malkin | PIT | Will Smith | +3.4 | +10.1 | yes | 1 / 4 | 17.9 → 18.4 (0.5) | 0 | 274 | 3 |
-| Brock Nelson | COL | Arseny Gritsyuk | +3.9 | +9.3 | yes | 1 / 3 | 18.5 → 23.0 (4.4) | 0 | 243 | 3 |
+| Evgeni Malkin | PIT | Will Smith | +3.4 | +10.1 | yes | 1 / 4 | 17.9 → 18.4 (0.5) | 0 | 274 | 4 |
+| Brock Nelson | COL | Arseny Gritsyuk | +3.9 | +9.3 | yes | 1 / 3 | 18.5 → 23.0 (4.4) | 0 | 243 | 4 |
 | Ryan Nugent-Hopkins | EDM | Arseny Gritsyuk | +2.1 | +9.4 | yes | 1 / 4 | 18.6 → 17.5 (-1.1) | 0 | 230 | 0 |
-| Alex Tuch | WSH | Will Smith | +1.3 | +7.2 | yes | 1 / 4 | 19.3 → 19.3 (0.0) | 1 | 236 | 2 |
+| Alex Tuch | WSH | Will Smith | +1.3 | +7.2 | yes | 1 / 4 | 19.3 → 19.3 (0.0) | 1 | 236 | 3 |
 | Tomas Hertl | VGK | Will Smith | +1.6 | +6.3 | yes | 1 / 4 | 15.6 → 17.6 (1.9) | 3 | 155 | 1 |
 | Gabriel Landeskog | COL | Arseny Gritsyuk | +2.5 | +5.3 | yes | 1 / 3 | 16.1 → 18.9 (2.8) | 0 | 60 | 1 |
 | Dylan Holloway | STL | Arseny Gritsyuk | +0.7 | +5.1 | yes | 1 / 4 | 17.4 → 16.7 (-0.8) | 0 | 212 | 0 |
