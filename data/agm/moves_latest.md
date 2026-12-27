@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-27T05:41-05:00 ET (data 2026-12-27T10:41:04+00:00 UTC)
+# AGM moves — 2026-12-27T10:28-05:00 ET (data 2026-12-27T15:27:25+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -17,31 +17,32 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 _Gain = percentage points of category wins (+10 = +0.1 categories). This week counts nights from tomorrow; later weeks = average per future week._
 
-- **Add Brayden Point** (TBL C) · **drop Dougie Hamilton** (NJD) — week +0.0 (0 vs 0 games left), later weeks +23.7/wk
-  - add proj/g: {'G': 0.37, 'A': 0.57, 'PPP': 0.29, 'PIM': 0.22, 'PM': 0.1, 'GWG': 0.06}
+- **Add Evgeni Malkin** (PIT C,LW,RW) · **drop Dougie Hamilton** (NJD) — week +0.0 (0 vs 0 games left), later weeks +24.4/wk
+  - add proj/g: {'G': 0.32, 'A': 0.62, 'PPP': 0.29, 'PIM': 0.62, 'PM': -0.08, 'GWG': 0.05}
   - drop proj/g: {'G': 0.11, 'A': 0.41, 'PPP': 0.16, 'PIM': 0.46, 'PM': 0.04, 'GWG': 0.02}
-- **Add Tomas Hertl** (VGK C,LW) · **drop Arseny Gritsyuk** (NJD) — week +0.0 (0 vs 0 games left), later weeks +14.3/wk
-  - add proj/g: {'G': 0.35, 'A': 0.41, 'PPP': 0.35, 'PIM': 0.41, 'PM': -0.06, 'GWG': 0.05}
+  - REPEAT: top pick on 6 earlier day(s), listed on 6 since 2026-12-21
+- **Add Brayden Point** (TBL C) · **drop Arseny Gritsyuk** (NJD) — week +0.0 (0 vs 0 games left), later weeks +17.0/wk
+  - add proj/g: {'G': 0.37, 'A': 0.57, 'PPP': 0.29, 'PIM': 0.22, 'PM': 0.1, 'GWG': 0.06}
   - drop proj/g: {'G': 0.32, 'A': 0.4, 'PPP': 0.13, 'PIM': 0.22, 'PM': 0.17, 'GWG': 0.05}
-- **Add Alex Tuch** (WSH LW,RW) · **drop JJ Peterka** (BOS) — week +0.0 (0 vs 0 games left), later weeks +12.9/wk
-  - add proj/g: {'G': 0.46, 'A': 0.37, 'PPP': 0.13, 'PIM': 0.44, 'PM': 0.23, 'GWG': 0.07}
+- **Add Tomas Hertl** (VGK C,LW) · **drop JJ Peterka** (BOS) — week +0.0 (0 vs 0 games left), later weeks +13.3/wk
+  - add proj/g: {'G': 0.35, 'A': 0.41, 'PPP': 0.35, 'PIM': 0.41, 'PM': -0.06, 'GWG': 0.05}
   - drop proj/g: {'G': 0.33, 'A': 0.43, 'PPP': 0.15, 'PIM': 0.26, 'PM': 0.08, 'GWG': 0.05}
-- **Add Pierre-Luc Dubois** (WSH C,LW) · **drop Moritz Seider** (DET) — week +0.0 (0 vs 0 games left), later weeks +8.8/wk
-  - add proj/g: {'G': 0.27, 'A': 0.43, 'PPP': 0.14, 'PIM': 0.91, 'PM': 0.17, 'GWG': 0.04}
+- **Add Alex Tuch** (WSH LW,RW) · **drop Moritz Seider** (DET) — week +0.0 (0 vs 0 games left), later weeks +12.0/wk
+  - add proj/g: {'G': 0.46, 'A': 0.37, 'PPP': 0.13, 'PIM': 0.44, 'PM': 0.23, 'GWG': 0.07}
   - drop proj/g: {'G': 0.07, 'A': 0.53, 'PPP': 0.24, 'PIM': 0.59, 'PM': -0.04, 'GWG': 0.01}
 
 ## Shortlist for a second opinion (best pair per candidate, ranked)
 
 | Add | Team | Best drop | Week | Later/wk | Clears bar | GP this wk / next | TOI season → last 3 (jump) | PPG last 10 | Prior GP | Days listed |
 |---|---|---|---|---|---|---|---|---|---|---|
+| Evgeni Malkin | PIT | Dougie Hamilton | +0.0 | +24.4 | yes | 0 / 4 | 17.9 → 18.4 (0.5) | 0 | 274 | 6 |
 | Brayden Point | TBL | Dougie Hamilton | +0.0 | +23.7 | yes | 0 / 4 | 18.9 → 22.0 (3.1) | 1 | 221 | 0 |
 | Tomas Hertl | VGK | Dougie Hamilton | +0.0 | +21.0 | yes | 0 / 4 | 15.6 → 17.7 (2.0) | 3 | 155 | 1 |
 | Alex Tuch | WSH | Dougie Hamilton | +0.0 | +20.7 | yes | 0 / 4 | 19.3 → 19.4 (-0.0) | 2 | 236 | 5 |
 | Pierre-Luc Dubois | WSH | Dougie Hamilton | +0.0 | +17.5 | yes | 0 / 4 | 16.4 → 18.3 (1.9) | 0 | 164 | 0 |
 | Ryan Nugent-Hopkins | EDM | Dougie Hamilton | +0.0 | +16.4 | yes | 0 / 4 | 18.6 → 17.5 (-1.1) | 0 | 230 | 1 |
 | Sam Bennett | FLA | Dougie Hamilton | +0.0 | +16.3 | yes | 0 / 4 | 17.2 → 16.8 (-0.4) | 0 | 221 | 0 |
-| Dylan Strome | WSH | Dougie Hamilton | +0.0 | +13.5 | yes | 0 / 4 | 16.2 → 14.5 (-1.6) | 1 | 244 | 0 |
-| Jordan Eberle | SEA | Dougie Hamilton | +0.0 | +13.4 | yes | 0 / 4 | 16.6 → 18.0 (1.3) | 2 | 200 | 0 |
+| Viktor Arvidsson | DET | Dougie Hamilton | +0.0 | +14.8 | yes | 0 / 4 | 17.8 → 17.8 (-0.0) | 1 | 154 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
 
@@ -63,9 +64,9 @@ _Individual save % doesn't predict next season (tested r = -0.12); team defence 
 | Ilya Nabokov | COL | ✔ | 0.67 | 3 | 0 | 0.0 | 0.630 | 2.6 | 26.4 | 0.905 |
 | Karel Vejmelka | UTA | ✔ | 0.83 | 23 | 0 | 0.0 | 0.527 | 3.19 | 25.9 | 0.883 |
 | Dennis Hildeby | TBL |  | 0.4 | 8 | 0 | 0.0 | 0.570 | 2.9 | 25.2 | 0.867 |
-| Semyon Varlamov | NYI |  | 1.0 | 10 | 0 | 0.0 | 0.481 | 2.8 | 28.5 | 0.895 |
+| Semyon Varlamov | NYI |  | 0.5 | 10 | 0 | 0.0 | 0.481 | 2.8 | 28.5 | 0.895 |
 | Michael DiPietro | BOS |  | 1.0 | 9 | 0 | 0.0 | 0.566 | 3.02 | 28.9 | 0.920 |
-| Colten Ellis | BUF |  | 1.0 | 11 | 0 | 0.0 | 0.522 | 3.14 | 28.1 | 0.875 |
+| Colten Ellis | BUF |  | 0.67 | 11 | 0 | 0.0 | 0.522 | 3.14 | 28.1 | 0.875 |
 | Stuart Skinner | WPG |  | 1.0 | 23 | 0 | 0.0 | 0.456 | 3.11 | 28.6 | 0.891 |
 | Jet Greaves | CBJ |  | 0.67 | 16 | 0 | 0.0 | 0.457 | 3.14 | 28.7 | 0.890 |
 | Arturs Silovs | PIT |  | 0.5 | 20 | 0 | 0.0 | 0.444 | 3.29 | 27.3 | 0.880 |
