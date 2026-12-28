@@ -953,7 +953,7 @@
             "date": "2026-12-28"
            },
            {
-            "position": "G"
+            "position": "BN"
            },
            {
             "is_flex": 0
@@ -1186,6 +1186,17 @@
             "is_flex": 0
            }
           ]
+         },
+         {
+          "starting_status": [
+           {
+            "coverage_type": "date",
+            "date": "2026-12-28"
+           },
+           {
+            "is_starting": 0
+           }
+          ]
          }
         ]
        },
@@ -1276,9 +1287,15 @@
           },
           [],
           [],
-          [],
-          [],
-          []
+          {
+           "has_player_notes": 1
+          },
+          {
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1798474779
+          }
          ],
          {
           "selected_position": [
@@ -2080,7 +2097,7 @@
     }
    }
   ],
-  "time": "79.746961593628ms",
+  "time": "70.95193862915ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.2/roster;date=2026-12-28/players"
  }
