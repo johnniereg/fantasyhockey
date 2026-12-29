@@ -130,6 +130,17 @@
         }
        ],
        {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-30"
+         },
+         {
+          "is_starting": 1
+         }
+        ]
+       },
+       {
         "percent_owned": [
          {
           "coverage_type": "week",
@@ -239,10 +250,10 @@
           "week": 14
          },
          {
-          "value": 40
+          "value": 39
          },
          {
-          "delta": "8"
+          "delta": "7"
          }
         ]
        }
@@ -835,9 +846,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1797740644
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798555023
         }
        ],
        {
@@ -847,10 +860,10 @@
           "week": 14
          },
          {
-          "value": 5
+          "value": 6
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -1042,7 +1055,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1798472973
+         "player_notes_last_timestamp": 1798550458
         }
        ],
        {
@@ -1146,6 +1159,17 @@
          "player_notes_last_timestamp": 1798435746
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-30"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "percent_owned": [
          {
@@ -1877,7 +1901,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1798477697
+         "player_notes_last_timestamp": 1798557669
         }
        ],
        {
@@ -1887,10 +1911,10 @@
           "week": 14
          },
          {
-          "value": 16
+          "value": 15
          },
          {
-          "delta": "8"
+          "delta": "7"
          }
         ]
        }
@@ -2018,6 +2042,10 @@
         },
         {
          "url": "https://sports.yahoo.com/nhl/players/9474"
+        },
+        {
+         "status": "NA",
+         "status_full": "Not Active"
         },
         {
          "editorial_player_key": "nhl.p.9474"
@@ -2474,9 +2502,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798474680
         }
@@ -2581,13 +2607,22 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798471097
         }
        ],
+       {
+        "starting_status": [
+         {
+          "coverage_type": "date",
+          "date": "2026-12-30"
+         },
+         {
+          "is_starting": 0
+         }
+        ]
+       },
        {
         "percent_owned": [
          {
@@ -2606,7 +2641,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "65.532922744751ms",
+  "time": "70.254802703857ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=G;sort=AR;count=25;start=0/percent_owned"
  }

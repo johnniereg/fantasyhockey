@@ -352,9 +352,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1798356757
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798556432
         }
        ],
        {
@@ -699,10 +701,10 @@
           "week": 14
          },
          {
-          "value": 25
+          "value": 26
          },
          {
-          "delta": "3"
+          "delta": "4"
          }
         ]
        }
@@ -1138,10 +1140,10 @@
           "week": 14
          },
          {
-          "value": 25
+          "value": 26
          },
          {
-          "delta": "1"
+          "delta": "2"
          }
         ]
        }
@@ -1463,10 +1465,10 @@
           "week": 14
          },
          {
-          "value": 70
+          "value": 71
          },
          {
-          "delta": "0"
+          "delta": "1"
          }
         ]
        }
@@ -1904,9 +1906,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798551515
+        }
        ],
        {
         "percent_owned": [
@@ -2022,10 +2030,10 @@
           "week": 14
          },
          {
-          "value": 22
+          "value": 23
          },
          {
-          "delta": "-1"
+          "delta": "0"
          }
         ]
        }
@@ -2053,8 +2061,8 @@
          "url": "https://sports.yahoo.com/nhl/players/8522"
         },
         {
-         "status": "O",
-         "status_full": "Out"
+         "status": "DTD",
+         "status_full": "Day-to-Day"
         },
         {
          "injury_note": "Undisclosed"
@@ -2145,10 +2153,10 @@
           "week": 14
          },
          {
-          "value": 26
+          "value": 25
          },
          {
-          "delta": "-2"
+          "delta": "-3"
          }
         ]
        }
@@ -2585,10 +2593,10 @@
           "week": 14
          },
          {
-          "value": 50
+          "value": 51
          },
          {
-          "delta": "4"
+          "delta": "5"
          }
         ]
        }
@@ -2813,7 +2821,7 @@
    }
   ],
   "refresh_rate": "30",
-  "time": "78.315019607544ms",
+  "time": "60.65821647644ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=D;sort=AR;count=25;start=0/percent_owned"
  }

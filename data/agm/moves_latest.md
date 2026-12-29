@@ -1,4 +1,4 @@
-# AGM moves — 2026-12-29T05:42-05:00 ET (data 2026-12-29T10:41:04+00:00 UTC)
+# AGM moves — 2026-12-29T11:38-05:00 ET (data 2026-12-29T16:37:25+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -63,7 +63,7 @@ _Individual save % doesn't predict next season (tested r = -0.12); team defence 
 | Dennis Hildeby | TBL |  | 0.4 | 8 | 2 | 0.8 | 0.570 | 2.9 | 25.2 | 0.867 |
 | Semyon Varlamov | NYI |  | 0.67 | 10 | 2 | 1.3 | 0.481 | 2.8 | 28.5 | 0.895 |
 | Michael DiPietro | BOS |  | 0.5 | 9 | 3 | 1.5 | 0.566 | 3.02 | 28.9 | 0.920 |
-| Colten Ellis | BUF |  | 1.0 | 11 | 2 | 2.0 | 0.522 | 3.14 | 28.1 | 0.875 |
+| Colten Ellis | BUF |  | 0.67 | 11 | 2 | 1.3 | 0.522 | 3.14 | 28.1 | 0.875 |
 | Stuart Skinner | WPG |  | 1.0 | 23 | 2 | 2.0 | 0.456 | 3.11 | 28.6 | 0.891 |
 | Jet Greaves | CBJ |  | 0.5 | 16 | 3 | 1.5 | 0.457 | 3.14 | 28.7 | 0.890 |
 | Cam Talbot | CBJ |  | 0.5 | 16 | 3 | 1.5 | 0.457 | 3.14 | 28.7 | 0.898 |
