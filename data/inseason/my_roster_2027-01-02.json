@@ -179,9 +179,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1797751670
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1798614134
           }
          ],
          {
@@ -791,11 +793,14 @@
            "url": "https://sports.yahoo.com/nhl/players/32790"
           },
           {
-           "status": "O",
-           "status_full": "Out"
+           "status": "IR",
+           "status_full": "Injured Reserve"
           },
           {
            "injury_note": "Ankle"
+          },
+          {
+           "on_disabled_list": "1"
           },
           {
            "editorial_player_key": "nhl.p.32790"
@@ -847,6 +852,9 @@
              "position": "RW"
             },
             {
+             "position": "IR"
+            },
+            {
              "position": "IR+"
             }
            ]
@@ -873,7 +881,7 @@
            "has_recent_player_notes": 1
           },
           {
-           "player_notes_last_timestamp": 1798557488
+           "player_notes_last_timestamp": 1798586578
           }
          ],
          {
@@ -1079,9 +1087,11 @@
           {
            "has_player_notes": 1
           },
-          [],
           {
-           "player_notes_last_timestamp": 1798352507
+           "has_recent_player_notes": 1
+          },
+          {
+           "player_notes_last_timestamp": 1798612541
           }
          ],
          {
@@ -1307,9 +1317,7 @@
           {
            "has_player_notes": 1
           },
-          {
-           "has_recent_player_notes": 1
-          },
+          [],
           {
            "player_notes_last_timestamp": 1798521086
           }
@@ -1423,9 +1431,7 @@
           {
            "has_player_notes": 1
           },
-          {
-           "has_recent_player_notes": 1
-          },
+          [],
           {
            "player_notes_last_timestamp": 1798499994
           }
@@ -2013,12 +2019,12 @@
      "minimum_games": {
       "coverage_type": "week",
       "coverage_value": 14,
-      "value": "0"
+      "value": "1"
      }
     }
    }
   ],
-  "time": "75.569152832031ms",
+  "time": "76.194047927856ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/team/477.l.12088.t.1/roster;date=2027-01-02/players"
  }
