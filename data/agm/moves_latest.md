@@ -1,4 +1,4 @@
-# AGM moves — 2027-01-02T05:41-05:00 ET (data 2027-01-02T10:40:59+00:00 UTC)
+# AGM moves — 2027-01-02T10:30-05:00 ET (data 2027-01-02T15:29:57+00:00 UTC)
 
 ## Matchup categories (projected end-of-week totals)
 
@@ -6,12 +6,12 @@ _Weight = percentage points of win probability per unit (one goal, one PIM...) t
 
 | Cat | Us | Them | P(win) | Weight | Season weight |
 |---|---|---|---|---|---|
-| G | 13.6 | 12.5 | 65% | 12.97 | 9.11 |
-| A | 23.0 | 19.0 | 87% | 5.85 | 6.87 |
-| PPP | 11.2 | 9.1 | 78% | 10.83 | 11.2 |
+| G | 13.6 | 12.6 | 64% | 13.05 | 9.11 |
+| A | 23.0 | 19.0 | 87% | 5.92 | 6.87 |
+| PPP | 11.2 | 9.2 | 77% | 11.15 | 11.2 |
 | PIM | 9.0 | 14.3 | 24% | 4.23 | 2.91 |
-| +/- | 3.2 | 13.5 | 2% | 1.04 | 3.99 |
-| GWG | 1.7 | 0.5 | 85% | 20.61 | 23.37 |
+| +/- | 3.2 | 13.4 | 2% | 1.07 | 3.99 |
+| GWG | 1.7 | 0.5 | 85% | 20.84 | 23.37 |
 
 ## Recommended moves (3 adds left this week)
 
@@ -39,8 +39,8 @@ _Gain = percentage points of category wins (+10 = +0.1 categories). This week co
 | Pierre-Luc Dubois | WSH | Moritz Seider | +0.0 | +13.6 | yes | 0 / 4 | 16.4 → 19.7 (3.2) | 1 | 164 | 6 |
 | Brayden Point | TBL | Moritz Seider | +0.0 | +11.7 | yes | 0 / 3 | 18.9 → 20.9 (1.7) | 1 | 221 | 2 |
 | Gabriel Landeskog | COL | Moritz Seider | +0.0 | +11.3 | yes | 0 / 4 | 16.1 → 17.9 (1.5) | 1 | 60 | 2 |
-| Brock Boeser | VAN | Moritz Seider | +12.6 | +3.9 | yes | 1 / 3 | 19.7 → 22.0 (2.4) | 0 | 231 | 1 |
-| Trevor Zegras | PHI | Moritz Seider | +10.8 | +3.4 | yes | 1 / 4 | 17.8 → 17.0 (-0.6) | 1 | 169 | 0 |
+| Brock Boeser | VAN | Moritz Seider | +12.8 | +3.9 | yes | 1 / 3 | 19.7 → 22.0 (2.4) | 0 | 231 | 1 |
+| Trevor Zegras | PHI | Moritz Seider | +10.9 | +3.4 | yes | 1 / 4 | 17.8 → 17.0 (-0.6) | 1 | 169 | 0 |
 | Nazem Kadri | COL | Moritz Seider | +0.0 | +7.7 | yes | 0 / 4 | 18.3 → 15.4 (-2.7) | 1 | 241 | 0 |
 
 ## Drop order (lowest projected value first, all skaters)
