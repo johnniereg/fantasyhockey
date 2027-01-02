@@ -3320,12 +3320,16 @@
        "default": "Florida",
        "fr": "de la Floride"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/FLA/20262027/FLA-radio.m3u8"
+      "score": 3
      },
+     "condensedGame": "/video/fla-at-nsh-condensed-game-6410387236112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/fla-vs-nsh/2027/01/01/2026020650",
+     "gameOutcome": {
+      "lastPeriodType": "SO"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "NSH",
@@ -3343,19 +3347,19 @@
        "default": "Nashville",
        "fr": "de Nashville"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NSH/20262027/NSH-radio.m3u8"
+      "score": 4
      },
      "id": 2026020650,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
-      "periodType": "REG"
+      "number": 5,
+      "periodType": "SO"
      },
      "season": 20262027,
      "startTimeUTC": "2027-01-01T19:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1B006507EF5CE2B2?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM20",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1B006507EF5CE2B2?brand=nhl&wt.mc_id=NHL_LEAGUE_NSH_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client_PM&utm_campaign=NHL_LEAGUE_NSH&utm_content=SCHED_PG_GM20",
+     "threeMinRecap": "/video/fla-at-nsh-recap-6410389102112",
+     "threeMinRecapFr": "/fr/video/fla-vs-nsh-01-01-2027-resume-6410388220112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -3376,7 +3380,16 @@
       "default": "Bridgestone Arena"
      },
      "venueTimezone": "US/Central",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Annunen"
+      },
+      "playerId": 8481020
+     }
     },
     {
      "awayTeam": {
@@ -3395,12 +3408,17 @@
        "default": "Boston",
        "fr": "de Boston"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/BOS/20262027/BOS-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/bos-at-chi-condensed-game-6410388942112",
+     "condensedGameFr": "/fr/video/match-condense-bruins-blackhawks-01-01-2027-6410388069112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/bos-vs-chi/2027/01/01/2026020651",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "CHI",
@@ -3418,19 +3436,19 @@
        "default": "Chicago",
        "fr": "de Chicago"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/CHI/20262027/CHI-radio.m3u8"
+      "score": 3
      },
      "id": 2026020651,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2027-01-01T20:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/040064F08FAD7597?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCHED_PG_GM20",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/040064F08FAD7597?brand=nhl&wt.mc_id=NHL_LEAGUE_CHI_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_CHI&utm_content=SCHED_PG_GM20",
+     "threeMinRecap": "/video/bos-at-chi-recap-6410387563112",
+     "threeMinRecapFr": "/fr/video/bos-vs-chi-01-01-2027-resume-6410389224112",
      "tvBroadcasts": [
       {
        "countryCode": "CA",
@@ -3465,7 +3483,25 @@
       "default": "United Center"
      },
      "venueTimezone": "America/Chicago",
-     "venueUTCOffset": "-06:00"
+     "venueUTCOffset": "-06:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "O."
+      },
+      "lastName": {
+       "default": "Moore"
+      },
+      "playerId": 8484197
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "D."
+      },
+      "lastName": {
+       "default": "Commesso"
+      },
+      "playerId": 8482123
+     }
     },
     {
      "awayTeam": {
@@ -3484,12 +3520,16 @@
        "default": "New Jersey",
        "fr": "du New Jersey"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/NJD/20262027/NJD-radio.m3u8"
+      "score": 1
      },
+     "condensedGame": "/video/njd-at-ana-condensed-game-6410389286112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/njd-vs-ana/2027/01/01/2026020652",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "ANA",
@@ -3507,19 +3547,19 @@
        "default": "Anaheim",
        "fr": "d'Anaheim"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/ANA/20262027/ANA-radio.m3u8"
+      "score": 3
      },
      "id": 2026020652,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2027-01-01T21:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/090064EA32ED8E05?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM21",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/090064EA32ED8E05?brand=nhl&wt.mc_id=NHL_LEAGUE_ANA_SCHED_PG_GM21&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_ANA&utm_content=SCHED_PG_GM21",
+     "threeMinRecap": "/video/njd-at-ana-recap-6410391322112",
+     "threeMinRecapFr": "/fr/video/njd-vs-ana-01-01-2027-resume-6410389464112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -3547,7 +3587,25 @@
       "default": "Honda Center"
      },
      "venueTimezone": "America/Los_Angeles",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "T."
+      },
+      "lastName": {
+       "default": "Luneau"
+      },
+      "playerId": 8483482
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "L."
+      },
+      "lastName": {
+       "default": "Brossoit"
+      },
+      "playerId": 8476316
+     }
     },
     {
      "awayTeam": {
@@ -3567,12 +3625,16 @@
        "default": "Philadelphia",
        "fr": "de Philadelphie"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PHI/20262027/PHI-radio.m3u8"
+      "score": 2
      },
+     "condensedGame": "/video/phi-at-sjs-condensed-game-6410390933112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/phi-vs-sjs/2027/01/01/2026020653",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "SJS",
@@ -3590,19 +3652,19 @@
        "default": "San Jose",
        "fr": "de San Jose"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/SJS/20262027/SJS-radio.m3u8"
+      "score": 1
      },
      "id": 2026020653,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2027-01-01T21:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/1C0064E79B229C58?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCHED_PG_GM20",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/1C0064E79B229C58?brand=nhl&wt.mc_id=NHL_LEAGUE_SJS_SCHED_PG_GM20&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_SJS&utm_content=SCHED_PG_GM20",
+     "threeMinRecap": "/video/phi-at-sjs-recap-6410391124112",
+     "threeMinRecapFr": "/fr/video/phi-vs-sjs-01-01-2027-resume-6410388982112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -3625,7 +3687,25 @@
       "fr": "SAP Center de San Jose"
      },
      "venueTimezone": "US/Pacific",
-     "venueUTCOffset": "-08:00"
+     "venueUTCOffset": "-08:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "T."
+      },
+      "lastName": {
+       "default": "Foerster"
+      },
+      "playerId": 8482159
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Woll"
+      },
+      "playerId": 8479361
+     }
     },
     {
      "awayTeam": {
@@ -3644,12 +3724,17 @@
        "default": "Minnesota",
        "fr": "du Minnesota"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/MIN/20262027/MIN-radio.m3u8"
+      "score": 5
      },
+     "condensedGame": "/video/min-at-pit-condensed-game-6410392006112",
+     "condensedGameFr": "/fr/video/match-condense-wild-penguins-01-01-2027-6410392008112",
      "easternUTCOffset": "-05:00",
      "gameCenterLink": "/gamecenter/min-vs-pit/2027/01/01/2026020654",
+     "gameOutcome": {
+      "lastPeriodType": "REG"
+     },
      "gameScheduleState": "OK",
-     "gameState": "FUT",
+     "gameState": "OFF",
      "gameType": 2,
      "homeTeam": {
       "abbrev": "PIT",
@@ -3667,19 +3752,19 @@
        "default": "Pittsburgh",
        "fr": "de Pittsburgh"
       },
-      "radioLink": "https://d2igy0yla8zi0u.cloudfront.net/PIT/20262027/PIT-radio.m3u8"
+      "score": 2
      },
      "id": 2026020654,
      "neutralSite": false,
      "periodDescriptor": {
       "maxRegulationPeriods": 3,
-      "number": 1,
+      "number": 3,
       "periodType": "REG"
      },
      "season": 20262027,
      "startTimeUTC": "2027-01-01T23:00:00Z",
-     "ticketsLink": "https://www.ticketmaster.com/event/160064EAF5CDB943?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM22&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM22&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
-     "ticketsLinkFr": "https://www.ticketmaster.com/event/160064EAF5CDB943?brand=nhl&wt.mc_id=NHL_LEAGUE_PIT_SCHED_PG_GM22&utm_source=NHL.com&utm_medium=client&utm_campaign=NHL_LEAGUE_PIT&utm_content=SCHED_PG_GM22&camefrom=NHLPENGUINS_WEB_NHL_SCHEDULE_PG",
+     "threeMinRecap": "/video/min-at-pit-recap-6410392696112",
+     "threeMinRecapFr": "/fr/video/min-vs-pit-01-01-2027-resume-6410393680112",
      "tvBroadcasts": [
       {
        "countryCode": "US",
@@ -3728,7 +3813,25 @@
       "default": "PPG Paints Arena"
      },
      "venueTimezone": "US/Eastern",
-     "venueUTCOffset": "-05:00"
+     "venueUTCOffset": "-05:00",
+     "winningGoalScorer": {
+      "firstInitial": {
+       "default": "Q."
+      },
+      "lastName": {
+       "default": "Hughes"
+      },
+      "playerId": 8480800
+     },
+     "winningGoalie": {
+      "firstInitial": {
+       "default": "J."
+      },
+      "lastName": {
+       "default": "Wallstedt"
+      },
+      "playerId": 8482661
+     }
     }
    ],
    "numberOfGames": 5

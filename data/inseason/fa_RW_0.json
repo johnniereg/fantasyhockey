@@ -4,10 +4,10 @@
   "league": [
    {
     "allow_add_to_dl_extra_pos": 0,
-    "current_date": "2027-01-01",
+    "current_date": "2027-01-02",
     "current_week": 14,
     "draft_status": "postdraft",
-    "edit_key": "2027-01-02",
+    "edit_key": "2027-01-03",
     "end_date": "2027-04-10",
     "end_week": "27",
     "felo_tier": "silver",
@@ -22,7 +22,7 @@
     "league_id": "12088",
     "league_key": "477.l.12088",
     "league_type": "private",
-    "league_update_timestamp": "1798792966",
+    "league_update_timestamp": "1798879375",
     "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-hockey-player-emoji-png_1721256348578.png",
     "matchup_week": 14,
     "max_teams": "10",
@@ -353,9 +353,15 @@
         },
         [],
         [],
-        [],
-        [],
-        []
+        {
+         "has_player_notes": 1
+        },
+        {
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798828086
+        }
        ],
        {
         "percent_owned": [
@@ -477,10 +483,10 @@
           "week": 14
          },
          {
-          "value": 21
+          "value": 23
          },
          {
-          "delta": "10"
+          "delta": "12"
          }
         ]
        }
@@ -490,37 +496,37 @@
       "player": [
        [
         {
-         "player_key": "477.p.8674"
+         "player_key": "477.p.8682"
         },
         {
-         "player_id": "8674"
+         "player_id": "8682"
         },
         {
          "name": {
-          "ascii_first": "JJ",
-          "ascii_last": "Peterka",
-          "first": "JJ",
-          "full": "JJ Peterka",
-          "last": "Peterka"
+          "ascii_first": "Luke",
+          "ascii_last": "Evangelista",
+          "first": "Luke",
+          "full": "Luke Evangelista",
+          "last": "Evangelista"
          }
         },
         {
-         "url": "https://sports.yahoo.com/nhl/players/8674"
+         "url": "https://sports.yahoo.com/nhl/players/8682"
         },
         {
-         "editorial_player_key": "nhl.p.8674"
+         "editorial_player_key": "nhl.p.8682"
         },
         {
-         "editorial_team_key": "nhl.t.1"
+         "editorial_team_key": "nhl.t.11"
         },
         {
-         "editorial_team_full_name": "Boston Bruins"
+         "editorial_team_full_name": "New Jersey Devils"
         },
         {
-         "editorial_team_abbr": "BOS"
+         "editorial_team_abbr": "NJ"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/boston/"
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/new-jersey/"
         },
         {
          "is_keeper": {
@@ -530,7 +536,7 @@
          }
         },
         {
-         "uniform_number": "10"
+         "uniform_number": "77"
         },
         {
          "display_position": "LW,RW"
@@ -538,9 +544,9 @@
         {
          "headshot": {
           "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/SN0Dt6iaNLqtbCFLeKXihg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/8674.1.png"
+          "url": "https://s.yimg.com/iu/api/res/1.2/db0wDz2jP8zFMbvse3ASkw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8682.1.png"
          },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/SN0Dt6iaNLqtbCFLeKXihg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/8674.1.png"
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/db0wDz2jP8zFMbvse3ASkw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8682.1.png"
         },
         {
          "is_undroppable": "0"
@@ -578,7 +584,7 @@
         },
         [],
         {
-         "player_notes_last_timestamp": 1798051066
+         "player_notes_last_timestamp": 1798613998
         }
        ],
        {
@@ -588,16 +594,127 @@
           "week": 14
          },
          {
-          "value": 47
+          "value": 43
          },
          {
-          "delta": "1"
+          "delta": "-1"
          }
         ]
        }
       ]
      },
      "13": {
+      "player": [
+       [
+        {
+         "player_key": "477.p.8881"
+        },
+        {
+         "player_id": "8881"
+        },
+        {
+         "name": {
+          "ascii_first": "Kent",
+          "ascii_last": "Johnson",
+          "first": "Kent",
+          "full": "Kent Johnson",
+          "last": "Johnson"
+         }
+        },
+        {
+         "url": "https://sports.yahoo.com/nhl/players/8881"
+        },
+        {
+         "editorial_player_key": "nhl.p.8881"
+        },
+        {
+         "editorial_team_key": "nhl.t.29"
+        },
+        {
+         "editorial_team_full_name": "Columbus Blue Jackets"
+        },
+        {
+         "editorial_team_abbr": "CBJ"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/columbus/"
+        },
+        {
+         "is_keeper": {
+          "cost": false,
+          "kept": false,
+          "status": false
+         }
+        },
+        {
+         "uniform_number": "91"
+        },
+        {
+         "display_position": "LW,RW"
+        },
+        {
+         "headshot": {
+          "size": "small",
+          "url": "https://s.yimg.com/iu/api/res/1.2/QX5k0XQSqZiu7ND0uHbwKw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/8881.1.png"
+         },
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/QX5k0XQSqZiu7ND0uHbwKw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/8881.1.png"
+        },
+        {
+         "is_undroppable": "0"
+        },
+        {
+         "position_type": "P"
+        },
+        {
+         "primary_position": "LW"
+        },
+        {
+         "eligible_positions": [
+          {
+           "position": "LW"
+          },
+          {
+           "position": "RW"
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
+          {
+           "position": "C"
+          },
+          {
+           "position": "D"
+          }
+         ]
+        },
+        [],
+        [],
+        {
+         "has_player_notes": 1
+        },
+        [],
+        {
+         "player_notes_last_timestamp": 1798599744
+        }
+       ],
+       {
+        "percent_owned": [
+         {
+          "coverage_type": "week",
+          "week": 14
+         },
+         {
+          "value": 45
+         },
+         {
+          "delta": "5"
+         }
+        ]
+       }
+      ]
+     },
+     "14": {
       "player": [
        [
         {
@@ -704,231 +821,7 @@
        }
       ]
      },
-     "14": {
-      "player": [
-       [
-        {
-         "player_key": "477.p.8881"
-        },
-        {
-         "player_id": "8881"
-        },
-        {
-         "name": {
-          "ascii_first": "Kent",
-          "ascii_last": "Johnson",
-          "first": "Kent",
-          "full": "Kent Johnson",
-          "last": "Johnson"
-         }
-        },
-        {
-         "url": "https://sports.yahoo.com/nhl/players/8881"
-        },
-        {
-         "editorial_player_key": "nhl.p.8881"
-        },
-        {
-         "editorial_team_key": "nhl.t.29"
-        },
-        {
-         "editorial_team_full_name": "Columbus Blue Jackets"
-        },
-        {
-         "editorial_team_abbr": "CBJ"
-        },
-        {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/columbus/"
-        },
-        {
-         "is_keeper": {
-          "cost": false,
-          "kept": false,
-          "status": false
-         }
-        },
-        {
-         "uniform_number": "91"
-        },
-        {
-         "display_position": "LW,RW"
-        },
-        {
-         "headshot": {
-          "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/QX5k0XQSqZiu7ND0uHbwKw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/8881.1.png"
-         },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/QX5k0XQSqZiu7ND0uHbwKw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/8881.1.png"
-        },
-        {
-         "is_undroppable": "0"
-        },
-        {
-         "position_type": "P"
-        },
-        {
-         "primary_position": "LW"
-        },
-        {
-         "eligible_positions": [
-          {
-           "position": "LW"
-          },
-          {
-           "position": "RW"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
-          {
-           "position": "C"
-          },
-          {
-           "position": "D"
-          }
-         ]
-        },
-        [],
-        [],
-        {
-         "has_player_notes": 1
-        },
-        [],
-        {
-         "player_notes_last_timestamp": 1798599744
-        }
-       ],
-       {
-        "percent_owned": [
-         {
-          "coverage_type": "week",
-          "week": 14
-         },
-         {
-          "value": 46
-         },
-         {
-          "delta": "6"
-         }
-        ]
-       }
-      ]
-     },
      "15": {
-      "player": [
-       [
-        {
-         "player_key": "477.p.5363"
-        },
-        {
-         "player_id": "5363"
-        },
-        {
-         "name": {
-          "ascii_first": "Gabriel",
-          "ascii_last": "Landeskog",
-          "first": "Gabriel",
-          "full": "Gabriel Landeskog",
-          "last": "Landeskog"
-         }
-        },
-        {
-         "url": "https://sports.yahoo.com/nhl/players/5363"
-        },
-        {
-         "editorial_player_key": "nhl.p.5363"
-        },
-        {
-         "editorial_team_key": "nhl.t.17"
-        },
-        {
-         "editorial_team_full_name": "Colorado Avalanche"
-        },
-        {
-         "editorial_team_abbr": "COL"
-        },
-        {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/colorado/"
-        },
-        {
-         "is_keeper": {
-          "cost": false,
-          "kept": false,
-          "status": false
-         }
-        },
-        {
-         "uniform_number": "92"
-        },
-        {
-         "display_position": "LW,RW"
-        },
-        {
-         "headshot": {
-          "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/CZQ2434CXhUhy3GBX6e3qg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/5363.1.png"
-         },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/CZQ2434CXhUhy3GBX6e3qg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/5363.1.png"
-        },
-        {
-         "is_undroppable": "0"
-        },
-        {
-         "position_type": "P"
-        },
-        {
-         "primary_position": "LW"
-        },
-        {
-         "eligible_positions": [
-          {
-           "position": "LW"
-          },
-          {
-           "position": "RW"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
-          {
-           "position": "C"
-          },
-          {
-           "position": "D"
-          }
-         ]
-        },
-        [],
-        [],
-        {
-         "has_player_notes": 1
-        },
-        {
-         "has_recent_player_notes": 1
-        },
-        {
-         "player_notes_last_timestamp": 1798772783
-        }
-       ],
-       {
-        "percent_owned": [
-         {
-          "coverage_type": "week",
-          "week": 14
-         },
-         {
-          "value": 29
-         },
-         {
-          "delta": "0"
-         }
-        ]
-       }
-      ]
-     },
-     "16": {
       "player": [
        [
         {
@@ -1026,7 +919,118 @@
           "week": 14
          },
          {
-          "value": 53
+          "value": 52
+         },
+         {
+          "delta": "-1"
+         }
+        ]
+       }
+      ]
+     },
+     "16": {
+      "player": [
+       [
+        {
+         "player_key": "477.p.5363"
+        },
+        {
+         "player_id": "5363"
+        },
+        {
+         "name": {
+          "ascii_first": "Gabriel",
+          "ascii_last": "Landeskog",
+          "first": "Gabriel",
+          "full": "Gabriel Landeskog",
+          "last": "Landeskog"
+         }
+        },
+        {
+         "url": "https://sports.yahoo.com/nhl/players/5363"
+        },
+        {
+         "editorial_player_key": "nhl.p.5363"
+        },
+        {
+         "editorial_team_key": "nhl.t.17"
+        },
+        {
+         "editorial_team_full_name": "Colorado Avalanche"
+        },
+        {
+         "editorial_team_abbr": "COL"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/colorado/"
+        },
+        {
+         "is_keeper": {
+          "cost": false,
+          "kept": false,
+          "status": false
+         }
+        },
+        {
+         "uniform_number": "92"
+        },
+        {
+         "display_position": "LW,RW"
+        },
+        {
+         "headshot": {
+          "size": "small",
+          "url": "https://s.yimg.com/iu/api/res/1.2/CZQ2434CXhUhy3GBX6e3qg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/5363.1.png"
+         },
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/CZQ2434CXhUhy3GBX6e3qg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/5363.1.png"
+        },
+        {
+         "is_undroppable": "0"
+        },
+        {
+         "position_type": "P"
+        },
+        {
+         "primary_position": "LW"
+        },
+        {
+         "eligible_positions": [
+          {
+           "position": "LW"
+          },
+          {
+           "position": "RW"
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
+          {
+           "position": "C"
+          },
+          {
+           "position": "D"
+          }
+         ]
+        },
+        [],
+        [],
+        {
+         "has_player_notes": 1
+        },
+        [],
+        {
+         "player_notes_last_timestamp": 1798772783
+        }
+       ],
+       {
+        "percent_owned": [
+         {
+          "coverage_type": "week",
+          "week": 14
+         },
+         {
+          "value": 29
          },
          {
           "delta": "0"
@@ -1125,9 +1129,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798777134
         }
@@ -1263,37 +1265,37 @@
       "player": [
        [
         {
-         "player_key": "477.p.8892"
+         "player_key": "477.p.7854"
         },
         {
-         "player_id": "8892"
+         "player_id": "7854"
         },
         {
          "name": {
-          "ascii_first": "Zachary",
-          "ascii_last": "Bolduc",
-          "first": "Zachary",
-          "full": "Zachary Bolduc",
-          "last": "Bolduc"
+          "ascii_first": "Kiefer",
+          "ascii_last": "Sherwood",
+          "first": "Kiefer",
+          "full": "Kiefer Sherwood",
+          "last": "Sherwood"
          }
         },
         {
-         "url": "https://sports.yahoo.com/nhl/players/8892"
+         "url": "https://sports.yahoo.com/nhl/players/7854"
         },
         {
-         "editorial_player_key": "nhl.p.8892"
+         "editorial_player_key": "nhl.p.7854"
         },
         {
-         "editorial_team_key": "nhl.t.10"
+         "editorial_team_key": "nhl.t.18"
         },
         {
-         "editorial_team_full_name": "Montreal Canadiens"
+         "editorial_team_full_name": "San Jose Sharks"
         },
         {
-         "editorial_team_abbr": "MTL"
+         "editorial_team_abbr": "SJ"
         },
         {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/montreal/"
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/san-jose/"
         },
         {
          "is_keeper": {
@@ -1303,7 +1305,7 @@
          }
         },
         {
-         "uniform_number": "76"
+         "uniform_number": "44"
         },
         {
          "display_position": "LW,RW"
@@ -1311,9 +1313,9 @@
         {
          "headshot": {
           "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/GpVF3B9NWDmmy4PdPLottg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8892.1.png"
+          "url": "https://s.yimg.com/iu/api/res/1.2/RGjxZdqrqo_NK5gymb7e0Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10082026/7854.1.png"
          },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/GpVF3B9NWDmmy4PdPLottg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8892.1.png"
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/RGjxZdqrqo_NK5gymb7e0Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10082026/7854.1.png"
         },
         {
          "is_undroppable": "0"
@@ -1349,9 +1351,11 @@
         {
          "has_player_notes": 1
         },
-        [],
         {
-         "player_notes_last_timestamp": 1798473991
+         "has_recent_player_notes": 1
+        },
+        {
+         "player_notes_last_timestamp": 1798851488
         }
        ],
        {
@@ -1361,10 +1365,10 @@
           "week": 14
          },
          {
-          "value": 14
+          "value": 40
          },
          {
-          "delta": "11"
+          "delta": "3"
          }
         ]
        }
@@ -1472,16 +1476,127 @@
           "week": 14
          },
          {
-          "value": 52
+          "value": 51
          },
          {
-          "delta": "2"
+          "delta": "1"
          }
         ]
        }
       ]
      },
      "20": {
+      "player": [
+       [
+        {
+         "player_key": "477.p.8892"
+        },
+        {
+         "player_id": "8892"
+        },
+        {
+         "name": {
+          "ascii_first": "Zachary",
+          "ascii_last": "Bolduc",
+          "first": "Zachary",
+          "full": "Zachary Bolduc",
+          "last": "Bolduc"
+         }
+        },
+        {
+         "url": "https://sports.yahoo.com/nhl/players/8892"
+        },
+        {
+         "editorial_player_key": "nhl.p.8892"
+        },
+        {
+         "editorial_team_key": "nhl.t.10"
+        },
+        {
+         "editorial_team_full_name": "Montreal Canadiens"
+        },
+        {
+         "editorial_team_abbr": "MTL"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/montreal/"
+        },
+        {
+         "is_keeper": {
+          "cost": false,
+          "kept": false,
+          "status": false
+         }
+        },
+        {
+         "uniform_number": "76"
+        },
+        {
+         "display_position": "LW,RW"
+        },
+        {
+         "headshot": {
+          "size": "small",
+          "url": "https://s.yimg.com/iu/api/res/1.2/GpVF3B9NWDmmy4PdPLottg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8892.1.png"
+         },
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/GpVF3B9NWDmmy4PdPLottg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10072026/8892.1.png"
+        },
+        {
+         "is_undroppable": "0"
+        },
+        {
+         "position_type": "P"
+        },
+        {
+         "primary_position": "LW"
+        },
+        {
+         "eligible_positions": [
+          {
+           "position": "LW"
+          },
+          {
+           "position": "RW"
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
+          {
+           "position": "C"
+          },
+          {
+           "position": "D"
+          }
+         ]
+        },
+        [],
+        [],
+        {
+         "has_player_notes": 1
+        },
+        [],
+        {
+         "player_notes_last_timestamp": 1798473991
+        }
+       ],
+       {
+        "percent_owned": [
+         {
+          "coverage_type": "week",
+          "week": 14
+         },
+         {
+          "value": 13
+         },
+         {
+          "delta": "10"
+         }
+        ]
+       }
+      ]
+     },
+     "21": {
       "player": [
        [
         {
@@ -1592,7 +1707,7 @@
        }
       ]
      },
-     "21": {
+     "22": {
       "player": [
        [
         {
@@ -1690,121 +1805,10 @@
           "week": 14
          },
          {
-          "value": 11
+          "value": 10
          },
          {
-          "delta": "1"
-         }
-        ]
-       }
-      ]
-     },
-     "22": {
-      "player": [
-       [
-        {
-         "player_key": "477.p.7854"
-        },
-        {
-         "player_id": "7854"
-        },
-        {
-         "name": {
-          "ascii_first": "Kiefer",
-          "ascii_last": "Sherwood",
-          "first": "Kiefer",
-          "full": "Kiefer Sherwood",
-          "last": "Sherwood"
-         }
-        },
-        {
-         "url": "https://sports.yahoo.com/nhl/players/7854"
-        },
-        {
-         "editorial_player_key": "nhl.p.7854"
-        },
-        {
-         "editorial_team_key": "nhl.t.18"
-        },
-        {
-         "editorial_team_full_name": "San Jose Sharks"
-        },
-        {
-         "editorial_team_abbr": "SJ"
-        },
-        {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/san-jose/"
-        },
-        {
-         "is_keeper": {
-          "cost": false,
-          "kept": false,
-          "status": false
-         }
-        },
-        {
-         "uniform_number": "44"
-        },
-        {
-         "display_position": "LW,RW"
-        },
-        {
-         "headshot": {
-          "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/RGjxZdqrqo_NK5gymb7e0Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10082026/7854.1.png"
-         },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/RGjxZdqrqo_NK5gymb7e0Q--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10082026/7854.1.png"
-        },
-        {
-         "is_undroppable": "0"
-        },
-        {
-         "position_type": "P"
-        },
-        {
-         "primary_position": "LW"
-        },
-        {
-         "eligible_positions": [
-          {
-           "position": "LW"
-          },
-          {
-           "position": "RW"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
-          {
-           "position": "C"
-          },
-          {
-           "position": "D"
-          }
-         ]
-        },
-        [],
-        [],
-        {
-         "has_player_notes": 1
-        },
-        [],
-        {
-         "player_notes_last_timestamp": 1798525935
-        }
-       ],
-       {
-        "percent_owned": [
-         {
-          "coverage_type": "week",
-          "week": 14
-         },
-         {
-          "value": 40
-         },
-         {
-          "delta": "3"
+          "delta": "0"
          }
         ]
        }
@@ -1832,11 +1836,14 @@
          "url": "https://sports.yahoo.com/nhl/players/9258"
         },
         {
-         "status": "DTD",
-         "status_full": "Day-to-Day"
+         "status": "IR",
+         "status_full": "Injured Reserve"
         },
         {
          "injury_note": "Upper Body"
+        },
+        {
+         "on_disabled_list": "1"
         },
         {
          "editorial_player_key": "nhl.p.9258"
@@ -1888,6 +1895,9 @@
            "position": "RW"
           },
           {
+           "position": "IR"
+          },
+          {
            "position": "IR+"
           }
          ]
@@ -1914,7 +1924,7 @@
          "has_recent_player_notes": 1
         },
         {
-         "player_notes_last_timestamp": 1798768071
+         "player_notes_last_timestamp": 1798845682
         }
        ],
        {
@@ -2023,9 +2033,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798775953
         }
@@ -2243,9 +2251,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798785279
         }
@@ -2356,9 +2362,7 @@
         {
          "has_player_notes": 1
         },
-        {
-         "has_recent_player_notes": 1
-        },
+        [],
         {
          "player_notes_last_timestamp": 1798772380
         }
@@ -2370,10 +2374,10 @@
           "week": 14
          },
          {
-          "value": 53
+          "value": 54
          },
          {
-          "delta": "-2"
+          "delta": "-1"
          }
         ]
        }
@@ -2490,117 +2494,6 @@
       "player": [
        [
         {
-         "player_key": "477.p.4498"
-        },
-        {
-         "player_id": "4498"
-        },
-        {
-         "name": {
-          "ascii_first": "Jordan",
-          "ascii_last": "Eberle",
-          "first": "Jordan",
-          "full": "Jordan Eberle",
-          "last": "Eberle"
-         }
-        },
-        {
-         "url": "https://sports.yahoo.com/nhl/players/4498"
-        },
-        {
-         "editorial_player_key": "nhl.p.4498"
-        },
-        {
-         "editorial_team_key": "nhl.t.59"
-        },
-        {
-         "editorial_team_full_name": "Seattle Kraken"
-        },
-        {
-         "editorial_team_abbr": "SEA"
-        },
-        {
-         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/seattle/"
-        },
-        {
-         "is_keeper": {
-          "cost": false,
-          "kept": false,
-          "status": false
-         }
-        },
-        {
-         "uniform_number": "7"
-        },
-        {
-         "display_position": "RW"
-        },
-        {
-         "headshot": {
-          "size": "small",
-          "url": "https://s.yimg.com/iu/api/res/1.2/W4bcwfQKEjpZl8nG3_xGqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4498.1.png"
-         },
-         "image_url": "https://s.yimg.com/iu/api/res/1.2/W4bcwfQKEjpZl8nG3_xGqw--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10062026/4498.1.png"
-        },
-        {
-         "is_undroppable": "0"
-        },
-        {
-         "position_type": "P"
-        },
-        {
-         "primary_position": "RW"
-        },
-        {
-         "eligible_positions": [
-          {
-           "position": "RW"
-          }
-         ]
-        },
-        {
-         "eligible_positions_to_add": [
-          {
-           "position": "C"
-          },
-          {
-           "position": "LW"
-          },
-          {
-           "position": "D"
-          }
-         ]
-        },
-        [],
-        [],
-        {
-         "has_player_notes": 1
-        },
-        [],
-        {
-         "player_notes_last_timestamp": 1798614716
-        }
-       ],
-       {
-        "percent_owned": [
-         {
-          "coverage_type": "week",
-          "week": 14
-         },
-         {
-          "value": 37
-         },
-         {
-          "delta": "11"
-         }
-        ]
-       }
-      ]
-     },
-     "8": {
-      "player": [
-       [
-        {
          "player_key": "477.p.8301"
         },
         {
@@ -2708,7 +2601,7 @@
        }
       ]
      },
-     "9": {
+     "8": {
       "player": [
        [
         {
@@ -2819,12 +2712,123 @@
        }
       ]
      },
+     "9": {
+      "player": [
+       [
+        {
+         "player_key": "477.p.8674"
+        },
+        {
+         "player_id": "8674"
+        },
+        {
+         "name": {
+          "ascii_first": "JJ",
+          "ascii_last": "Peterka",
+          "first": "JJ",
+          "full": "JJ Peterka",
+          "last": "Peterka"
+         }
+        },
+        {
+         "url": "https://sports.yahoo.com/nhl/players/8674"
+        },
+        {
+         "editorial_player_key": "nhl.p.8674"
+        },
+        {
+         "editorial_team_key": "nhl.t.1"
+        },
+        {
+         "editorial_team_full_name": "Boston Bruins"
+        },
+        {
+         "editorial_team_abbr": "BOS"
+        },
+        {
+         "editorial_team_url": "https://sports.yahoo.com/nhl/teams/boston/"
+        },
+        {
+         "is_keeper": {
+          "cost": false,
+          "kept": false,
+          "status": false
+         }
+        },
+        {
+         "uniform_number": "10"
+        },
+        {
+         "display_position": "LW,RW"
+        },
+        {
+         "headshot": {
+          "size": "small",
+          "url": "https://s.yimg.com/iu/api/res/1.2/SN0Dt6iaNLqtbCFLeKXihg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/8674.1.png"
+         },
+         "image_url": "https://s.yimg.com/iu/api/res/1.2/SN0Dt6iaNLqtbCFLeKXihg--~C/YXBwaWQ9eXNwb3J0cztjaD0yMzM2O2NyPTE7Y3c9MTc5MDtkeD04NTc7ZHk9MDtmaT11bGNyb3A7aD02MDtxPTEwMDt3PTQ2/https://s.yimg.com/xe/i/us/sp/v/nhl_cutout/players_l/10022026/8674.1.png"
+        },
+        {
+         "is_undroppable": "0"
+        },
+        {
+         "position_type": "P"
+        },
+        {
+         "primary_position": "LW"
+        },
+        {
+         "eligible_positions": [
+          {
+           "position": "LW"
+          },
+          {
+           "position": "RW"
+          }
+         ]
+        },
+        {
+         "eligible_positions_to_add": [
+          {
+           "position": "C"
+          },
+          {
+           "position": "D"
+          }
+         ]
+        },
+        [],
+        [],
+        {
+         "has_player_notes": 1
+        },
+        [],
+        {
+         "player_notes_last_timestamp": 1798051066
+        }
+       ],
+       {
+        "percent_owned": [
+         {
+          "coverage_type": "week",
+          "week": 14
+         },
+         {
+          "value": 47
+         },
+         {
+          "delta": "1"
+         }
+        ]
+       }
+      ]
+     },
      "count": 25
     }
    }
   ],
   "refresh_rate": "30",
-  "time": "61.691999435425ms",
+  "time": "66.551923751831ms",
   "xml:lang": "en-US",
   "yahoo:uri": "/fantasy/v2/league/477.l.12088/players;status=A;position=RW;sort=AR;count=25;start=0/percent_owned"
  }
